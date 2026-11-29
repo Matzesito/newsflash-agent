@@ -1,14 +1,15 @@
 # Feed-Schnappschuss
 
-Erstellt: 29.11., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 29.11., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 19 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 22 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 18 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [29.11., 05:30] **Colonia Dignidad - ein Sekten-Straftäter in der CSU?** — Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker …
 - [29.11., 05:26] **tagesschau in 100 Sekunden**
 - [29.11., 04:35] **Zehntausende demonstrieren in Georgien für EU-Annäherung** — Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.
-- [29.11., 02:43] **Israel: Netanjahu verhandelt mit Eisenkot über Koalition** — In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker …
+- [29.11., 02:43] **Israel: Netanjahu verhandelt mit Eisenkot über Koalition** — In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden …
 - [29.11., 02:42] **Erdbeben in Kalifornien verursacht leichte Schäden** — Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.
 - [29.11., 00:32] **1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden – vier Haftbefehle vollstreckt** — Angehörige der Fangruppierung "Ultras Dynamo" sind ins Visier der Justiz geraten. Ihnen wird die Bildung einer kriminellen Vereinigung vorgeworfen. Die Polizei führte am Dresdner Stadion eine groß angelegte Razzia durch.
 - [29.11., 00:19] **tagesthemen**
@@ -30,34 +31,37 @@ Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.11., 18:46] **Warum die Preise wieder stärker steigen könnten** — Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.
 - [28.11., 18:15] **Bundeskongress der Jusos: Heil wirbt um Unterstützung** — Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann: Hubertus Heil. Auf dem Juso-Bundeskongress warb er um Unterstützung. Aber auch eine hoch gehandelte SPD-Frau meldete sich zu Wort. Von N. Kohnert und …
 - [28.11., 18:06] **Entfesselte Kölner feiern Tor-Party gegen Elversberg** — Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner am Samstagnachmittag klar gegen Aufsteiger SV Elversberg gewonnen und sich den Frust aus den letzten Wochen von der Seele geschossen.
-- [28.11., 17:56] **Mehrere Tote bei Explosion nahe einer Schule in Afghanistan**
 
 ## Deutschlandfunk
 
-- [29.11., 05:18] **Dobrindt sieht angesichts von Spionage und Sabotage "Schattenfront" in Deutschland** — Bundesinnenminister Dobrindt warnt angesichts zunehmender Spionage- und Sabotageakte vor einer sogenannten "Schattenfront".
-- [29.11., 05:18] **Nach Parteitag - Breite Kritik am AfD-Beschluss des BSW** — Der BSW-Beschluss zur einer Form von Zusammenarbeit mit der AfD stößt auf Kritik.
-- [29.11., 05:18] **Israel - Netanjahu bietet Eisenkot wechselnde Regierungsführung an - "Eisenkot könne zuerst Ministerpräsident werden"** — Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu dem Oppositionspolitiker Eisenkot ein neues Angebot für eine Regierungsbildung gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation …
-- [29.11., 05:18] **Güterverkehr auf Wasserstraßen - Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau** — Bundesverkehrsminister Bilger dringt zur Sicherung des Güterverkehrs auf ‌einen Ausbau ⁠des Rheins.
-- [29.11., 05:18] **Georgien - Zehntausende demonstrieren für Annäherung an EU** — In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.
-- [29.11., 05:18] **Nahost - Israelische Armee tötet Palästinenser im Westjordanland** — Im Norden des besetzten Westjordanlands haben israelische Soldaten einen Palästinenser getötet.
-- [29.11., 05:18] **Seefahrt - Somalische Piraten kapern Frachter vor jemenitischer Küste** — Somalische Piraten haben den vor der jemenitischen Küste gekaperten Frachter wieder verlassen.
-- [29.11., 05:18] **Frankreich - Zehntausende Menschen demonstrieren für Frauenrechte und gegen hohe Lebenshaltungskosten** — In Frankreich haben sich erneut zehntausende Menschen an Protesten beteiligt.
-- [29.11., 05:18] **Jemen - Huthi-Miliz meldet weitere Angriffe auf Saudi-Arabien** — Die pro-iranische Huthi-Miliz im Jemen hat nach eigenen Angaben weitere Ziele in Saudi-Arabien angegriffen.
-- [29.11., 05:18] **Kalifornien - Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden** — Das Erdbeben der Stärke 5,0 im Großraum Los Angeles ist offenbar ohne größere Folgen geblieben.
-- [29.11., 05:18] **Fußball-Bundesliga - Paderborn schlägt Schalke mit 8:1 - Bayern spielt 0:0 in Hamburg** — In der Fußball-Bundesliga hat der SC Paderborn mit 8:1 gegen Schalke 04 gewonnen. Einen Kantersieg konnte auch der der 1. FC Köln verbuchen: Die Partie gegen den SV Elversberg endete 5:0.
-- [29.11., 05:18] **Fußball-Bundesliga - Union Berlin trennt sich von Trainer Lustrinelli** — Fußball-Bundesligist Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt.
-- [29.11., 05:18] **Spanien - Parlaments-Neuwahl beginnt, Sanchez kämpft um Machterhalt** — In Spanien findet heute eine vorgezogene Parlamentswahl statt.
-- [29.11., 05:18] **Referendum - Schweizer stimmen über Lockerung von Waffenexporten und Böllerverbot ab** — In der Schweiz stimmen die Bürgerinnen und Bürger heute über eine mögliche Lockerung der Exportbeschränkungen für Rüstungsgüter ab.
-- [29.11., 05:18] **Dachverband - Zentralrat der Juden in Deutschland wählt Präsidium** — Der Zentralrat der Juden in Deutschland wählt heute ein neues Präsidium.
-- [29.11., 05:18] **Wohltätigkeit - Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit** — Am heutigen ersten Advent beginnen die kirchlichen Hilfswerke ihre traditionellen Spendenaktionen zur Weihnachtszeit.
-- [29.11., 05:18] **Afghanistan - Mindestens zehn Tote bei versehentlicher Sprengstoff-Explosion - bis zu 110 Verletzte** — In Afghanistan sind bei einer versehentlichen Explosion mindestens zehn Schüler ums Leben gekommen.
-- [29.11., 05:18] **Interview der Woche - Energiekosten: Verbraucherzentrale Bundesverband für weitere Entlastungen** — Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im "Interview der Woche" des Deutschlandfunks, die von der Regierung …
-- [29.11., 05:18] **Biathlon - Saison-Auftakt: Deutsches Team holt drei Podestplatzierungen** — Zum Auftakt der Biathlon-Saison hat das deutsche Team mehrere Podestplatzierungen erreicht. Das Duo in der Single-Mixed-Staffel mit Marlene Fichtner und Justus Strelow landete im finnischen Kontiolahti überraschend auf Platz zwei hinter …
-- [29.11., 05:18] **Ultras Dynamo - Razzia gegen Fußball-Ultras in Dresden** — Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.
-- [29.11., 05:18] **Wetter - Im Südosten gebietsweise heiter, im Nordwesten etwas Regen, -2 bis +5 Grad** — Das Wetter: In der Südosthälfte abseits von zähen Nebel- und Hochnebelfeldern heiter, von Nordwesten her zunehmende Bewölkung. Im Westen und Nordwesten etwas Regen, langsam in die Landesmitte ausbreitend. Höchstwerte - 2 bis +5 Grad. …
+- [29.11., 06:31] **Dobrindt sieht angesichts von Spionage und Sabotage "Schattenfront" in Deutschland** — Bundesinnenminister Dobrindt warnt angesichts zunehmender Spionage- und Sabotageakte vor einer sogenannten "Schattenfront".
+- [29.11., 06:31] **Nach Parteitag - Breite Kritik am AfD-Beschluss des BSW** — Der BSW-Beschluss zur einer Form von Zusammenarbeit mit der AfD stößt auf Kritik.
+- [29.11., 06:31] **Israel - Netanjahu bietet Eisenkot wechselnde Regierungsführung an - "Eisenkot könne zuerst Ministerpräsident werden"** — Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu dem Oppositionspolitiker Eisenkot ein neues Angebot für eine Regierungsbildung gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation …
+- [29.11., 06:31] **Güterverkehr auf Wasserstraßen - Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau** — Bundesverkehrsminister Bilger dringt zur Sicherung des Güterverkehrs auf ‌einen Ausbau ⁠des Rheins.
+- [29.11., 06:31] **Georgien - Zehntausende demonstrieren für Annäherung an EU** — In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.
+- [29.11., 06:31] **Nahost - Israelische Armee tötet Palästinenser im Westjordanland** — Im Norden des besetzten Westjordanlands haben israelische Soldaten einen Palästinenser getötet.
+- [29.11., 06:31] **Seefahrt - Somalische Piraten verlassen gekaperten Frachter** — Somalische Piraten haben den vor der jemenitischen Küste gekaperten Frachter wieder verlassen.
+- [29.11., 06:31] **Frankreich - Zehntausende Menschen demonstrieren für Frauenrechte und gegen hohe Lebenshaltungskosten** — In Frankreich haben sich erneut zehntausende Menschen an Protesten beteiligt.
+- [29.11., 06:31] **Jemen - Huthi-Miliz meldet weitere Angriffe auf Saudi-Arabien** — Die pro-iranische Huthi-Miliz im Jemen hat nach eigenen Angaben weitere Ziele in Saudi-Arabien angegriffen.
+- [29.11., 06:31] **Kalifornien - Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden** — Das Erdbeben der Stärke 5,0 im Großraum Los Angeles ist offenbar ohne größere Folgen geblieben.
+- [29.11., 06:31] **Fußball-Bundesliga - Paderborn schlägt Schalke mit 8:1 - Bayern spielt 0:0 in Hamburg** — In der Fußball-Bundesliga hat der SC Paderborn mit 8:1 gegen Schalke 04 gewonnen. Einen Kantersieg konnte auch der der 1. FC Köln verbuchen: Die Partie gegen den SV Elversberg endete 5:0.
+- [29.11., 06:31] **Fußball-Bundesliga - Union Berlin trennt sich von Trainer Lustrinelli** — Fußball-Bundesligist Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt.
+- [29.11., 06:31] **Spanien - Parlaments-Neuwahl beginnt, Sanchez kämpft um Machterhalt** — In Spanien findet heute eine vorgezogene Parlamentswahl statt.
+- [29.11., 06:31] **Referendum - Schweizer stimmen über Lockerung von Waffenexporten und Böllerverbot ab** — In der Schweiz stimmen die Bürgerinnen und Bürger heute über eine mögliche Lockerung der Exportbeschränkungen für Rüstungsgüter ab.
+- [29.11., 06:31] **Dachverband - Zentralrat der Juden in Deutschland wählt Präsidium** — Der Zentralrat der Juden in Deutschland wählt heute ein neues Präsidium.
+- [29.11., 06:31] **Wohltätigkeit - Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit** — Am heutigen ersten Advent beginnen die kirchlichen Hilfswerke ihre traditionellen Spendenaktionen zur Weihnachtszeit.
+- [29.11., 06:31] **Afghanistan - Mindestens zehn Tote bei versehentlicher Sprengstoff-Explosion - bis zu 110 Verletzte** — In Afghanistan sind bei einer versehentlichen Explosion mindestens zehn Schüler ums Leben gekommen.
+- [29.11., 06:31] **Interview der Woche - Energiekosten: Verbraucherzentrale Bundesverband für weitere Entlastungen** — Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im "Interview der Woche" des Deutschlandfunks, die von der Regierung …
+- [29.11., 06:31] **Popmusik - Beach-Boys-Mitgründer Mike Love ist tot** — Im Alter von 85 Jahren ist in den USA der Mitgründer der Beach Boys, Mike Love, gestorben.
+- [29.11., 06:31] **Biathlon - Saison-Auftakt: Deutsches Team holt drei Podestplatzierungen** — Zum Auftakt der Biathlon-Saison hat das deutsche Team mehrere Podestplatzierungen erreicht. Das Duo in der Single-Mixed-Staffel mit Marlene Fichtner und Justus Strelow landete im finnischen Kontiolahti überraschend auf Platz zwei hinter …
+- [29.11., 06:31] **Ultras Dynamo - Razzia gegen Fußball-Ultras in Dresden** — Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.
+- [29.11., 06:31] **Wetter - Im Südosten gebietsweise heiter, im Nordwesten etwas Regen, -2 bis +5 Grad** — Das Wetter: In der Südosthälfte abseits von zähen Nebel- und Hochnebelfeldern heiter, von Nordwesten her zunehmende Bewölkung. Im Westen und Nordwesten etwas Regen, langsam in die Landesmitte ausbreitend. Höchstwerte - 2 bis +5 Grad. …
 
 ## FAZ
 
+- [29.11., 06:36] **USA: Beach-Boys-Mitgründer Mike Love gestorben** — Mit Hits wie „Good Vibrations“ prägte der Sänger Mike Love den kalifornischen Surf-Sound der 1960er Jahre. Nun ist er laut US-Medien im Alter von 85 Jahren gestorben
+- [29.11., 06:10] **VideoPodcast „löhr & Pennekamp“: „Merz agiert wie ein Auszubildender“** — Ulrich Siegmund könnte in wenigen Tagen der erste AfD-Ministerpräsident werden. Regieren in Deutschland bald die Ränder? Der Wahlforscher Karl-Rudolf Korte hat einen klaren Rat an die Parteien der Mitte: Bessere Partys!
+- [29.11., 06:02] **Rentenreform: Klingbeil verteidigt Schweitzers Rentenpläne gegen Kritik aus der Union** — SPD-Chef Klingbeil nennt das Rentenkonzept von Arbeitsminister Schweitzer einen klugen Kompromiss. Die Union kritisiert, die SPD entferne sich von den Vorschlägen der Rentenkommission.
 - [29.11., 05:30] **HIV in Deutschland: Erstmals leben mehr als 100.000 Menschen in Deutschland mit HIV** — Die Zahl der HIV-Neuinfektionen ist 2025 leicht gestiegen. Besonders bei heterosexuellen Kontakten wächst die Zahl. Das RKI fordert mehr Prävention auch für Frauen.
 - [29.11., 04:46] **Versorgungskrise: WHO ruft USA zu Aufhebung der Kuba-Sanktionen auf** — Nach einer Kuba-Reise berichtet WHO-Chef Tedros von Krankenhausgängen voller Kinder, die Hilfe brauchten. Er appelliert an die USA: „Kinder sollten niemals für politische Auseinandersetzungen bezahlen.“
 - [29.11., 03:15] **Schach-WM: Viertes Duell endet ebenfalls mit einem Remis** — Vier Partien, vier Remis: Gukesh Dommaraju und Jawochir Sindarow finden bislang keinen Weg zum Sieg. Am Sonntag wartet das fünfte Duell – kippt dann das Gleichgewicht?
@@ -80,12 +84,10 @@ Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.11., 18:49] **Absage an Linke Zeitung: VRM Verlag will nach „Nius“ jetzt auch „Junge Welt“ nicht drucken** — Die Mainzer Verlagsgruppe VRM stornierte einen Druckauftrag der Wochenzeitung des Portals „Nius“. Nun teilt eine links-marxistische Zeitung mit, dass die VRM auch sie nicht drucken wolle.
 - [28.11., 18:15] **Heimliche Aufnahmen: Bundestagspolitiker fordern strengere Regeln für KI-Brillen** — Nachdem der Bundesrat strengere Regeln für KI-Brillen angemahnt hat, beraten Fachpolitiker im Bundestag darüber. Leidtragende sind immer wieder Frauen, die heimlich gefilmt werden.
 - [28.11., 18:02] **Julija Mendel: Eine Selenskyj-Vertraute als vermeintliche Kronzeugin für AfD und BSW** — Das BSW spielte auf seinem Bundesparteitag ein Video-Grußwort von Julija Mendel ein. Sie war mal Sprecherin des ukrainischen Präsidenten – und wird nun von der AfD hofiert.
-- [28.11., 17:50] **Philosophie des Liebeslieds: „Genuss ist Genuss, und Schuld ist ein unangenehmes Gefühl“** — Der Ästhetik-Professor Philipp Wulf hat eine Philosophie der Liebeslieder geschrieben. Und erklärt darin, warum romantische Songs uns zwar nicht guttun, wir aber doch nicht auf sie verzichten können.
-- [28.11., 17:43] **1:8-Niederlage: Schalke erlebt Debakel in Paderborn** — Im Duell der Aufsteiger geht der FC Schalke 04 gegen Paderborn unter und bleibt im achten Pflichtspiel in Folge ohne Sieg. Auch Altstar Edin Dzeko kann das Unglück nicht verhindern.
-- [28.11., 17:43] **Nach dem Studium: „Wir brauchen weiterhin die Menschen“** — Künstliche Intelligenz verändert die Arbeit in der Beratung. EY-Regionalchefin Bärbel Kuhlmann spricht über Einstiegschancen für Hochschulabsolventen, gefragte Fähigkeiten und die Auswirkungen von KI.
 
 ## Spiegel
 
+- [29.11., 06:32] **Beach Boys: Sänger Mike Love ist tot** — Er sang Welthits wie »Surfin’ USA« and »California Girls«: Als Mitgründer der Beach Boys prägte Mike Love eine Generation. Nun ist er im Alter von 85 Jahren gestorben.
 - [29.11., 05:30] **Sex: Würde ich mit einem Mann schlafen, dessen Weltbild ich verabscheue?** — Ein Swingerclub verspricht unkomplizierten Sex. Doch mir vergeht die Lust schon beim Gedanken daran, auf wen man dort treffen könnte.
 - [29.11., 05:30] **Sex-Clubs: Wie ein Paar im Swingerclub seine Wünsche auslebt** — Er wollte seine Frau mit anderen sehen. Sie interessierte sich für BDSM. Im Swingerclub probierten sie beides aus. Und fanden zu einer neuen Vorstellung von Lust und Treue.
 - [29.11., 04:57] **Niedersachsen: Ministerpräsident Olaf Lies attackiert VW im Tarifstreit** — Niedersachsen hält ein Fünftel der Stimmrechte bei Volkswagen. Entsprechend genießen die Worte des Ministerpräsidenten einiges Gewicht. Und was Olaf Lies nun in Richtung Wolfsburg loswurde, hat es in sich.
@@ -110,28 +112,28 @@ Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.11., 20:19] **Greenpeace siegt im Eilverfahren: Google stoppt Bau von Rechenzentrum in Belgien** — Drohnenaufnahmenhaben gezeigt, dass Google beim Bau eines Rechenzentrums im Süden Belgiens gegen Bauauflagen verstoßen haben könnte. Regionalbehörden warfen dem US-Techgiganten daraufhin eine »schwere Straftat« vor.
 - [28.11., 19:45] **USA: Das bizarre Interview von Springer-Chef Döpfner mit Jared Kushner** — Trump-Schwiegersohn Jared Kushner ist im Podcast von Springer-Chef Mathias Döpfner zu Gast. Dort nennt er Putin einen »Großmeister der Politik«. Und darf seinen Weg zum Verhandler Trumps als selbstlose Entscheidung nachzeichnen.
 - [28.11., 19:41] **Jean-Luc Mélenchon: Er gilt als Deutschlandhasser. Nun tritt Frankreichs linker Präsidentschaftsanwärter in Berlin auf – und lässt sich feiern** — Der linksradikale Herausforderer von Marine Le Pen, Jean-Luc Mélenchon, hat schon häufiger gegen Deutsche gewettert. Bei seiner Buchvorstellung in Berlin wird er mit Parolen empfangen. Spitzen kann er trotzdem nicht lassen.
-- [28.11., 19:03] **Regierungsbildung in Israel: Benjamin Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln** — Oppositionsführer Gadi Eisenkot wirft Benjamin Netanyahu vor, die Regierungsbildung in Israel zu behindern. Nun hat sich der Ministerpräsident bereit erklärt, ihm den Chefposten zu überlassen – fürs Erste.
 
 ## Zeit
 
-- [29.11., 05:25] **Fußball-Bundesliga: Nach vier Jahren Sperre: Vuskovic hält HSV-Abwehr zusammen**
-- [29.11., 05:14] **Baumentscheid: Berlin hat noch keinen Plan für neue Bäume**
+- [29.11., 06:32] **Musik: Mit 85: Beach-Boys-Mitgründer Mike Love gestorben**
+- [29.11., 06:30] **Arbeitsleben: Krankschreibung ab Tag eins? Minister «strikt dagegen»**
+- [29.11., 06:30] **Armut: Strafen für Betteln im HVV werden nur selten bezahlt**
+- [29.11., 06:20] **Kommunalwahl in Taiwan: China nennt »Wiedervereinigung« mit Taiwan unaufhaltbar** — Nach den Kommunalwahlen in Taiwan hat China seine Gebietsansprüche an die Insel bekräftigt. Taiwans Regierung forderte, das Wahlergebnis pragmatisch zu sehen.
+- [29.11., 06:17] **Blumenkohl-Käse-Taler: So machen Bratlinge Spaß** — Bratlinge, echt jetzt?! Was nach Biokantine der 1990er-Jahre klingt, kann Freude bereiten. Diese käsige Variante aus der Lausitz macht Fans und Skeptiker glücklich.
+- [29.11., 06:15] **Musik: Beach-Boys-Mitgründer Mike Love gestorben**
+- [29.11., 06:10] **Lehrerin: »Meine Eltern haben mir 150.000 Euro geschenkt«** — Claudia, 38, verdient am Gymnasium in Teilzeit 4.000 Euro. Die Vorurteile über Lehrer nerven sie – auf die Pension allerdings schaut sie kritisch. Der Kontoauszug
+- [29.11., 06:03] **Pedro Sánchez: Das Glück des Abenteurers** — Migration, Gaza, Trump: Pedro Sánchez war in Spanien lange mit linker Politik erfolgreich. Wie es kommt, dass er bei der heutigen Wahl dennoch um die Macht fürchten muss.
+- [29.11., 06:00] **Parlamentswahl in Spanien: Kommt die extreme Rechte in Spanien an die Macht?** — In Spanien könnte erstmals seit der Franco-Diktatur die extreme Rechte mitregieren. Welche Folgen hätte das für das Land? Und: Wie KI Verschlüsselung knacken könnte.
+- [29.11., 06:00] **HIV und Aids: 12.700 Menschen mit HIV in Berlin - auch Neuinfektionen**
+- [29.11., 06:00] **Energiespeicher: Arnstadt mit wichtiger Rolle im Batterie-Testnetz von CATL**
+- [29.11., 06:00] **Tatverdacht: Prozess ohne Leiche – Frau aus Noer weiter vermisst**
+- [29.11., 06:00] **Legendäres TV-Format: Umfrage: Viel Skepsis vor Kaulitz-Show bei «Wetten, dass..?»**
+- [29.11., 05:38] **Ukrainekrieg: Wolodymyr Selenskyj weitet Medienzensur in der Ukraine aus** — Der ukrainische Präsident ordnet per Dekret »dringende Maßnahmen« an, um die Kriegsberichterstattung im Land einzuschränken. Russland geht ähnlich gegen Medien vor.
 - [29.11., 05:00] **Profiboxen: Deutscher Agit Kabayel bleibt Weltmeister im Schwergewicht** — Der Schwergewichtsboxer Agit Kabayel hat in Düsseldorf seinen WM-Titel mühelos verteidigt. Der Bochumer ist der erste Deutsche seit Max Schmeling, dem das gelang.
-- [29.11., 05:00] **Parlamentswahl: Rechtsruck in Spanien? Sánchez droht die Abwahl**
-- [29.11., 05:00] **Veterinärmedizin: OP XXL: Wallach schwebt per Kran in den Operationssaal**
-- [29.11., 05:00] **Zahlen des RKI: Mehr HIV-Infektionen im ländlichen Raum**
-- [29.11., 05:00] **Amtsgericht: Tödlicher Unfall auf Festival - Radladerfahrer vor Gericht**
-- [29.11., 05:00] **Feuerwehr muss löschen: Mehr Brände durch Adventskränze und Weihnachtsbäume**
-- [29.11., 05:00] **Wohnungsmangel: Hausflure werden zu Schlafplätzen**
-- [29.11., 03:05] **Krieg gegen die Ukraine: Selenskyj schränkt Nachrichten über russische Angriffe ein** — Der ukrainische Präsident hat ein Dekret erlassen, das die Berichterstattung über Kriegsschäden im Land zensiert. Autokonzern Saab soll Radarsysteme liefern. Das Liveblog
-- [29.11., 02:33] **Mahmud Abbas: Acht Staaten fordern früheren Wahltermin in Palästinensergebieten** — Palästinenser haben seit 20 Jahren nicht mehr gewählt. Der Präsident der Autonomiebehörde hat Wahlen jüngst erneut verschoben. Frankreich und andere Länder machen Druck.
-- [29.11., 02:07] **Rentenreform: Klingbeil verteidigt Rentenpläne als »klugen Kompromiss«** — Bundesfinanzminister Lars Klingbeil hält die Kritik am Rentenreformvorschlag seines SPD-Parteikollegen Alexander Schweitzer für übertrieben. Er nennt die Pläne gerecht.
-- [29.11., 01:41] **Albanien: Tausende protestieren erneut gegen Albaniens Regierung** — Nach zunächst friedlichen Protesten in Tirana haben Randalierer Steine und Brandsätze geworfen. Auslöser waren Pläne für ein mit Trumps Tochter verbundenes Luxushotel.
-- [28.11., 23:22] **Zusammenarbeit mit der AfD: Grüne kritisieren BSW-Beschluss zur weiteren Kooperation mit der AfD** — Britta Haßelmann sieht das BSW nach der Zustimmung zur Kooperation mit der AfD nicht mehr als Teil des demokratischen Spektrums. Kritik kam auch von der Linkspartei.
-- [28.11., 23:10] **Israel: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an** — In Israel drängt Benjamin Netanjahu bei Gadi Eisenkot auf eine Einheitsregierung. Derweil erhöht die arabische Ra’am-Partei ihre Chancen auf eine Regierungsbeteiligung.
 
 ## NZZ
 
+- [29.11., 05:40] **LIVE-TICKER - Iran-Krieg: Iran soll Starlink im März für Angriffe auf US-Militär genutzt haben** — Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.
 - [29.11., 05:30] **Achtung, jetzt hackt die KI** — Die Schweiz hat die ersten bestätigten Fälle von Hacking durch Agenten der künstlichen Intelligenz. Erfolgreich waren die Angriffe etwa an der Tessiner Universität.
 - [29.11., 05:30] **«Um Himmels willen!!»: Sibylle Berg patzt bei der Abstimmung über das neue bilaterale Vertragspaket im EU-Parlament** — Die Abgeordneten der EU genehmigten diese Woche das neue Abkommen zwischen der Schweiz und der EU. Abstimmen durfte auch die Zürcher Autorin Sibylle Berg. Wobei sie Ja, äh . . ., Nein sagte.
 - [29.11., 05:30] **Mit 100 Franken im Monat ein Vermögen aufbauen: worauf bei der Auswahl von ETF- und Fondssparplänen zu achten ist** — Das Angebot an Sparplänen ist in der Schweiz stark gewachsen. Doch bei den Gebühren der Produkte gibt es grosse Unterschiede. Anleger sollten genau hinsehen, um Renditeeinbussen zu vermeiden.
@@ -147,7 +149,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [29.11., 05:30] **Satanismusvorwurf gegen Teenieserie, dröge Adventskalender und Benedict Wells' neues Bilderbuch: Die Kulturtipps der NZZ am Sonntag** — Das müssen Sie gelesen, gehört oder gesehen haben.
 - [29.11., 05:30] **Sushi ohne Lachs? In Japan löst der Rückgang des beliebten Fischs eine Sinnkrise aus** — Auf dem Fischmarkt in Tokio haben sich die Preise zum Teil verdreifacht. Japan hat ein Lachsproblem, das vor allem auf den Klimawandel zurückgeht. Das kratzt am Selbstbild des Landes.
 - [29.11., 05:30] **Der Industriegigant China hat ein Problem: Die neue Generation von Fabrikarbeitern hat keine Lust mehr auf Fliessband** — Einst war es ein guter Plan, Wanderarbeiter zu sein. Die Arbeit in Fabriken fernab der Heimat war streng, doch das Geld verhalf Millionen von Familien aus der Armut. Nun wächst eine neue Generation heran, die Werkhallen verabscheut. Ein …
-- [29.11., 05:30] **In der Schule des Hasses: Wie Stephen Miller zu Trumps Mann fürs Grobe wurde** — Donald Trump setzt seine Politik unbeirrt fort, wie die neusten Zollandrohungen zeigen. Keiner verkörpert den konfrontativen Kurs so wie sein neuer Stabschef Stephen Miller. Vom Werdegang eines Unversöhnlichen.
 
 ## BBC World
 
@@ -169,7 +170,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.11., 01:50] **The Indian 'Tamasha queen' whose fans paid for a show that never happened** — A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.
 - [28.11., 00:02] **Behind China's spectacular rise, voices who defied it say they are being drowned out** — China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.
 - [27.11., 19:42] **Weary of war but with no sign of backing down, Kyiv faces another punishing winter** — Ukraine settles in for another devastating winter as the questions persists: how will it all end?
-- [27.11., 17:46] **Severe Thanksgiving storms leave roads flooded and trees fallen** — Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.
 
 ## Guardian World
 
