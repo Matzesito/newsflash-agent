@@ -1,11 +1,13 @@
 # Feed-Schnappschuss
 
-Erstellt: 05.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 05.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [05.12., 06:31] **Bundesparteitag: Grüne wählen Parteivorsitz neu** — Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.
+- [05.12., 05:56] **138-mal "Kann mich nicht erinnern" von Nvidia-Chef** — Die Protokolle der nicht-öffentlichen Befragungen von Huang im US-Kongress sind mehr als 250 Seiten lang. Es offenbarten sich einige Erinnerungslücken beim Nvidia-Chef.
 - [05.12., 05:09] **tagesschau in 100 Sekunden**
 - [05.12., 03:31] **US-Kampfflugzeug bei Straße von Hormus abgestürzt** — Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.
 - [05.12., 03:03] **Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab** — Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.
@@ -29,39 +31,38 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [04.12., 19:58] **Nuklearexperte zur Explosion in russischer Atomanlage Sarow** — Die russische Atomanlage Sarow gilt als Hochsicherheitsanlage. Nach einem Brand versichern die Behörden, es sei keine Strahlung ausgetreten. Doch ob das glaubwürdig ist, müsse sich erst noch zeigen, sagt Nuklearexperte Kühn.
 - [04.12., 19:51] **Nordmazedonien: Eine Stadt wird von den Kühen befreit** — Kriva Planka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.
 - [04.12., 19:36] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Am Samstag ist es oft trüb durch Nebel oder Hochnebel und weitgehend trocken. Im höheren Bergland ist es häufiger, in den Niederungen nur vereinzelt sonnig. -2 Grad bis 8 Grad.
-- [04.12., 19:15] **EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum** — Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.
-- [04.12., 18:30] **In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit** — Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette …
 
 ## Deutschlandfunk
 
-- [05.12., 05:27] **Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als "gefährlichste Zeit"** — Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein "brisantes Angriffsverhalten von russischer Seite".
-- [05.12., 05:27] **Straße von Hormus - US-Kampfflugzeug abgestürzt - Pilot überlebt** — Ein F-16-Kampfflugzeug der US-Streitkräfte ist über der Straße von Hormus abgestürzt.
-- [05.12., 05:27] **Bündnis 90/Die Grünen - Neue Satzung nur in Teilen beschlossen** — Der Grünen-Bundesparteitag in Berlin hat die neue Parteisatzung in Teilen bestätigt, in mehreren wichtigen Punkten aber korrigiert.
-- [05.12., 05:27] **Russland - Auswärtiges Amt besorgt wegen Explosion in Atom-Institut** — Das Auswärtige Amt in Berlin hat die Explosion im russischen Atomforschungszentrum Sarow als besorgniserregend bezeichnet.
-- [05.12., 05:27] **USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt** — Der frühere Sicherheitsberater von US-Präsident Trump, Bolton, ist wegen der Weitergabe geheimer Informationen zu sechs Monaten Haft verurteilt worden.
-- [05.12., 05:27] **Fußball - DFB-Frauen besiegen Peru mit 10:0** — Die deutsche Fußball-Nationalmannschaft der Frauen hat die Auswahl aus Peru mit 10:0 besiegt.
-- [05.12., 05:27] **Fußball-Bundesliga - Bayern München besiegt Paderborn** — Im Freitagsspiel der Fußball-Bundesliga hat Bayern München mit 1:0 gegen Paderborn gewonnen. Das Tor erzielte der Franzose Michael Olise in der 11. Minute.
-- [05.12., 05:27] **ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben** — Der Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Das teilte seine Familie mit.
-- [05.12., 05:27] **USA - Oberstes Gericht lehnt Aufschub von Militärhinrichtung ab** — ​Das Oberste Gericht der USA hat den Weg für die Hinrichtung des früheren Armee-Majors Hasan frei ‌gemacht.
-- [05.12., 05:27] **Kreml - Putin reist nicht zu G20-Gipfel nach Miami** — Der russische Staatschef Putin wird nicht persönlich am G20-Gipfel in den USA teilnehmen.
-- [05.12., 05:27] **London - Kein verschärftes Klimaschutz-Regelwerk für Schifffahrt** — Mehr als einhundert Staaten haben sich bei einer Konferenz nicht auf ein verschärftes Klimaschutz-Regelwerk für die internationale Schifffahrt einigen können.
-- [05.12., 05:27] **Davos - EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum** — Die scheidende EZB-Präsidentin Lagarde soll den Vorsitz des Weltwirtschaftsforums in Davos übernehmen.
-- [05.12., 05:27] **Berlin - Bundestag verschärft Kontrollen an seinen Eingängen** — Der Bundestag verschärft seine Sicherheitsbestimmungen.
-- [05.12., 05:27] **Entwaffnung der Miliz - Ausschreitungen zwischen Hisbollah und Sicherheitskräften im Libanon** — Angesichts der geplanten Entwaffnung der Hisbollah im Libanon ist es zu Ausschreitungen zwischen Milizanhängern und Sicherheitskräften gekommen.
-- [05.12., 05:27] **Innere Sicherheit - Innenminister einigen sich auf Drohnenabwehrstrategie und unterstützten Hamburger Obdachlosen-Vorstoß** — Die Innenminister von Bund und Ländern haben sich auf ihrer Herbstsitzung in Hamburg auf ein Vorgehen gegen Drohnenattacken geeinigt. Der gemeinsame Entwurf für eine Drohnenabwehrstrategie sieht die Beschaffung von Technik, weitere …
-- [05.12., 05:27] **Wirtschaft - VW-Tarifstreit: IG Metall schlägt Fortsetzung im Januar vor** — Im Tarifstreit bei Volkswagen will die IG Metall die Verhandlungen nach dem Jahreswechsel fortsetzen.
-- [05.12., 05:27] **OLG Düsseldorf - Verfahren um Brandanschlag von Solingen wird nicht wieder aufgenommen** — Der rechtsradikal motivierte Brandanschlag im Jahr 1993 in Solingen wird vorerst juristisch nicht wieder aufgerollt.
-- [05.12., 05:27] **Reform - Was künftig in der Pflege gelten soll** — Um die Pflegeversicherung finanziell abzusichern, soll ein Spargesetz für 2027 kommen. Darauf haben sich die Regierungsfraktionen in Berlin geeinigt. Die Details im Einzelnen:
-- [05.12., 05:27] **Konferenz in Paris - Europäische Staaten weiten Sanktionen gegen russische Schattenflotte aus** — Die europäischen Staaten wollen ihre Sanktionen gegen die russische Schattenflotte ausweiten.
-- [05.12., 05:27] **Huang-Affäre - Nvidia verschiebt Quartalsbericht** — Der in Turbulenzen geratene KI-Chiphersteller Nvidia hat die Einreichung seines Quartalsberichts bei der US-Börsenaufsicht SEC verschoben.
-- [05.12., 05:27] **Russische Bedrohung - Österreich verlängert Wehrdienst auf neun Monate** — In Österreich soll der Wehrdienst von sechs auf neun Monate verlängert werden.
-- [05.12., 05:27] **Nahost - Machtkampf im Irak - Al-Sadr mobilisiert Zehntausende für Regierung** — Im Irak haben sich zehntausende Anhänger des schiitischen Geistlichen und Politikers al-Sadr hinter die Regierung gestellt.
-- [05.12., 05:27] **Aachen - Träger von Internationalem Karlspreis 2027 wird heute bekanntgegeben** — In Aachen wird heute bekanntgegeben, wer im kommenden Jahr den Internationalen Karlspreis erhält.
-- [05.12., 05:27] **USA - US-Präsident Trump begnadigt Billie Holiday posthum** — Fast 80 Jahre nach einer Verurteilung wegen Drogenbesitzes hat US-Präsident Trump die Jazz-Sängerin Billie Holiday posthum begnadigt.
-- [05.12., 05:27] **Bratislava - DHB-Frauen starten mit Sieg in die Handball-EM** — Die deutschen Handballerinnen sind mit einem Sieg in die Europameisterschaft gestartet. Das Team von Bundestrainer Markus Gaugisch besiegte in Bratislava Schweden mit 29:23.
+- [05.12., 06:13] **Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als "gefährlichste Zeit"** — Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein "brisantes Angriffsverhalten von russischer Seite".
+- [05.12., 06:13] **Straße von Hormus - US-Kampfflugzeug abgestürzt - Pilot überlebt** — Ein F-16-Kampfflugzeug der US-Streitkräfte ist über der Straße von Hormus abgestürzt.
+- [05.12., 06:13] **Bündnis 90/Die Grünen - Neue Satzung nur in Teilen beschlossen** — Der Grünen-Bundesparteitag in Berlin hat die neue Parteisatzung in Teilen bestätigt, in mehreren wichtigen Punkten aber korrigiert.
+- [05.12., 06:13] **Russland - Auswärtiges Amt besorgt wegen Explosion in Atom-Institut** — Das Auswärtige Amt in Berlin hat die Explosion im russischen Atomforschungszentrum Sarow als besorgniserregend bezeichnet.
+- [05.12., 06:13] **USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt** — Der frühere Sicherheitsberater von US-Präsident Trump, Bolton, ist wegen der Weitergabe geheimer Informationen zu sechs Monaten Haft verurteilt worden.
+- [05.12., 06:13] **Fußball - DFB-Frauen besiegen Peru mit 10:0** — Die deutsche Fußball-Nationalmannschaft der Frauen hat die Auswahl aus Peru mit 10:0 besiegt.
+- [05.12., 06:13] **Fußball-Bundesliga - Bayern München besiegt Paderborn** — Der FC Bayern München hat im Freitagsspiel der Fußball-Bundesliga mit 1:0 gegen den SC Paderborn 07 gewonnen. Das Tor erzielte der Franzose Michael Olise in der 11. Minute.
+- [05.12., 06:13] **ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben** — Der Komponist und Musikproduzent Ralph Siegel ist tot. Er starb im Alter von 81 Jahren, wie seine Familie mitteilte. Siegel gehörte über Jahrzehnte zu den prägenden Figuren der deutschsprachigen Unterhaltungsmusik.
+- [05.12., 06:13] **USA - Oberstes Gericht lehnt Aufschub von Militärhinrichtung ab** — ​Das Oberste Gericht der USA hat den Weg für die Hinrichtung des früheren Armee-Majors Hasan frei ‌gemacht.
+- [05.12., 06:13] **Kreml - Putin reist nicht zu G20-Gipfel nach Miami** — Der russische Staatschef Putin wird nicht persönlich am G20-Gipfel in den USA teilnehmen.
+- [05.12., 06:13] **London - Kein verschärftes Klimaschutz-Regelwerk für Schifffahrt** — Mehr als einhundert Staaten haben sich bei einer Konferenz nicht auf ein verschärftes Klimaschutz-Regelwerk für die internationale Schifffahrt einigen können.
+- [05.12., 06:13] **Davos - EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum** — Die scheidende EZB-Präsidentin Lagarde soll den Vorsitz des Weltwirtschaftsforums in Davos übernehmen.
+- [05.12., 06:13] **Berlin - Bundestag verschärft Kontrollen an seinen Eingängen** — Der Bundestag verschärft seine Sicherheitsbestimmungen.
+- [05.12., 06:13] **Entwaffnung der Miliz - Ausschreitungen zwischen Hisbollah und Sicherheitskräften im Libanon** — Angesichts der geplanten Entwaffnung der Hisbollah im Libanon ist es zu Ausschreitungen zwischen Milizanhängern und Sicherheitskräften gekommen.
+- [05.12., 06:13] **Innere Sicherheit - Innenminister einigen sich auf Drohnenabwehrstrategie und unterstützten Hamburger Obdachlosen-Vorstoß** — Die Innenminister von Bund und Ländern haben sich auf ihrer Herbstsitzung in Hamburg auf ein Vorgehen gegen Drohnenattacken geeinigt. Der gemeinsame Entwurf für eine Drohnenabwehrstrategie sieht die Beschaffung von Technik, weitere …
+- [05.12., 06:13] **Wirtschaft - VW-Tarifstreit: IG Metall schlägt Fortsetzung im Januar vor** — Im Tarifstreit bei Volkswagen will die IG Metall die Verhandlungen nach dem Jahreswechsel fortsetzen.
+- [05.12., 06:13] **OLG Düsseldorf - Verfahren um Brandanschlag von Solingen wird nicht wieder aufgenommen** — Der rechtsradikal motivierte Brandanschlag im Jahr 1993 in Solingen wird vorerst juristisch nicht wieder aufgerollt.
+- [05.12., 06:13] **Reform - Was künftig in der Pflege gelten soll** — Die Fraktionen von Union und SPD haben sich auf Änderungen am Gesetzentwurf zur Stabilisierung der Pflegeversicherung verständigt. Damit werden harte Einschnitte bei Unterstützungsleistungen im kommenden Jahr vermieden. Das Gesetz soll …
+- [05.12., 06:13] **Konferenz in Paris - Europäische Staaten weiten Sanktionen gegen russische Schattenflotte aus** — Die europäischen Staaten wollen ihre Sanktionen gegen die russische Schattenflotte ausweiten.
+- [05.12., 06:13] **Huang-Affäre - Nvidia verschiebt Quartalsbericht** — Der in Turbulenzen geratene KI-Chiphersteller Nvidia hat die Einreichung seines Quartalsberichts bei der US-Börsenaufsicht SEC verschoben.
+- [05.12., 06:13] **Russische Bedrohung - Österreich verlängert Wehrdienst auf neun Monate** — In Österreich soll der Wehrdienst von sechs auf neun Monate verlängert werden.
+- [05.12., 06:13] **Nahost - Machtkampf im Irak - Al-Sadr mobilisiert Zehntausende für Regierung** — Im Irak haben sich zehntausende Anhänger des schiitischen Geistlichen und Politikers al-Sadr hinter die Regierung gestellt.
+- [05.12., 06:13] **Aachen - Träger von Internationalem Karlspreis 2027 wird heute bekanntgegeben** — In Aachen wird heute bekanntgegeben, wer im kommenden Jahr den Internationalen Karlspreis erhält.
+- [05.12., 06:13] **USA - US-Präsident Trump begnadigt Billie Holiday posthum** — Fast 80 Jahre nach einer Verurteilung wegen Drogenbesitzes hat US-Präsident Trump die Jazz-Sängerin Billie Holiday posthum begnadigt.
+- [05.12., 06:13] **Bratislava - DHB-Frauen starten mit Sieg in die Handball-EM** — Die deutschen Handballerinnen sind mit einem Sieg in die Europameisterschaft gestartet. Das Team von Bundestrainer Markus Gaugisch besiegte in Bratislava Schweden mit 29:23.
 
 ## FAZ
 
+- [05.12., 06:12] **USA unter Trump: Supreme Court ermöglicht Hinrichtung von Fort-Hood-Attentäter** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [05.12., 05:00] **F.A.Z. MACHTPROBE: Codename Lazarus: Warum Nordkorea so gut hacken kann** — Kim Jong-un finanziert sein Atomprogramm auch mit gestohlenen Kryptowährungen. Wer ist die Lazarus-Hackertruppe und warum hält sie niemand auf?
 - [05.12., 04:57] **Ausgang Versperrt: Mindestens 26 Tote bei Brand in Autobahntunnel in China** — Ein Lkw gerät in Brand und versperrt anderen Fahrzeugen den Weg aus einem Autobahntunnel in Südchina. Mehr als 20 Menschen sterben – und noch ist unklar, ob sich am Unglücksort weitere Opfer befinden.
 - [05.12., 04:25] **Liveblog Ukrainekrieg: London und Paris sprechen nach mutmaßlichem Fake-Telefonat von „neuem Tiefpunkt“** — Gemeinsame Erklärung: Kreml will von Friedensbemühungen ablenken +++ Kiew: Tote und Verletzte bei neuen russischen Angriffen +++ Putin kommt nicht nach Miami für den G-20-Gipfel +++ alle Neuigkeiten im Liveblog
@@ -84,12 +85,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [04.12., 21:12] **Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln** — Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.
 - [04.12., 21:01] **Balzacs „Sarrasine“: Vom Schicksal, französisch zu sein** — Ein Meisterwerk der Liebesverhinderung, ein Fest der Illusionsdurchbrechung: Honoré de Balzacs große Erzählung „Sarrasine“ liegt nun in Elisabeth Edls neuer, angemessen nüchterner Übersetzung vor.
 - [04.12., 20:54] **Zweite Liga: Stille Nullnummer zwischen Bielefeld und Dresden** — Als Reaktion auf den Polizeieinsatz solidarisieren sich auch die Fans von Arminia Bielefeld mit den Ultras von Dynamo Dresden. Die Partie endet torlos. Energie Cottbus verlässt die Abstiegsränge.
-- [04.12., 20:51] **USA unter Trump: Supreme Court ermöglicht Hinrichtung von Fort-Hood-Attentäter** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [04.12., 20:50] **Wetter in Frankfurt: Der November brachte viel Regen und überraschende Kälte** — Fast hätte der zurückliegende Monat wettertechnisch eine kleine Sensation geliefert. Doch während es rundherum durchschnittlich zu kalt war, blieb in Frankfurt alles beim Alten.
 - [04.12., 20:40] **Zum Tod von Ralph Siegel: Der ESC war sein Leben** — Hunderte Hits gehen auf sein Konto, doch sein Lebensthema war der Eurovision Song Contest. Am Freitag ist Ralph Siegel im Alter von 81 Jahren in München gestorben.
 
 ## Spiegel
 
+- [05.12., 06:28] **Uno-Botschafter Mike Waltz wird Donald Trumps neuer Pressesprecher** — Nach dem Abgang von Katie Zacharia war der wichtige Posten im Weißen Hauses wochenlang unbesetzt. Nun wird der US-Botschafter bei der Uno, Mike Waltz, neuer Sprecher des Präsidenten. Im Frühjahr 2025 machte er Schlagzeilen mit einer …
 - [05.12., 05:30] **Brettspiele für Reisefans: Sieben Geschenkideen zu Weihnachten** — SPIEGEL-Spieleexpertin Maren Hoffmann hat heute außergewöhnliche Ideen für alle, die das Reisen lieben und gern mal Fernweh haben: Kommen Sie mit auf einen Trip um die Welt!
 - [05.12., 05:30] **Tipps für Ausflüge im Advent: Der perfekte Weihnachtsmarktbesuch mit Glühwein, Bratwurst und Geschenke-Shopping** — Wie erkenne ich gute Bratwurst schon auf dem Grill? Gibt es Glühwein auch in lecker? Und wo finde ich die besten Geschenke? Wir haben Menschen gefragt, die sich auskennen. Hier sind ihre Tipps für richtig gute Ausflüge im Advent.
 - [05.12., 05:13] **Blitzer in Berlin erfasst in zwei Wochen rund 7200 Verstöße** — Wegen einer bröckelnden Fassade ist eine Straße in Berlin teilweise gesperrt. Da viele Autofahrer trotzdem weiterfahren, registriert ein eigens aufgestellter Blitzer Verstöße im Minutentakt. Die Bußgelder summieren sich bislang auf 360.000 …
@@ -114,28 +115,29 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [04.12., 19:42] **John Bolton: Sechs Monate Haft für Donald Trumps Ex-Berater** — Er behielt offenbar geheime Dokumente für seine Memoiren und teilte sie mit Verwandten: Der ehemalige Nationale Sicherheitsberater von Donald Trump ist zu einer Haftstrafe von sechs Monaten verurteilt worden.
 - [04.12., 19:12] **Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern** — In Sachsen erfolgreich, sogar in der eigenen Partei umstritten. Maximilian Krah wechselt den AfD-Landesverband. Eine »Flucht« sei das allerdings nicht, sagte er.
 - [04.12., 19:08] **Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin** — Christine Lagarde war schon französische Wirtschafts- und Finanzministerin, IWF-Chefin und EZB-Präsidentin. Nächster Job: die Leitung des Weltwirtschaftsforums in Davos.
-- [04.12., 18:56] **El Niño: Studie zeigt, wie stark die Erderwärmung ihn verstärkt** — Die zerstörerischen Folgen des Super-El-Niño erreichen in diesen Wochen ihren Höhepunkt, der Weltwetterorganisation gehen langsam die Superlative aus. Eine Studie beziffert erstmals den Einfluss der Klimakrise.
 
 ## Zeit
 
-- [05.12., 05:37] **UN: UN-Botschafter Waltz wird Pressesprecher im Weißen Haus**
-- [05.12., 05:35] **Ex-Manager wird 70 Jahre alt: Allofs über starke Werder-Saison: «Träumen ist erlaubt!»**
-- [05.12., 05:31] **Gwendolyn Sasse: »Es geht gar nicht um Russland. Es geht die ganze Zeit um uns«** — Schon seit Rilkes Zeiten verklären die Deutschen Russland, sagt die Sozialwissenschaftlerin Gwendolyn Sasse. Warum hat sich daran seit Kriegsbeginn so wenig geändert?
-- [05.12., 05:31] **Gwendolyn Sasse: »Es geht gar nicht um Russland. Es geht die ganze Zeit um uns«** — Schon seit Rilkes Zeiten verklären die Deutschen Russland, sagt die Sozialwissenschaftlerin Gwendolyn Sasse. Warum hat sich daran seit Kriegsbeginn so wenig geändert?
-- [05.12., 05:31] **Bevölkerung: Einbürgerungen dauern in einigen Kommunen lange**
-- [05.12., 05:30] **Medizinisches Personal im Krankenhaus: »Das fühlt sich an wie ein großer Mittelfinger«** — Ein AfD-Ministerpräsident in Sachsen-Anhalt? Ärzte und Pfleger mit Migrationsgeschichte erzählen, was das für sie bedeuten würde – und ob sie bleiben wollen.
-- [05.12., 05:30] **Sprache: «Stampf», «grübel»: Wie eine Rostockerin die Sprache prägte**
-- [05.12., 05:24] **Ukraine-Krieg: Kiew: Tote und Verletzte bei neuen russischen Angriffen**
-- [05.12., 05:15] **Irankrieg: US-Kampfjet stürzt nahe Straße von Hormus ab** — Laut Donald Trump konnte der Pilot eines Kampfjets gerettet werden, der nahe der Straße von Hormus abstürzte. Saudi-Arabien schießt eine Huthi-Rakete ab. Das Liveblog
-- [05.12., 05:15] **Südamerika-Reise: «Viel Spielfreude»: DFB-Team siegt zweistellig gegen Peru**
-- [05.12., 05:12] **Fotografie: Bilder des Tages**
-- [05.12., 05:05] **Verkehr: Elsenbrücke: Fahrspuren wegen Bauarbeiten gesperrt**
-- [05.12., 03:46] **Rassemblement National: Frankreich ermittelt gegen frühere Mitarbeiter von Marine Le Pen** — Für Wahlkampagnen von Le Pens Partei Rassemblement National sollen zwei ihrer früheren Mitarbeiter Gelder veruntreut haben. Auch illegale Darlehen werden untersucht.
-- [05.12., 03:43] **Regierungskoalition: Klingbeil warnt Union vor Blockade der Einkommensteuerreform** — Die Reform der Einkommensteuer soll am 1. Januar in Kraft treten, nun stellt die Union neue Forderungen. Bundesfinanzminister Lars Klingbeil warnt: »Die Zeit wird knapp.«
-- [05.12., 01:17] **Migration: Einsatzkräfte bergen 23 Tote vor der Küste Tunesiens** — Beim Versuch, von Nordafrika übers Mittelmeer nach Europa zu gelangen, sind mindestens 23 Menschen gestorben. Helfer konnten 14 Menschen retten. Das Boot ging unter.
+- [05.12., 06:11] **Bundesparteitag: Grüne korrigieren Satzungsänderung aus dem Sommer** — Die Grünen haben Teile einer geplanten Satzungsänderung abgelehnt. Ziel sei es, der Partei »neue Wirksamkeit« zu geben, sagte Parteichef Felix Banaszak.
+- [05.12., 06:07] **Ex-Torwart vor Schalke-Spiel: Weidenfeller kritisiert BVB: «Nicht auf den Punkt da»**
+- [05.12., 06:03] **Weißes Haus: UN-Botschafter Waltz wird Trumps neuer Pressesprecher**
+- [05.12., 06:02] **Nachrichtenpodcast: Die CDU zwischen Brandmauer und Machtfrage** — Die CDU in Sachsen-Anhalt ringt um ihren Kurs. Wie werden die Abgeordneten bei der Ministerpräsidentenwahl abstimmen? Und: Wer wird DOSB-Präsident?
+- [05.12., 06:01] **Krieg in der Ukraine: Europäer und Nato drängen Russland zu »unverzüglichen« Verhandlungen** — Nato, EU, Deutschland und vier weitere europäische Staaten richten einen gemeinsamen Appell an Russland. Sie seien sich »völlig einig« und verlangten Friedensgespräche.
+- [05.12., 06:00] **Ulrich Siegmund: Showdown in Magdeburg: »Es herrscht totale Verunsicherung«** — Die Wahl des ersten AfD-Ministerpräsidenten steht bevor. Wie das das Land verändern würde. Und ob die SPD mit 111 Thesen aus der Krise kommt. Unser Thema am Roundtable
+- [05.12., 06:00] **Terrorangriff: Auch Ausländer: Geiselnahme an Kupfermine in Pakistan**
+- [05.12., 06:00] **Wildparks unter Druck: Angst vor dem Aus: Wildpark Schorfheide fehlen Besucher**
+- [05.12., 06:00] **Erholung mit Einschränkungen: IW-Prognose: Wirtschaftswachstum verlangsamt sich 2027**
+- [05.12., 06:00] **Innere Sicherheit: Weihnachtsmärkte - Hamburger Polizei hat Gefährder im Fokus**
+- [05.12., 05:55] **Fußball-Bundesliga: Wegen der Auswärtsmisere: Kompany als Paderborns Anwalt**
+- [05.12., 05:48] **DFB-Pokal : Der Pokal hat seine eigenen Schießbuden** — Raufereien, Flutlicht, Sensationen und David gegen Goliath: Das kann nur der DFB-Pokal. Unser Kolumnist liebt es. Nur eine Regeländerung, die fehlt dem Wettbewerb.
+- [05.12., 05:48] **DFB-Pokal : Der Pokal hat seine eigenen Schießbuden** — Raufereien, Flutlicht, Sensationen und David gegen Goliath: Das kann nur der DFB-Pokal. Unser Kolumnist liebt es. Nur eine Regeländerung, die fehlt dem Wettbewerb.
+- [05.12., 05:45] **Musik-Legende aus Katalonien: Opern-Ikone Carreras wird 80 – aber noch lange nicht leise**
+- [05.12., 05:45] **»Kabale und Liebe«: Friedrich Schiller, der Chiller** — »Kabale und Liebe« ist ein Klassiker der hochgedrehten Dauererregung. In Hamburg und Berlin hat man ihn nun stoisch ruhiggestellt.
 
 ## NZZ
 
+- [05.12., 06:24] **Ein Stern verglüht** — Jensen Huangs Anhörung vor dem Senat wurde zum Desaster. Aber sie offenbarte nur, wie sehr sich der Nvidia-Chef in seiner Selbstüberschätzung schon längst verrannt hatte.
+- [05.12., 06:04] **LIVE-TICKER - Die USA nach den Midterms: Mike Waltz wird neuer Pressesprecher des Weissen Hauses** — Die neuesten Meldungen aus den USA während der zweiten Amtszeit von Präsident Donald Trump.
 - [05.12., 05:30] **Eskalation der Desinformation: Russland unterschiebt Europa Angriffspläne** — Zuerst veröffentlichte der russische Aussenminister einen antieuropäischen Aufsatz. Dann folgte das Transkript eines angeblichen Telefongesprächs zwischen dem französischen Präsidenten und dem britischen Premierminister. Was passiert …
 - [05.12., 05:30] **Die Schweizer Fussballerinnen brennen auf das Rückspiel gegen Österreich – es steht mehr als die WM-Qualifikation auf dem Spiel** — Die Schweiz muss nach dem 0:1 im Hinspiel gewinnen, um sich für die WM zu qualifizieren. Der Ausgang des Spiels wird wegweisend für die Zukunft des Schweizer Frauenfussballs sein.
 - [05.12., 05:30] **Europa will den Druck auf Russlands Schattenflotte erhöhen** — Auf Initiative Frankreichs und Grossbritanniens planen die Verbündeten der Ukraine schärfere Massnahmen gegen russische Erdölexporte. Doch Moskau hat sich auf die neue Lage eingestellt. Zum Schutz seiner Tanker setzt es inzwischen auch …
@@ -150,15 +152,20 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [05.12., 05:30] **Iran baut seinen Sicherheitsapparat um: Die Revolutionswächter gewinnen noch mehr Macht** — Die mächtige Schattenarmee zementiert laut Experten ihren Einfluss. Doch die Nachfolgekämpfe in den Machtzentren Teherans toben weiterhin. Denn auf die wichtigste strategische Frage hat das Regime bis jetzt keine Antwort.
 - [05.12., 05:30] **Wahlen für das Bundesgericht: Stunde der Wahrheit für Beatrice van de Graaf** — Am Dienstag entscheidet die Bundesversammlung, ob sie Beatrice van de Graaf wiederwählen soll. Die Richterin hat wegen einer geheimen Liebesaffäre mit einem Kollegen ihre Amtspflichten verletzt. Die Frage ist: Müssen sich Bundesrichter an …
 - [05.12., 05:30] **Das Ende der Illusionen: Russland und der Rest Europas stehen sich so fremd gegenüber wie nie seit dem Kalten Krieg** — Der russische Grossangriff auf die Ukraine hat die Beziehungen zwischen Moskau und dem Westen zutiefst zerrüttet. Die gegenseitige Entfremdung ist aber älter. Weder für Europa noch für die vom Krieg gezeichnete russische Gesellschaft gibt …
-- [05.12., 05:30] **DATENANALYSE - Die Spanien-Wahl zeigt: Die Jugend will ein anderes Land – und auch Frauen wählen rechter** — Spanien ist bei der Parlamentswahl nach rechts gerückt. Damit endet die Ära von Pedro Sánchez. Karten und Grafiken zeigen, wie es zum Machtwechsel kam und was das Wahlverhalten der Spanier über den politischen Wandel in Europa verrät.
-- [05.12., 05:30] **Seit Jahrhunderten wollen Lärmgegner das «Chlaus-Chlöpfe» verbieten. Doch es knallt bis heute** — Kaum hat sich das Stimmvolk für ein Verbot von lautem Feuerwerk ausgesprochen, kracht es in der Schweiz schon wieder: Am Samichlaustag werden traditionell die Geisseln «gchlöpft».
 
 ## BBC World
 
+- [05.12., 04:57] **Pilot rescued after US fighter jet downed in Strait of Hormuz** — Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".
 - [05.12., 04:48] **Ex-Trump adviser John Bolton jailed for mishandling classified material** — Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.
+- [05.12., 04:44] **Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony** — Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
 - [05.12., 03:34] **Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress** — The US president called chips "the most powerful weapon in the world" and said Huang must be protected.
+- [05.12., 03:08] **The biggest revelations of Jensen Huang's week in Washington** — The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.
 - [05.12., 03:00] **US Supreme Court will not stop Fort Hood attacker's execution** — Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.
+- [05.12., 02:42] **'It's unfair': South Africans voted for change and some are not happy the ANC is back** — Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.
+- [05.12., 02:32] **Warren Buffett made billions - here's what you can learn from his approach to money** — Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.
 - [05.12., 02:32] **Second US judge blocks Trump's plan to build giant arch** — The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.
+- [05.12., 01:11] **The air in our city is now so toxic, we limit our three-year-old's time outside** — Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.
+- [05.12., 00:00] **Why are Cubans scavenging for goods on a beach?** — The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.
 - [04.12., 22:55] **Trump posthumously pardons jazz legend Billie Holiday** — Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.
 - [04.12., 22:32] **BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms** — There has been a backlash against extending the TV licence to cover streaming services.
 - [04.12., 22:14] **Nvidia shares tumble and US markets slide on ongoing AI concerns** — Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.
@@ -167,19 +174,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [04.12., 20:02] **She spent millions on her ex-husband and his family - then they brutally killed her** — The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.
 - [04.12., 19:34] **Russia's claims of Burnham-Macron call 'a new low', say UK and France** — The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.
 - [04.12., 19:19] **Five killed in explosion at Russian nuclear centre, officials say** — Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
+- [04.12., 18:17] **Chris Hemsworth charged at by man at Avengers event** — Australian police have charged a 27-year-old with causing public nuisance.
 - [04.12., 17:52] **From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria** — The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.
 - [04.12., 17:00] **How deadly riots in Indonesia's Papua region unfolded** — Police say at least 62 people were killed and more than 50 of them were civilians.
 - [04.12., 15:59] **Surprise 6,000 fall in US jobs in November ahead of Fed rate decision** — Economists had expected the economy to add 90,000 in the month.
 - [04.12., 15:55] **Botswana Star diamond set for world tour before it is cut up and auctioned** — The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.
 - [04.12., 15:52] **Two people and dog rescued from fast moving floodwaters in Arizona** — Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.
-- [04.12., 15:19] **What we know about deadly accident at Russian nuclear centre** — Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
-- [04.12., 14:37] **Remains of another 21 infants found at former mother-and-baby home** — A total of 130 children's bodies have now been found since the operation started in July 2025.
-- [04.12., 14:26] **Wall Street to launch all-night share trading** — Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.
-- [04.12., 10:59] **Young Africans increasingly keen to study and work in China, report shows** — Economic and educational opportunities remain key drivers of migration in several African countries.
-- [04.12., 06:10] **Australian grocery giant Woolworths misled customers with fake discounts, court rules** — Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.
-- [04.12., 02:51] **Number of billionaires hits record high, banking giant says** — The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.
-- [04.12., 02:41] **Carney abandons 2030 climate target as his major projects bill advances** — Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.
-- [04.12., 01:19] **New York City to ban fast e-bikes after fatal crashes** — New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.
 
 ## Guardian World
 
