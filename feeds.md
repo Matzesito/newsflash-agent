@@ -1,8 +1,8 @@
 # Feed-Schnappschuss
 
-Erstellt: 06.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 06.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 22 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 23 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
@@ -60,6 +60,8 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## FAZ
 
+- [06.12., 06:10] **das geopolitik-briefing der f.a.z.: Wie das All zum Kriegsschauplatz wird** — Ein Signal bricht ab, Drohnen fliegen ohne Koordinaten, Navigationssysteme fallen aus, und niemand weiß, ob hier eine technische Störung, ein Cyberangriff oder der Einsatz einer Waffe vorliegt.
+- [06.12., 06:10] **Videopodcast Löhr & Pennekamp: „Das Erbe der Regierung Merz-Klingbeil wird sinkender Lebensstandard sein“** — Vor zwei Jahren wurde Christian Lindner als Finanzminister der Ampelkoalition entlassen. Jetzt spricht er über die Gefahren der Rekordschulden und seinen Wechsel in den Autohandel. Bereitet der FDP-Mann sein Comeback vor?
 - [06.12., 05:01] **Bücher-Podcast: „Vanilla Kiss“-Deo und Empathie durch Körpertausch** — Was wünscht sich ein schüchternes Mädchen im Kindergarten? Mit der starken Freundin in schlimmen Momenten einfach die Körper tauschen zu können. Ubin Eoh spielt diese Idee in „Honey und Blondie“ konsequent durch.
 - [06.12., 05:00] **New York: Tausende protestieren nach tödlicher U-Bahn-Attacke** — Drei Jugendliche sollen einen chinesischen Einwanderer in der New Yorker U-Bahn so schwer verletzt haben, dass er starb. Tausende demonstrieren gegen Hass und fordern mehr Sicherheit im Nahverkehr.
 - [06.12., 02:38] **4:1 gegen Celta Vigo: FC Barcelona hält Kurs auf die Meisterschaft** — Beim 4:1 gegen Celta Vigo treffen Gavi, Anthony Gordon und zweimal Raphinha. Hansi Flicks Barcelona setzt sich damit an der Spitze der spanischen Liga weiter ab.
@@ -83,8 +85,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [05.12., 18:07] **Gaming bei Nhow: Zocken im Hotelzimmer** — Gaming-PC und Playstation: Das Nhow-Hotel in Frankfurt bietet speziell ausgestattete Gaming-Zimmer an. Ein Konzept, das Zukunft hat?
 - [05.12., 18:05] **CDU Sachsen-Anhalt: Und dann spricht ein Redner die drängende AfD-Frage an** — Der erbitterte Streit in der sachsen-anhaltischen CDU ist entschieden: Sepp Müller übernimmt die Parteiführung – und kündigt die Rückkehr eines alten Bekannten an.
 - [05.12., 18:02] **Sieg gegen Gladbach: Joker Schick lässt in der Schlussphase die Muskeln spielen** — Lange sieht Gladbach in Leverkusen wie der sichere Sieger aus. Doch dann wird Torgarant Patrik Schick eingewechselt – und stellt das Spiel mit drei Toren auf den Kopf.
-- [05.12., 17:52] **Spätes Gegentor: Auch mit neuem Trainer verschärft sich Unions Krise** — Neuer Coach, altes Leid: Union Berlin gelingt auch unter Jess Thorup nicht der ersehnte Sieg. Im Gegenteil. Der HSV versetzt das Publikum in der Alten Försterei spät in kollektive Schockstarre.
-- [05.12., 17:42] **1:1 Gegen Hoffenheim: Kleiner Dämpfer für Freiburgs Höhenflug** — Der SC Freiburg bleibt zwar in der Spitzengruppe der Bundesliga, verpasst aber einen Heimsieg gegen die TSG Hoffenheim. SC-Routinier Grifo erzielt sein erstes Saisontor.
 
 ## Spiegel
 
@@ -116,21 +116,21 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Zeit
 
-- [06.12., 05:30] **Notfälle auf Nord- und Ostsee: Wenn Seeleute in Not geraten: Auch die Psyche braucht Hilfe**
-- [06.12., 05:30] **Silvester-Feuerwerk: Böllerverbot in Berlin? Wegner will bundesweite Lösung**
-- [06.12., 05:30] **Schulpflicht: Drese will wiederholtes Schulschwänzen mehr in Blick nehmen**
-- [06.12., 05:30] **Fußball-Bundesliga: Matthäus empfiehlt Eintracht-Ass Knauff für DFB-Team**
-- [06.12., 05:20] **Key-Account-Manager: »Ich wurde für ein Bewerbungsgespräch ins Silicon Valley eingeflogen«** — Ralf, 58, hat nie studiert, trotzdem verdient der Key-Account-Manager so gut, dass er eine Doppelhaushälfte und ein Depot von einer Million Euro besitzt. Der Kontoauszug
-- [06.12., 05:18] **Ehemaliger Bundeskanzler: Olaf Scholz sucht neue Freunde** — Die Weltordnung wankt, Deutschland braucht neue Verbündete. Ex-Kanzler Scholz will sie auf der Südhalbkugel finden – und damit in Willy Brandts Fußstapfen treten.
-- [06.12., 05:15] **Fußball-Bundesliga: Mainz und Urs Fischer wieder der RB-Schreck**
-- [06.12., 05:05] **Adventszeit: Verkaufsoffener Sonntag lädt ein für Weihnachtseinkäufe**
-- [06.12., 05:00] **Parlament und Partei: AfD-Landtagspräsident in Magdeburg will Parteiamt behalten**
-- [06.12., 05:00] **Klimawandel: Weiße Weihnacht: Ein Wunschtraum, der wegtaut**
-- [06.12., 04:54] **Hinrichtung von Nidal Hasan: Donald Trump nennt Fort-Hood-Hinrichtung »Akt der Gerechtigkeit«** — Nach der Hinrichtung in Fort Hood sagte auch eine Polizistin, sie feiere Gerechtigkeit. Hasans Pflichtverteidiger warf Trump vor, den Rechtsstaat ausgehöhlt zu haben.
-- [06.12., 04:34] **Venezuela: Wagenkolonne von Venezuelas Oppositionsführerin Machado angegriffen** — Mutmaßliche Maduro-Anhänger haben einen Konvoi der Oppositionsführerin mit Steinen beworfen. Das seien »die letzten Zuckungen« des Regimes, sagte Machado.
-- [06.12., 03:28] **Abschlagsfreie Frührente: Junge Union nennt Rentenkompromiss »einen Witz«** — Der Chef der Jungen Union hat den Koalitionskompromiss zur abschlagsfreien Frührente kritisiert. Winkel forderte langfristige Lösungen statt »kurzfristigen Murks«.
-- [06.12., 01:44] **Irankrieg: US-Militär prüft offenbar Eigenbeschuss nach Absturz von US-Kampfjet** — Medienberichten zufolge prüft das US-Militär Eigenbeschuss beim F-16-Absturz nahe Hormus. Saudi-Arabien macht Huthis für Hafenangriff verantwortlich. Mehr im Liveblog
-- [06.12., 01:40] **AfD in Sachsen-Anhalt: CDU-Generalsekretärin warnt Magdeburger Abgeordnete vor Wahl Siegmunds** — Wer den AfD-Kandidaten zum Ministerpräsidenten wähle, habe in der CDU nichts mehr verloren, sagt Generalsekretärin Franziska Hoppermann. Auch Bundesministerinnen mahnen.
+- [06.12., 06:36] **Ministerpräsidentenwahl in Sachsen-Anhalt: Bundesjustizministerin Hubig fordert Prüfung eines AfD-Verbots** — Zur Ministerpräsidentenwahl in Sachsen-Anhalt fordert Stefanie Hubig, ein AfD-Verbot »systematisch zu prüfen«. Sie rief alle Abgeordneten dazu auf, mit Nein zu stimmen.
+- [06.12., 06:23] **Unfall im Landkreis Augsburg: Anhänger mit Autos kippt auf A8 um**
+- [06.12., 06:07] **Unfall: Auto überschlägt sich und landet vor Burger-Laden**
+- [06.12., 06:06] **Fußball-Bundesliga: Dahmen hofft auf Rückkehr zu Klopp: «Auf ganz gutem Weg»**
+- [06.12., 06:05] **SC Freiburg gegen Hoffenheim: Nach Ilzers Wechsel-Trick: Verletzungsregel ärgert Schuster**
+- [06.12., 06:04] **Unser Personal Trainer: Das Streicheln des Tennisballs mit nackten Füßen** — Nein, so heißt kein neuer Roman, sondern unsere Sportübung der Woche. Unser Coach zeigt, wie Sie Ihre Füße trainieren und Ihrer Koordination etwas Gutes tun.
+- [06.12., 06:04] **Unser Personal Trainer: Das Streicheln des Tennisballs mit nackten Füßen** — Nein, so heißt kein neuer Roman, sondern unsere Sportübung der Woche. Unser Coach zeigt, wie Sie Ihre Füße trainieren und Ihrer Koordination etwas Gutes tun.
+- [06.12., 06:00] **Erfahrung von Auswanderern: »The past is a foreign country«: Was in der Heimat jetzt anders ist** — Was hat sich in Großbritannien, Irland und den USA verändert, seit wir nach Deutschland gekommen sind? Das Spotlight-Team zieht Bilanz.
+- [06.12., 06:00] **«Ein bisschen Frieden»: Große Trauer um Schlagerlegende Ralph Siegel**
+- [06.12., 06:00] **Arbeit & Soziales: Nach Einkommensprüfung: Jobcenter kürzt Geld für Ukrainer**
+- [06.12., 06:00] **Demonstrationen: Minister warnt vor Linksextremisten bei Jugendprotesten**
+- [06.12., 06:00] **Schnee an den Feiertagen: Wie oft gab es weiße Weihnachten in den vergangenen Jahren?**
+- [06.12., 05:59] **Sanierungsstau an Theatern und Opern: Hochkultur mit Wasserschaden** — Eine ZEIT-Recherche zeigt, wie marode Deutschlands Theater und Opernhäuser sind – und was ihnen helfen kann. Und: Was erleben Seeleute in der Straße von Hormus?
+- [06.12., 05:58] **Pflegeversicherung: Deutlich mehr neue Pflegeanträge vor geplanter Reform** — Die Pflegereform der schwarz-roten Koalition soll zum 1. Januar 2027 greifen. Bei den Pflegekassen gehen mehrere Zehntausend Anträge mehr ein als im Vorjahreszeitraum.
+- [06.12., 05:41] **Hinrichtung in den USA: Die Todesschützen meldeten sich freiwillig** — Auf der US-Militärbasis Fort Hood wird der islamistische Terrorist Nidal Hasan per Erschießungskommando hingerichtet. Die Menschen, die hier leben, sagen: Endlich.
 
 ## NZZ
 
@@ -154,6 +154,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 ## BBC World
 
 - [06.12., 04:21] **Three foreigners among eight killed in militant attack on Pakistan mine** — Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.
+- [06.12., 04:04] **Surfer dies in shark attack in eastern Australia** — Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
 - [05.12., 23:59] **Watch: What we know about attack on Pakistan mine** — Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 - [05.12., 22:48] **US military executes Fort Hood attacker by firing squad** — The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
 - [05.12., 21:46] **Luigi Mangione's lawyers ask for 25-year maximum prison sentence** — Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.
