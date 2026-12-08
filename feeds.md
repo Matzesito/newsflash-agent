@@ -1,16 +1,18 @@
 # Feed-Schnappschuss
 
-Erstellt: 08.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 08.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [08.12., 06:35] **Liveblog: ++ Zwei Frauen treten gegen AfD-Kandidat Siegmund an ++** — Der AfD-Politiker Siegmund will sich heute zum ersten AfD-Ministerpräsidenten Deutschlands wählen lassen. Doch es gibt auch Gegenkandidatinnen: Linken-Fraktionschefin von Angern und CDU-Kandidatin Zieschang.
+- [08.12., 06:00] **Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus** — Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.
 - [08.12., 05:00] **Ministerpräsidentenwahl Sachsen-Anhalt: Drei Stimmen bis zur historischen Zäsur** — Sachsen-Anhalt könnte zum bundespolitischen Präzedenzfall werden: für die AfD, aber auch für die CDU und ihren strategischen Umgang mit der Partei. Ein Überblick über die Rolle der Parteien und mögliche Folgen für die Bundespolitik.
 - [08.12., 04:50] **tagesschau in 100 Sekunden**
 - [08.12., 04:36] **Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa** — Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.
 - [08.12., 04:00] **So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab** — Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.
-- [08.12., 03:47] **Medienberichte: Rentenpaket offenbar verschoben** — Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.
+- [08.12., 03:47] **Medienberichte: Zeitplan für Rentenpaket gekippt** — Bis Weihnachten sollte das Rentenpaket vom Kabinett abgesegnet werden - so der Wunsch von Kanzler Merz. Doch dieser Zeitplan ist offenbar gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.
 - [08.12., 02:55] **Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt** — Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet.
 - [08.12., 01:48] **Erneut Hackerangriffe auf große Unternehmen** — Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.
 - [08.12., 00:36] **tagesschau**
@@ -29,8 +31,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [07.12., 20:28] **Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag** — Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.
 - [07.12., 20:08] **So könnte die Ministerpräsidentenwahl in Sachsen-Anhalt ablaufen**
 - [07.12., 19:26] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Dienstag fällt vom Nordwesten bis in den Südosten Regen, in den östlichen Mittelgebirgen gefrierend mit Glättegefahr! Im Südosten ist auch Schnee dabei. Im Nordosten und Südwesten bleibt es meist trocken. -4 bis +9 Grad.
-- [07.12., 19:20] **ARD-Umfrage: Leichte Verschiebung nach rechts** — Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders. Von Jörg …
-- [07.12., 19:09] **Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen** — Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.
 
 ## Deutschlandfunk
 
@@ -62,11 +62,17 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## FAZ
 
+- [08.12., 06:28] **Israel: Eisenkot steuert auf eine wackelige Regierung zu** — Für eine Ablösung Netanjahus nimmt die Opposition die Möglichkeit einer Minderheitsregierung in Kauf. Israels Politik könnte sich in wesentlichen Punkten ändern.
+- [08.12., 06:26] **Total-Chef Pouyanné: „Ich hatte Gelegenheit, Frau Reiche zu sagen, dass das nicht fair ist“** — Im Streit um Offshore-Lizenzen droht der Chef des Energiekonzerns TotalEnergies der Bundesregierung mit einer Klage. Um die Strom- und Gaspreise zu senken, sieht er zwei Wege.
+- [08.12., 06:20] **Deutscher Mittelstand: Ferraris im Hochregal** — Mit achtzig Jahren führt Friedhelm Loh nach wie vor die Firma seiner Familie. Ein Hidden Champion mit einer großen Vergangenheit und einer besonderen Liebe zu dünnen Blechen. Wie aber sieht seine Zukunft aus?
+- [08.12., 06:07] **Vater verlässt Familie: „Sechs Wochen nach der Geburt sagte mein Ex-Mann, ihm sei alles viel zu viel“** — Kurz vor oder nach der Geburt sind Frauen besonders auf einen verantwortungsvollen Partner angewiesen. Doch was, wenn der Vater die Familie verlässt? Vier Frauen erzählen, wie sie zusammengebrochen sind – und sich herausgekämpft haben.
+- [08.12., 06:06] **F.A.Z. Frühdenker: Der Streit um die Rente geht weiter** — In Magdeburg könnte heute der erste Ministerpräsident der AfD ins Amt gewählt werden. Die Koalition verschiebt den Zeitplan für die Rentenreform. Und: „Emma“ verabschiedet sich mit einer Sonderausgabe. Der F.A.Z. Frühdenker.
+- [08.12., 06:00] **Eingeschränkte Sozialhilfe: Landessozialgericht legt Streit dem EuGH vor** — Unionsbürger ohne Aufenthaltsrecht bekommen nur eingeschränkte Sozialhilfe. Verstößt das gegen Grundrechte der EU? Das Hessische Landessozialgericht hat sich an den Europäischen Gerichtshof gewandt.
+- [08.12., 05:43] **Rentenpaket: Koalition verschiebt Rentenreform offenbar ins nächste Jahr** — Friedrich Merz verfehlt Medienberichten zufolge seinen Zeitplan für die Rentenreform. Anders als von dem Bundeskanzler angekündigt, soll das Paket erst 2027 beschlossen werden.
 - [08.12., 05:38] **Welthandel: Chinas Handelsüberschuss steuert auf Rekord zu** — Chinas Exporte übertreffen die Importe bis November um 1,16 Billionen Dollar. Der Rekord aus dem Vorjahr ist fast erreicht. Den Boom treibt vor allem die Nachfrage nach KI-Hardware.
 - [08.12., 05:02] **Iran: Junger Iraner laut Aktivisten von Polizei zu Tode geprügelt** — Nach einer Razzia bei einer Feier mit Männern und Frauen ist in Iran ein junger Mann gestorben. Aktivisten werfen der Polizei Misshandlung vor. Die Behörden sprechen von einem Unfall.
 - [08.12., 04:29] **„Geradezu magisch“: NASA veröffentlicht erste Bilder von neuem Weltraumteleskop** — Das Roman-Weltraumteleskop soll Dunkle Materie und Dunkle Energie erforschen und nach fernen Planeten suchen. NASA-Chef Jared Isaacman zeigt sich von den ersten Aufnahmen begeistert.
 - [08.12., 03:29] **TV-KRITIK „HART ABER FAIR“: Die Lehrerin hat Angst, der AfD-Mann lächelt** — Am Abend vor einer historischen Abstimmung im Magdeburger Landtag werfen die Gäste bei „Hart aber fair“ einen Blick in die Glaskugel. Der AfD-Vertreter gibt sich treuherzig, der BSW-Mann wird am Ende schweigsam.
-- [08.12., 02:20] **Rentenpaket: Koalition verschiebt Rentenreform offenbar ins nächste Jahr** — Friedrich Merz verfehlt Medienberichten zufolge seinen Zeitplan für die Rentenreform. Anders als von dem Bundeskanzler angekündigt, soll das Paket erst 2027 beschlossen werden.
 - [08.12., 01:49] **Deutschland Liveblog: CDU-Landeschef plädiert für Expertenregierung in Sachsen-Anhalt** — SPD und Grüne unterstützen Zieschang +++ Parteien wollen Stimmen gegen AfD-Kandidaten Siegmund bündeln +++ Sozialministerin Grimm-Benne (SPD) zieht Kandidatur zurück +++ alle Entwicklungen im Liveblog
 - [08.12., 00:01] **Legal Tech Monitor 2026: Wie der Rechtsmarkt wirklich mit KI arbeitet** — Die Honorare beginnen sich zu bewegen, die Arbeitsabläufe von Anwälten bislang aber kaum. Der zweite Legal Tech Monitor zeigt, wie Kanzleien und Rechtsabteilungen auf KI reagieren und wo sie noch zögern.
 - [07.12., 22:55] **Keine FUsion: Tesla-Aktie verliert zehn Prozent –auch SpaceX im Minus** — Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab deutlich nach.
@@ -81,17 +87,14 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [07.12., 20:10] **Pilotprojekt: Frankfurter Hauptbahnhof als Modell für mehr Sicherheit?** — Der Bund hat den hessischen Vorschlag aufgegriffen, Zugangskontrollen zu erproben, wie sie in anderen europäischen Städten üblich sind. Der hessische Verkehrsminister Mansoori wirbt für Frankfurt.
 - [07.12., 19:58] **Treffen in Rom: Warum Meloni und Le Pen jetzt die gegenseitige Nähe suchen** — Ihr letztes Treffen fand 2015 statt, dazwischen lagen Jahre der Distanzierung. Jetzt wollen die Giorgia Meloni und Marine Le Pen an einem Strang ziehen.
 - [07.12., 19:50] **Graffiti in London: Banksy ehrt Michael Caine mit neuem Kunstwerk** — Ein neues Werk von Banksy in London ist offenbar eine Hommage an Michael Caine. Zwei Überwachungskameras und schwarze Linien sollen das Gesicht des verstorbenen Schauspielers formen.
-- [07.12., 19:37] **Auktion in Abu Dhabi: Michael Jacksons Thriller-Jacke für 12 Millionen Euro versteigert** — Michael Jacksons rote „Thriller“-Jacke ist versteigert worden – für fast 12 Millionen Euro. Das Kleidungsstück gilt als eines der berühmtesten der Popgeschichte.
-- [07.12., 19:27] **Weihnachten im Hörbuch: Was macht der geschmückte Nadelbaum in der Wohnung?** — Für Charles Dickens war Weihnachten bekanntlich eine hochmoralische Veranstaltung, Mark Forsyth beschreibt weihnachtliche Traditionen indes als Mischmasch aus Mythen, Missverständnissen und Scherzgedichten. Zwei Hörbücher zum Fest.
-- [07.12., 19:19] **Sachsen-Anhalt: Mit Stahlknecht wäre die CDU vielleicht besser gefahren** — Sachsen-Anhalt ist ein Experimentierfeld für den Umgang mit der AfD. Der Name Holger Stahlknecht steht für einen neuen Kurs. Es ist nicht die Linie von Merz.
-- [07.12., 19:12] **BAP auf Tour: Auf der Autobahn des Lebens** — Seit 50 Jahren rockt Wolfgang Niedecken mit seiner Band BAP kölsche Lieder. Nun war er in der Frankfurter Festhalle zu Gast, mit der er viele Erinnerungen verbindet.
-- [07.12., 18:55] **Produktivitätslücke: Europas Städte sind zu klein** — Die Europäer schaffen weniger pro Stunde als die Amerikaner. Der verblüffende Befund: Das hat auch mit der Größe der Städte zu tun.
-- [07.12., 18:54] **Sachsen-Anhalt: Mit heißer Nadel gestrickt** — Fieberhaft versuchen die Gegner der AfD einen Ministerpräsidenten Ulrich Siegmund zu verhindern. Wie die Wahl am Dienstag ausgeht, ist völlig offen.
 
 ## Spiegel
 
-- [08.12., 05:30] **Schwimmen gegen ADHS: Warum Wasser so beruhigend wirkt** — Sport kann eine therapeutische Wirkung entfalten, vor allem im Wasser. Stephanie Hamer ist Bademeisterin und hat selbst ADHS und Autismus. In ihrer Schwimmstunde zeigt sie Betroffenen, was hilft.
+- [08.12., 06:16] **Sind Mehrwegbecher wirklich immer umweltfreundlicher?** — Viele greifen zu To-Go-Bechern aus Edelstahl oder Pfandbechern, weil sie glauben, damit das Klima zu schonen. Doch die Ökobilanz zeigt: Entscheidend ist nicht allein der Becher, sondern vor allem, wie man ihn nutzt.
+- [08.12., 05:48] **Bildung in der Kita: Warum Einrichtungen ihr Personal nicht abbauen sollten** — Die Zahl der Geburten in Deutschland sinkt. Kitas bekommen finanzielle Probleme, es droht Stellenabbau. Expertinnen der Bertelsmann Stiftung rechnen nun vor, warum trotzdem mehr Personal benötigt wird.
+- [08.12., 05:47] **Papst Franziskus: Wie ernst ist sein »privates Tagebuch« zu nehmen?**
 - [08.12., 05:30] **Zyklusbasiertes Training: Wie Frauen (und Männer) lernen, auf ihren Körper zu hören** — Frances Elisa Weber verlor drei Jahre lang ihre Periode durch falsches Training und mangelhafte Ernährung. Heute ist sie Wissenschaftlerin und Expertin für den weiblichen Zyklus. Sportlerinnen empfiehlt sie zwei simple Übungen.
+- [08.12., 05:30] **Schwimmen gegen ADHS: Warum Wasser so beruhigend wirkt** — Sport kann eine therapeutische Wirkung entfalten, vor allem im Wasser. Stephanie Hamer ist Bademeisterin und hat selbst ADHS und Autismus. In ihrer Schwimmstunde zeigt sie Betroffenen, was hilft.
 - [08.12., 05:28] **News: Ministerpräsidentenwahl in Sachsen-Anhalt, Chinas Übermacht wächst, künftiger Kita-Personalbedarf** — In Magdeburg wird die deutsche Demokratie getestet. China wird stärker, als uns lieb sein kann. Und in den Kitas gibt es mehr Platz, aber nicht überall ausreichend Personal. Das ist die Lage am Dienstagmorgen.
 - [08.12., 05:03] **Großbritannien verbietet soziale Medien für unter 16-Jährige** — »Wir stellen Kinder über die Profite der Tech-Giganten«: Ab kommendem Jahres soll in Großbritannien für Plattformen wie YouTube und TikTok ein Mindestalter von 16 Jahren gelten. Vorbild ist Australien.
 - [08.12., 04:47] **US-Senat: Was Chuck Schumers angekündigter Rückzug für 2028 bedeutet** — Gerade erst wurde Chuck Schumer mit 76 Jahren zum künftigen Mehrheitsführer im US-Senat gewählt. Jetzt kündigt er seinen Rückzug für 2028 an. Endet die Herrschaft der Alten? Und was bedeutet das alles für das Weiße Haus?
@@ -112,30 +115,29 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [07.12., 20:08] **Sachsen-Anhalt: AfD-Mann Ulrich Siegmund will Ministerpräsident werden - die Szenarien** — Ulrich Siegmund könnte der erste rechtsextreme Regierungschef seit Bestehen der Bundesrepublik werden. Dabei hat seine AfD in Sachsen-Anhalt gar keine Mehrheit. Die Szenarien für den Wahltag im Überblick.
 - [07.12., 19:55] **Alfred Freyberg: Wer wer der erste Ministerpräsident der NSDAP?** — Es geschah in Anhalt: Acht Monate vor dem Untergang der Weimarer Republik stellten die Nationalsozialisten erstmals einen Ministerpräsidenten. Historiker Ralf Regener sagt, was sich daraus über den Erfolg der AfD lernen lässt.
 - [07.12., 19:48] **Sachsen-Anhalt: AfD-Regierung könnte Gesundheitsversorgung gefährden** — Die AfD will die Zahl ausländischer Ärzte in Sachsen-Anhalt reduzieren. Der Präsident der Ärztekammer warnt vor einer massiven Gefährdung der Versorgung – und wirft der rechtsextremen Partei Widersprüchlichkeit vor.
-- [07.12., 19:34] **Nato: Mark Rutte spricht von 700.000 toten russischen Soldaten** — Ein Datenhack legte kürzlich Opferzahlen der russischen Armee offen. Nun äußert sich auch Nato-Generalsekretär Mark Rutte. Er geht von 700.000 Gefallenen in der Kremlarmee aus.
-- [07.12., 19:12] **Emmanuel Macron weiht umstrittene Kirchenfenster in Notre-Dame ein** — Die Kathedrale Notre-Dame in Paris hat sechs neue Kirchenfenster. Sie stammen von der französischen Künstlerin Claire Tabouret. Denkmalschützer sind entsetzt.
-- [07.12., 19:11] **Berlin: Mordurteil gegen früheren Stasi-Offizier rechtskräftig - Choreografie einer Hinrichtung** — Vor 52 Jahren erschoss ein Stasimitarbeiter am Berliner Grenzübergang Friedrichstraße einen Familienvater. Der Bundesgerichtshof bestätigte nun die Verurteilung des Täters wegen Mordes. Er selbst hatte wohl auf Freispruch gehofft.
 
 ## Zeit
 
+- [08.12., 06:30] **Vor 75. Geburtstag: Mike Krüger: Ehefrau Birgit hält ihn auf dem Boden**
+- [08.12., 06:29] **Verkehr: A1 bei Barsbüttel nach Unfall weiter voll gesperrt**
+- [08.12., 06:25] **Wetter: Warnung vor Glatteis in weiten Teilen Thüringens**
+- [08.12., 06:24] **Sachsen-Anhalt: AfD-Landtagspräsident ordnet Einlasskontrollen vor Wahl an** — Vor der Ministerpräsidentenwahl soll es Kontrollen geben – auch für Abgeordnete. Der CDU-Landesvize stellt den Unvereinbarkeitsbeschluss mit der AfD infrage. Das Liveblog
+- [08.12., 06:22] **Unwetterwarnung: DWD warnt vor Glatteis**
+- [08.12., 06:16] **DWD-Prognose: Wo es glatt wird im Südwesten - und wo es schneit**
+- [08.12., 06:05] **Philosoph Manuel Scheidegger: Die Superkraft, die Menschen der KI voraushaben? Dieser Mann kennt sie** — Wir sollten häufiger zugeben, was wir alles nicht wissen, sagt der Philosoph Manuel Scheidegger. Das wäre gut für uns alle. Und für die Demokratie.
+- [08.12., 06:05] **Altersvorsorgedepot: Was bringt euch das neue Altersvorsorgedepot?** — Alle reden über das neue Altersvorsorgedepot. Hier verstehst du es endlich. Wir erklären, wie du 540 Euro im Jahr vom Staat bekommst. Und wo der Haken an der Sache ist.
+- [08.12., 06:03] **Wettervorhersage: Dem Glatteis folgen Schnee und Regen**
+- [08.12., 06:00] **Elbvertiefung: Der tägliche Newsletter aus Hamburg: Ach, Hamburg – her mit den schönen Erinnerungen!** — Die Elbvertiefung am Dienstag – mit dem Dompteur Christian Walliser, der vor 17 Jahren von seinen Tieren angegriffen wurde und neuneinhalb Jahren Haft für »White Tiger«
+- [08.12., 06:00] **iPhone-Konzern: Apple eröffnet Zentrum für App-Entwickler in Berlin**
 - [08.12., 05:31] **Iran-Krieg: Warum Tanker trotz Gefahren die Hormus-Meerenge durchfahren**
-- [08.12., 05:31] **Etwa 300.000 Euro: Scheunenbrand greift auf zwei Wohnhäuser über**
 - [08.12., 05:30] **Wetter: Deutscher Wetterdienst warnt vor Glatteis** — Ausläufer eines Tiefs bringen von Norden Regen und Schnee nach Deutschland. Der Deutsche Wetterdienst warnt vor Glatteis, da der Regen auf gefrorene Böden fällt.
 - [08.12., 05:30] **Ministerpräsidentenwahl in Sachsen-Anhalt: Wie Ulrich Siegmund heute Ministerpräsident werden könnte** — Im Landtag von Magdeburg könnte der erste AfD-Ministerpräsident gewählt werden. Aber die Mehrheiten sind kompliziert, die Szenarien zahlreich. Darauf kommt es an.
-- [08.12., 05:30] **Verhandlungsstart: Hat eine Aktivistin ihre Pflichten als Polizistin verletzt?**
-- [08.12., 05:30] **Busse und Bahnen: Vor dem Fahrplanwechsel - das ändert sich für die Hamburger**
-- [08.12., 05:30] **Pflanzaktion vor 40 Jahren: Neuseelands Hihi: 280.000 Bäume ermöglichen Vogel-Comeback**
-- [08.12., 05:24] **Sachsen-Anhalt: AfD-Landtagspräsident ordnet Einlasskontrollen vor Wahl an** — Vor der Ministerpräsidentenwahl soll es Kontrollen geben – auch für Abgeordnete. Der CDU-Landesvize stellt den Unvereinbarkeitsbeschluss mit der AfD infrage. Das Liveblog
 - [08.12., 05:14] **Sätze aus der Familienhölle: Mit diesen Sätzen schaden Eltern ihren Kindern** — Es gibt Sprüche von Eltern, die harmlos klingen, aber auf problematische Grundsätze hinweisen können. Vier Familienexperten erklären, wann und warum sie hellhörig werden.
-- [08.12., 05:11] **Polizeieinsatz: Mann widersetzt sich Polizei: Sechs Beamte müssen eingreifen**
-- [08.12., 05:06] **Frühkindliche Bildung: Geburtenrückgang fängt Personalnot an Kitas laut Studie nur teils auf** — Wird an Kitas und Ganztagsschulen bald alles besser, weil es weniger Kinder gibt? Eine neue Studie zeigt, wo sich die Lage bis 2035 wohl entspannt – und was möglich ist.
-- [08.12., 05:05] **Außenhandel: Chinas Handelsüberschuss steuert auf Rekord zu**
-- [08.12., 05:05] **Thüringen: Weniger Kinder: Studie sieht auch Chancen**
-- [08.12., 04:16] **Sachsen-Anhalt: Müller schlägt Expertenregierung unter Zieschang vor** — CDU-Landeschef Sepp Müller wirbt für eine Expertenregierung unter Tamara Zieschang. SPD und Union warnen vor einer Wahl Ulrich Siegmunds zum Ministerpräsidenten.
-- [08.12., 04:15] **USA: Trump droht im Haushaltsstreit mit Truppenabzug aus Europa** — In den USA könnte es zu einem Shutdown kommen, sollten sich Demokraten und Republikaner nicht auf den Haushalt einigen. Trump droht mit einem Ende der Ukrainehilfen.
 
 ## NZZ
 
+- [08.12., 06:09] **KOMMENTAR - Israels prekäre Regierungsbildung: Eisenkot spielt Vabanque gegen Netanyahu** — Das gab es in Israel noch nie: Der Oppositionsführer kündigt die erfolgreiche Bildung einer Minderheitsregierung an, ohne die Stimmen dafür auf sicher zu haben. Das hohe Risiko hat einen Grund. Eisenkot will Netanyahu möglichst schnell …
+- [08.12., 06:00] **Der Feldherr mit dem rot bemalten Gesicht. Wie künstliche Intelligenz lernt, die Geschichte neu zu sehen** — Bildgeneratoren erfinden die Vergangenheit nach den Gesetzen von Hollywood und Social Media. Ein Forschungsprojekt der Universität Zürich zeigt am Beispiel des antiken Rom, warum KI-Fehler für Historiker kein Scheitern sind – sondern der …
 - [08.12., 05:35] **KOMMENTAR - Selbst in höchster Not denkt die Migros zuerst an ihr Gutmenschen-Image. Das könnte sich im nächsten Sommer rächen** — Die Migros muss ihren Mitgliedern erklären, warum die Abschaffung der Regionalgenossenschaften eine Notwendigkeit ist. Dumm nur, hat sie jahrzehntelang so getan, als gälten betriebswirtschaftliche Gesetzmässigkeiten nicht für sie.
 - [08.12., 05:30] **«Abblocker, Verteidiger, Kämpfer»: Michael Waltz kehrt nach knapp 20 Monaten bei der Uno als Pressesprecher ins Weisse Haus zurück** — Zuerst war er Trumps Berater für nationale Sicherheit, dann musste er wegen eines Chat-Skandals abtreten und wurde Uno-Botschafter. Nun soll er die Politik des Präsidenten erklären. Skizze einer interessanten Regierungskarriere.
 - [08.12., 05:30] **DER ANDERE BLICK - Josef Schuster will die AfD verbieten. Doch das grösste Problem für deutsche Juden sind derzeit Linke und Islamisten** — Der linke Antisemitismus ist in der Mitte der Gesellschaft angekommen. Der Zentralrat der Juden ist hier zu nachsichtig.
@@ -150,8 +152,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [08.12., 05:30] **KOMMENTAR - Die Pflicht zur Arbeitszeiterfassung für Gutverdiener ist eine sinnlose Alibiübung – und gehört abgeschafft** — Die Digitalisierung bringt den Beschäftigten mehr Autonomie. Doch das antiquierte Arbeitsgesetz torpediert den Vorteil.
 - [08.12., 05:30] **«Aktien erreichen gut 5 Jahre nach dem Durchbruch der Technologie ihren Höchststand», sagt Top-Ökonom Jim Reid** — Kann das Börsenrally vier Jahre nach dem Aufkommen von Chat-GPT weitergehen? Gemäss Jim Reid von der Deutschen Bank haben Investoren einen Grossteil der Gewinne bereits eingepreist.
 - [08.12., 05:30] **INTERVIEW - Albert Rösti widerspricht Doris Leuthard: «Neue Kernkraftwerke sind viel sicherer»** — Im Februar entscheidet die Schweiz über das AKW-Neubau-Verbot. Im Interview sagt Energieminister Albert Rösti, warum kleine Reaktoren schon vor 2050 realisiert werden könnten und seine Vorgängerin in der Atomdebatte falschliege.
-- [08.12., 05:30] **Nach der KI-Flaute und dem Anthropic-IPO: Wird Sam Altman Open AI noch an die Börse bringen?** — Eine Publikumsöffnung würde der Chat-GPT-Entwicklerin dringend benötigtes Kapital einbringen. Doch die schlechten Vorzeichen mehren sich.
-- [08.12., 05:30] **Schweizer Schokolade made in Ghana? Das afrikanische Land will Kakaobohnen bald selber verarbeiten** — Ghana ist mit Abstand der wichtigste Kakaolieferant der Schweiz. Nun will das Land eigene Fabriken für die Verarbeitung der Bohnen bauen. Was bedeutet das für die Produzenten in der Schweiz?
 
 ## BBC World
 
