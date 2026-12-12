@@ -1,6 +1,6 @@
 # Feed-Schnappschuss
 
-Erstellt: 12.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 12.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
@@ -62,6 +62,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## FAZ
 
+- [12.12., 06:10] **das geopolitk-briefing der f.a.z.: Nach Netanjahu: Wohin steuert Israel unter Eisenkot?** — Ein ehemaliger Generalstabschef, ein Sohn, der im Gazastreifen gefallen ist, und ein Land unter enormem außenpolitischem Druck: Gadi Eisenkot übernimmt Israels Spitze in einer schwierigen Lage.
 - [12.12., 05:21] **Cyberangriff: Hacker erbeuten Daten von mehr als 575.000 Billigflieger-Kunden** — Die Angreifer hätten Namen, Kontaktdaten und Buchungsnummern von Fluggästen erbeutet, aber keine Zahlungsinformationen. Betroffene Kunden wurden informiert.
 - [12.12., 05:13] **mit Königsfamilie: Kate richtet traditionellen Weihnachtsgottesdienst aus** — Der Weihnachtsgottesdienst „Together at Christmas“ fand in diesem Jahr zum sechsten Mal statt. Er soll an Heiligabend im Fernsehen ausgestrahlt werden.
 - [12.12., 04:53] **Rivalen im Ring: Joshua gewinnt britischen Box-Showdown gegen Fury** — Jahrelang wollten Fans dieses Duell zwischen Tyson Fury und Anthony Joshua. Zu sehen bekamen sie zwölf Runden und einen klaren Sieg. Besonders schön war der Blockbuster allerdings nicht.
@@ -86,17 +87,20 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [11.12., 18:58] **Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“** — Der Finanzminister von Sachsen-Anhalt erlässt als erste Amtshandlung eine Haushaltssperre. Der Landesrechnungshof hielt das schon im Sommer für dringend geboten.
 - [11.12., 18:58] **„Wetten, dass..?“: Das hier war für uns!** — Bei manchen älteren Zuschauern macht sich nach „Wetten, dass..?“ Kulturpessimismus breit. Dabei hat die Sendung vielen jungen Menschen einen kurzen Moment der Gemeinschaft geschenkt.
 - [11.12., 18:53] **Folgen der REvo-Pleite: In diesem Vier-Sterne-Hotel tragen die Mitarbeiter Badelatschen** — Das Dorint-Hotel in Augsburg war jahrelang ein verlässlicher Ort für Reisende. Nach der Übernahme durch den indischen Konzern Prism ist davon wenig geblieben. Ein letzter Besuch.
-- [11.12., 18:39] **F.A.Z.-Serie Schneller schlau: Jetzt schnappt die Boomer-Falle zu** — Rentenreformen sind so alt wie das System selbst. International wird mehr auf den Kapitalmarkt und Betriebsrenten gesetzt. Was kann Deutschland daraus lernen?
 
 ## Spiegel
 
-- [12.12., 05:30] **Erziehung: Wie Eltern Toleranz und Demokratieverständnis bei ihren Kindern fördern können** — In Sachsen-Anhalt regiert jetzt ein Rechtsextremer. Nun wird wieder gefordert, schnell und schon bei den Kleinen mit der Prävention anzufangen: in Schulen ‒ aber auch zu Hause. Bloß: Wie soll das nur gehen?
+- [12.12., 06:39] **Pink Tax für Strickmode: Zahlen Frauen mehr für Wolle?** — Unsere Autorin trägt im Winter gern Männerpullover. Die Wolle ist dicker, die Materialien sind besser, die Schnitte länger – glaubt sie jedenfalls. Aber stimmt das überhaupt?
+- [12.12., 06:36] **Gertrud Scholtz-Klink: Warum kaum jemand heute die ranghöchste Nationalsozialistin kennt** — Sie stand einem Apparat vor, der Millionen von »Volksgenossinnen« auf den NS-Kurs einschwor. Dennoch ist Reichsfrauenführerin Gertrud Scholtz-Klink fast vergessen. Und mit ihr die Verantwortung der Frauen für den Nationalsozialismus.
+- [12.12., 06:34] **News: AfD-Verbot, Regierungswechsel in Israel, Vormarsch der Huthis** — Die Siegmund-Wahl entfacht die Debatte um ein AfD-Verbot neu. Benjamin Netanyahu stachelt die Israelis gegen seinen Nachfolger auf. Und die Huthi-Miliz ist auf dem Vormarsch im Jemen. Das ist die Lage am Samstagmorgen.
+- [12.12., 05:42] **Wolodymyr Selenskyj lädt Donald Trump nach Waffenruhe-Verkündung in die Ukraine ein** — Zum Jahreswechsel soll es eine dreiteilige Feuerpause im Ukrainekrieg geben. Präsident Wolodymyr Selenskyj wünscht sich einen Besuch seines US-Kollegen in seiner Heimat. So könne Donald Trump selbst erfahren, was die Ukrainer wollten.
 - [12.12., 05:30] **Weihnachten: Wenn Kinder am Weihnachtsmann zweifeln – und wie Eltern reagieren können** — Das Fest ist so viel schöner, wenn Kinder dabei sind, die an den ganzen Zauber noch glauben. Nicht wahr? Bis der Tag kommt, an dem sie beginnen zu zweifeln. Wie Eltern klug reagieren.
+- [12.12., 05:30] **Erziehung: Wie Eltern Toleranz und Demokratieverständnis bei ihren Kindern fördern können** — In Sachsen-Anhalt regiert jetzt ein Rechtsextremer. Nun wird wieder gefordert, schnell und schon bei den Kleinen mit der Prävention anzufangen: in Schulen ‒ aber auch zu Hause. Bloß: Wie soll das nur gehen?
 - [12.12., 05:24] **AfD-Regierung in Sachsen-Anhalt: DGB kündigt Widerstand gegen AfD-Politik an** — Die AfD-Regierung in Magdeburg macht Tempo bei ihren Vorhaben. Was kommt auf Beschäftigte und Bürger zu? DGB-Chefin Yasmin Fahimi will bei problematischen Anweisungen direkte Hilfe leisten.
 - [12.12., 04:51] **Ryanair, Wizz Air, Jet2: Hacker erbeuten Daten von fast 600.000 Billigflieger-Kunden** — Über einen Zahlungsdienstleister haben sich Hacker Zugriff auf Passagierdaten von drei Airlines verschafft. Es geht um Hunderttausende Namen und Kontaktdaten, offenbar jedoch nicht um Zahlungsinformationen. Betroffen ist auch die größte …
 - [12.12., 03:52] **USA: Übergangsbudget beschlossen – Shutdown vorerst abgewendet** — Die US-Regierung darf weiterarbeiten: Kurz vor Fristablauf stimmte auch der Senat für ein Übergangsbudget. Ein drohender Stillstand ist damit vom Tisch, und die amerikanischen Ausgaben sind vorerst gesichert.
-- [12.12., 01:48] **Ethel Caterham: Ältester lebender Mensch der Welt gestorben** — Sie wurde 117 Jahre alt und galt damit als die älteste lebende Person auf Erden. Nun ist die Britin Ethel Caterham tot. Bis ins hohe Alter fuhr sie selbst Auto.
 - [12.12., 01:48] **Geschenke für Kinder: Was sich reiche US-Kids zu Weihnachten wünschen** — Was schenkt man Kindern, die schon alles haben? Die Antwort darauf ist mitunter eine Frage von mehreren Tausend Dollar. Das »New York Magazine« hat Weihnachtswünsche von Kindern auf der wohlhabenden Upper East Side gesammelt.
+- [12.12., 01:48] **Ethel Caterham: Ältester lebender Mensch der Welt gestorben** — Sie wurde 117 Jahre alt und galt damit als die älteste lebende Person auf Erden. Nun ist die Britin Ethel Caterham tot. Bis ins hohe Alter fuhr sie selbst Auto.
 - [12.12., 01:15] **Milwaukee: Angreifer mit Hakenkreuz-Weste tötet Mann in Moschee** — Schüsse vor einem islamischen Zentrum: Der Täter trug Tarnkleidung, hatte Gewehre dabei und streamte offenbar seine Tat. Die Polizei spricht von einer gezielten Tat gegen Muslime.
 - [12.12., 00:52] **Unterfranken: Brand gerät bei Feuerwehrübung außer Kontrolle – fünf Verletzte** — In Oberleichtersbach ist bei einer Feuerwehrübung ein Feuer außer Kontrolle geraten. Ein weiteres Feuerwehrauto, das zu dem Brand eilte, geriet von der Fahrbahn. Sowohl beim Brand als auch beim Unfall gab es Verletzte.
 - [11.12., 23:16] **Forscher entdecken mehr als 400 Jahre alten Ur-Dackel** — Eigentlich werden Dackel erst seit dem 19. Jahrhundert gezüchtet. Doch Forscher haben die Überreste eines Hundes aus dem 16. oder 17. Jahrhundert entdeckt, der der Rasse erstaunlich ähnelt.
@@ -111,28 +115,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [11.12., 19:15] **Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD** — Der AfD-Chef attackiert den jüdischen Publizisten Michel Friedman, andere in der AfD lästern über »Berufsjuden«. Unter Jüdinnen und Juden wächst die Sorge.
 - [11.12., 19:11] **Fußball-WM 2027: DFB-Team der Frauen trifft unter anderem auf Norwegen und Südkorea** — Für die Fußball-WM der Frauen in Brasilien im kommenden Jahr will die Fifa bereits 600.000 Tickets verkauft haben. Deutschland hat bei der Auslosung für das Turnier machbare Aufgaben erwischt. Ein Gegner steht noch nicht fest.
 - [11.12., 18:49] **Eishockey-WM: Bundesregierung fordert Russland-Ausschluss** — Darf Russland an der Eishockey-WM in Deutschland im Mai teilnehmen oder nicht? Die Frage geht längst über den Sport hinaus. Ein EU-Sanktionspaket könnte für Klarheit sorgen.
-- [11.12., 18:34] **Brasilien: Parlament stimmt für Digitalsteuer und nimmt Big-Tech ins Visier** — Internetkonzerne müssen in Brasilien bald fünf Prozent ihres Umsatzes abgeben. Mehrere Länder haben bereits eine solche Digital-Abgabe eingeführt. Die Entscheidung aus Südamerika dürfte zu Spannungen mit den USA führen.
-- [11.12., 18:34] **Gefährliche Route über den Atlantik: Warum so viele Migranten auf den Kanaren ankommen** — Es ist eine besonders tödliche Route: Die Bootsmigration auf die Kanarischen Inseln hat im November neue Rekordstände erreicht. Interne Dokumente der EU-Grenzschutzagentur Frontex erklären die »außergewöhnliche« Entwicklung.
-- [11.12., 18:30] **Verdacht der Vergewaltigung in 29 Fällen – Mann in Bayern verhaftet** — Er soll seine Ex-Frau mehrfach betäubt und sexuell missbraucht haben. Nun wurde gegen einen 58-Jährigen ein Haftbefehl vollstreckt. Ein schlafmedizinisches Gutachten gab den Ausschlag.
-- [11.12., 18:15] **Steiff-Weberei aus Duisburg: Von hier kam der Stoff, aus dem die Teddys sind** — Eine Duisburger Weberei lieferte die Pelze für Millionen von Steiff-Tiere und für die Mäntel von Prada. Nach 125 Jahren ist Schluss.
 
 ## Zeit
 
+- [12.12., 06:30] **Rauschtrinken: Mehr Kinder und Jugendliche mit Alkoholvergiftung in Klinik**
+- [12.12., 06:24] **US-Regierungsgeschäfte: Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt**
+- [12.12., 06:00] **Pflegereform: Warum die Pflegereform die Probleme nur aufschiebt** — Die Pflegereform soll Ausgaben einsparen, Pflegebedürftige müssen verzichten. Wen genau treffen die Kürzungen? Und: Wie sinnvoll ist ein AfD-Verbotsverfahren?
+- [12.12., 06:00] **Große Schriftsteller: 100 Jahre Grass – 150 Jahre Hesse** — Drei große runde Geburtstage stehen 2027 an: Günter Grass und Martin Walser wären 100 Jahre alt geworden, Hermann Hesse 150. Was haben Sie uns heute zu sagen?
+- [12.12., 06:00] **AfD-Verbot: Bonus: Was Parteiverbote wirklich bringen** — Ein AfD-Verbot wäre das größte europäische Parteienverbot seit 1945. Aber was kann es überhaupt bewirken? Beispiele aus der Geschichte zeigen: Es kommt auf Details an.
+- [12.12., 06:00] **Schiffshebewerke Niederfinow: Ministerium: Hilfe für Besucherbetrieb nicht möglich**
+- [12.12., 06:00] **Tiere und der Jahreswechsel: Flughäfen werden für Hunde an Silvester zum Rückzugsort**
+- [12.12., 05:48] **Bahnstrecke Hamburg–Berlin: Fast jeder zweite Zug auf sanierter Strecke Hamburg–Berlin zu spät** — Im Oktober sind im Fernverkehr 52,2 Prozent der Züge aus Hamburg pünktlich in Berlin angekommen. Nach der Generalsanierung verlieren Züge auf der Strecke weiter Zeit.
+- [12.12., 05:45] **Bundesstraße: Auto prallt gegen Baum und fängt Feuer**
+- [12.12., 05:35] **Widerstands-Kollektiv: Die Luft ist raus** — Das Ziel einer Gruppe von Klimaaktivisten: SUVs stillzulegen. Sie ziehen dafür mit Linsen und Hühnerkotsaft nachts los. Sie wissen genau, was strafbar ist und was nicht.
 - [12.12., 05:34] **Cherson: Das ist jetzt ihr Leben** — Noch immer leben im ukrainischen Cherson Familien. Obwohl russische Drohnen hier Menschen jagen. Kinder lernen, wie sie Beine abbinden und Schusswunden versorgen.
 - [12.12., 05:30] **Mehr Bürgernähe: SPD-Landrat Schmidt hofft auf mehr Schwung für Regierung**
 - [12.12., 05:30] **Parteien: Schwesig - und X? SPD auf der Suche nach ihrer Spitze**
 - [12.12., 05:26] **Fußball-Bundesliga: «Wild»: HSV-Trainer Polzin hadert nach 1:3 gegen Schalke**
-- [12.12., 05:15] **Silvester-Schäden: Kugelbomben-Explosion: Alle Verdächtigen ermittelt**
-- [12.12., 05:00] **Ein Trend mit Tücken: Der Wichtel kommt - und die Eltern haben Arbeit**
-- [12.12., 05:00] **Lahme Nachfrage: Studie: Nur wenige Wechsler würden für Glasfaser mehr zahlen**
-- [12.12., 05:00] **Trotz Automaten-Stationen: Filialnetz der Post hat Lücken, die es nicht geben dürfte**
-- [12.12., 05:00] **Bundeswehr: Was ist über das neue Musterungszentrum in Schwerin bekannt?**
 - [12.12., 04:31] **Haushaltssperre in den USA: US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab** — Kurz vor Auslaufen der Frist hat sich der US-Kongress auf einen Übergangshaushalt geeinigt. Damit sind die meisten Regierungsgeschäfte bis zum 19. März gesichert.
-- [12.12., 03:28] **Sachsen-Anhalt: SPD will kritische Debatten in Schulen vor AfD schützen** — Die AfD will für Lehrer in Sachsen-Anhalt ein »strenges Neutralitätsgebot« einführen. Die SPD warnt vor Einschüchterungsversuchen und will Betroffene unterstützen.
-- [12.12., 02:10] **IT-Sicherheit: Maryland ruft nach KI-gestütztem Hackerangriff den Notstand aus** — Der US-Bundesstaat setzt nach einem Hackerangriff auf das System der Arbeitslosenversicherung Experten der Nationalgarde ein. Vertrauliche Daten sollen geschützt werden.
-- [12.12., 00:26] **Schüsse in Milwaukee: Angreifer tötet mindestens einen Menschen vor Moschee in Milwaukee** — In Milwaukee hat ein Bewaffneter vor einer Moschee mindestens einen Menschen getötet. Die Polizei spricht von einem »gezielten Angriff auf die muslimische Gemeinschaft«.
-- [12.12., 00:10] **Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben** — Die Britin Ethel Caterham ist im Alter von 117 Jahren in einem Pflegeheim in England gestorben. Sie galt als ältester lebender Mensch der Welt.
-- [11.12., 23:50] **Krieg gegen die Ukraine: Putin stimmt laut Trump zwei Feuerpausen zu** — Wladimir Putin stimmt laut Donald Trump Feuerpausen über den Jahreswechsel zu. Bei einem russischen Angriff in Saporischschja sterben 25 Menschen. Das Liveblog
 
 ## NZZ
 
