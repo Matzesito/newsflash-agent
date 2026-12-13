@@ -1,11 +1,13 @@
 # Feed-Schnappschuss
 
-Erstellt: 13.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 13.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 24 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 22 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [13.12., 06:06] **Was sich mit dem Fahrplanwechsel für Bahnreisende ändert** — Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.
+- [13.12., 06:03] **Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl** — Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. …
 - [13.12., 05:33] **Live-Krise der Popmusik: Wenn Konzerte zum Minusgeschäft werden** — Stars wie Max Giesinger und Wincent Weiss sagen Konzerte ab, Rapper RIN verschiebt seine Tour. Denn live zu spielen wird immer weniger lukrativ. Wer verdient da noch? Und was können die Fans tun? Von Julia Fritzsche.
 - [13.12., 04:58] **tagesschau in 100 Sekunden**
 - [13.12., 04:12] **Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche** — Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.
@@ -29,39 +31,39 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [12.12., 18:36] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Am Sonntag regnet es tagsüber verbreitet, im Nordosten und mitunter auch im südöstlichen Bergland Schnee und Glätte. Von Westen her lassen die Niederschläge im Tagesverlauf nach.
 - [12.12., 16:43] **Was bringen Proteste gegen die AfD?, Hans Vorländer, Technische Universität Dresden**
 - [12.12., 16:33] **Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück** — Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.
-- [12.12., 15:40] **Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?** — Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.
-- [12.12., 14:05] **Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite** — Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.
 
 ## Deutschlandfunk
 
-- [13.12., 04:59] **Israel - Tausende Gegner und Unterstützer der neuen Regierung demonstrieren in Tel Aviv, Festnahmen nach Ausschreitungen** — In Tel Aviv haben Tausende Menschen für und gegen Israels neuen Ministerpräsidenten Eisenkot demonstriert. Unterstützer feierten das Ende der rechtsgerichteten Regierung von Vorgänger Netanjahu. Zugleich protestierten Anhänger des früheren …
-- [13.12., 04:59] **Genf - Biowaffenkonvention: Vertragsstaaten machen Weg für Kontrollmechanismus frei** — Das internationale Übereinkommen über ein Verbot biologischer Waffen soll durch einen verbindlichen Kontrollmechanismus ergänzt werden.
-- [13.12., 04:59] **Mittelamerika - Nicaraguas Diktator Ortega im Krankenhaus, Gesundheitszustand unklar** — Nicaraguas sozialistischer Diktator Ortega ist in ein Krankenhaus eingeliefert worden.
-- [13.12., 04:59] **Neue Führung - Leipzigs OB Jung als neuer SPD-Ko-Vorsitzender vorgeschlagen** — In der Debatte um die künftige SPD-Bundesspitze werben mehrere Kommunalpolitiker für Leipzigs Oberbürgermeister Jung als Ko-Vorsitzenden. Die Gelsenkirchener OB Henze sagte dem Nachrichtenportal "Politico", die SPD brauche einen Aufbruch …
-- [13.12., 04:59] **Politische Debatte - MP Rhein (CDU) warnt vor "jahrelangem Blindflug" bei AfD-Verbotsverfahren wegen V-Leute-Abzug** — Hessens Ministerpräsident Rhein befürchtet im Falle eines AfD-Verbotsverfahrens einen - Zitat - "jahrelangen "Blindflug" der Sicherheitsbehörden.
-- [13.12., 04:59] **Serbien - Staatstrauer nach Explosions-Katastrophe** — In Serbien gilt ab heute eine dreitägige Staatstrauer.
-- [13.12., 04:59] **Diplomatie - Wadephul fordert von China "klare Botschaft an Putin"** — Bundesaußenminister Wadephul hat China mit Blick auf den Ukraine-Krieg aufgerufen, den Druck auf den russischen Staatschef Putin zu erhöhen.
-- [13.12., 04:59] **USA - "Shutdown" abgewendet: Trump unterschreibt Übergangshaushalt** — In den USA ist eine Haushaltssperre vorerst abgewendet.
-- [13.12., 04:59] **Konkurrenz für Le Pen? - Präsidentschaftswahl in Frankreich: Ultraliberaler Kandidat David Lisnard holt in Umfragen auf** — Der Bürgermeister von Cannes, David Lisnard, galt bei der Präsidentschaftswahl in Frankreich als Außenseiter. Doch in Umfragen hat der wirtschaftslibertäre Kandidat inzwischen alle Bewerber aus dem bürgerlich-rechten Lager überflügelt. …
-- [13.12., 04:59] **Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington** — Israels Botschafter in Deutschland, Prosor, wechselt seinen Posten.
-- [13.12., 04:59] **Vor G20-Gipfel - US-Vizepräsident Vance ruft "Ende des Globalismus" aus** — Kurz vor Beginn des G20-Gipfels hat US-Vizepräsident Vance erneut die Position seiner Regierung für eine Rückholung industrieller Produktion in die Vereinigten Staaten bekräftigt.
-- [13.12., 04:59] **In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt** — Nach der Wahl des ersten Ministerpräsidenten der AfD in Sachsen-Anhalt haben bundesweit zehntausende Menschen gegen die Partei demonstriert. Ein breites Bündnis aus Politik, Initiativen und Religionsgemeinschaften hatte zu den Protesten in …
-- [13.12., 04:59] **"Haltelinie" - Linke-Vorstand beschließt Positionspapier zu Umgang mit AfD** — Die Führung der Partei Die Linke fordert ein Umdenken im Umgang mit der AfD.
-- [13.12., 04:59] **Schienenverkehr - Fahrplanwechsel bei DB und Flixtrain** — Bei der Deutschen Bahn gelten von heute an neue Fahrpläne.
-- [13.12., 04:59] **Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an** — In Belgien hat König Philippe ein Rücktrittsgesuch von Ministerpräsident De Wever angenommen. Das teilte der Palast in Brüssel mit. Zuvor war es De Wever nicht gelungen, sich in den Haushaltsverhandlungen mit den fünf Regierungsparteien …
-- [13.12., 04:59] **Klimaschutz - EU-Mitgliedsländer können sich nicht auf Reform des Emissionshandels einigen** — Die EU-Kommission will die CO2-Vorgaben für die Industrie lockern, um Arbeitsplätze sichern. Die Mitgliedstaaten der Europäischen Union konnten sich aber vorerst nicht auf eine Reform des europäischen Emissionshandels einigen.
-- [13.12., 04:59] **Jemen - Mindestens 51 Tote bei Angriff auf Gefängnis - Huthi-Miliz macht Saudi-Arabien verantwortlich** — Nach einem Luftangriff auf ein Gefängnis im Jemen ist die Zahl der Todesopfer nach Angaben der Huthi-Miliz auf mindestens 51 gestiegen.
-- [13.12., 04:59] **Ukraine-Krieg - EU-Ratspräsident Costa begrüßt mögliche Feuerpausen über die Feiertage** — EU-Ratspräsident Costa hat die geplanten Feuerpausen im Ukraine-Krieg über die Feiertage begrüßt.
-- [13.12., 04:59] **Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen** — Rund neun Jahre nach seiner Flucht ist der katalanische Separatistenführer Puigdemont nach Spanien zurückgekehrt.
-- [13.12., 04:59] **Nach Angriff in den USA - Dachverband der Muslime in Deutschland fordert mehr Schutz** — Nach dem tödlichen Angriff auf eine muslimische Gemeinde in den USA fordert der Koordinationsrat der Muslime mehr Schutz in der Bundesrepublik.
-- [13.12., 04:59] **Sachsen-Anhalt - "AfD könnte mitteldeutsche Medienlandschaft in juristisches Chaos stürzen": Kritiker befürchten gravierende Folgen der Regierungspläne** — Politik, Sender, Kirchen und Gewerkschaften befürchten gravierende Auswirkungen durch die Medienpläne der neuen AfD-Regierung in Sachsen-Anhalt. Ministerpräsident Siegmund machte bereits deutlich, dass er den Ausstieg aus den …
-- [13.12., 04:59] **Fußball-Bundesliga - Dortmund festigt Tabellenführung - Köln besiegt Leipzig deutlich** — Borussia Dortmund bleibt auch nach dem 13. Spieltag Tabellenführer. Die Mannschaft besiegte Augsburg mit 4:2.
-- [13.12., 04:59] **Eiskunstlaufen - Minerva Hase und Nikita Volodin gewinnen das Grand-Prix-Finale im Paarlauf** — Die deutschen Eiskunstläufer Minerva Hase und Nikita Volodin haben das Grand-Prix-Finale im chinesischen Chongqing gewonnen.
-- [13.12., 04:59] **Sporthochschule Köln - Männer- und Frauenfußball laut Studie kaum zu unterscheiden** — Kritiker meinen: Frauenfußball sei langweiliger, weil er angeblich langsamer und weniger taktisch ausgefeilt sei. Die Frage ist allerdings, ob das Publikum überhaupt unterscheiden kann, ob es gerade Frauen- oder Männerfußball sieht, wenn …
-- [13.12., 04:59] **Wetter - Verbreitet trüb mit Regen und Schnee, 0 bis 10 Grad** — Das Wetter: Verbreitet trüb. Im Nordosten Schneefall, im Osten und Süden Regen. Im Verlauf von Westen her nachlassende Niederschläge, aber kaum Auflockerungen. Höchstwerte von Nordost nach Südwest 0 bis 10 Grad. Morgen viele Wolken und …
+- [13.12., 06:31] **Israel - Tausende Gegner und Unterstützer der neuen Regierung demonstrieren in Tel Aviv, Festnahmen nach Ausschreitungen** — In Tel Aviv haben Tausende Menschen für und gegen Israels neuen Ministerpräsidenten Eisenkot demonstriert. Unterstützer feierten das Ende der rechtsgerichteten Regierung von Vorgänger Netanjahu. Zugleich protestierten Anhänger des früheren …
+- [13.12., 06:31] **In mehr als 40 Städten - Zehntausende bei bundesweiten Protesten gegen AfD-Regierung in Sachsen-Anhalt** — Nach der Wahl des ersten Ministerpräsidenten der AfD in Sachsen-Anhalt haben bundesweit zehntausende Menschen gegen die Partei demonstriert. Ein breites Bündnis aus Politik, Initiativen und Religionsgemeinschaften hatte zu den Protesten in …
+- [13.12., 06:31] **Verkehr - Neuer Bahn-Fahrplan gilt ab heute: Mehr Sprinter, mehr Verbindungen - aber auch Streichungen und neue Baustellen** — Bei der Deutschen Bahn gilt von heute an ein neuer Fahrplan – mit mehr schnellen Fernzügen, aber auch mit Streichungen und neuen Dauerbaustellen.
+- [13.12., 06:31] **Bahnverkehr - Flixtrain baut sein Angebot aus** — Das Bahnunternehmen FlixTrain baut sein Angebot für Zugreisen aus.
+- [13.12., 06:31] **Worldwide Candle Lighting Day - Familien gedenken verstorbener Kinder: Kerzen im Fenster gegen das Vergessen** — Weltweit gedenken heute Eltern ihrer verstorbenen Kinder.
+- [13.12., 06:31] **Astronomie - Bis zu 80 Sternschnuppen pro Stunde: Geminiden erreichen heute Nacht ihren Höhepunkt** — In der kommenden Nacht erreicht der Sternschnuppenstrom der Geminiden seinen Höhepunkt.
+- [13.12., 06:31] **Nigeria - Westafrikanische Gemeinschaftswährung "Eco" soll 2027 starten: ECOWAS-Staaten beraten konkreten Fahrplan bei 70. Gipfeltreffen** — Die westafrikanische Wirtschaftsgemeinschaft ECOWAS treibt die Einführung einer gemeinsamen Währung voran.
+- [13.12., 06:31] **Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington** — Israels Botschafter in Deutschland, Prosor, wechselt seinen Posten.
+- [13.12., 06:31] **Neue Führung - Leipzigs OB Jung als neuer SPD-Ko-Vorsitzender vorgeschlagen** — In der Debatte um die künftige SPD-Bundesspitze werben mehrere Kommunalpolitiker für Leipzigs Oberbürgermeister Jung als Ko-Vorsitzenden. Die Gelsenkirchener OB Henze sagte dem Nachrichtenportal "Politico", die SPD brauche einen Aufbruch …
+- [13.12., 06:31] **Politische Debatte - MP Rhein (CDU) warnt vor "jahrelangem Blindflug" bei AfD-Verbotsverfahren wegen V-Leute-Abzug** — Hessens Ministerpräsident Rhein befürchtet im Falle eines AfD-Verbotsverfahrens einen - Zitat - "jahrelangen "Blindflug" der Sicherheitsbehörden.
+- [13.12., 06:31] **"Haltelinie" - Linke-Vorstand beschließt Positionspapier zu Umgang mit AfD** — Die Führung der Partei Die Linke fordert ein Umdenken im Umgang mit der AfD.
+- [13.12., 06:31] **Serbien - Staatstrauer nach Explosions-Katastrophe** — In Serbien gilt ab heute eine dreitägige Staatstrauer.
+- [13.12., 06:31] **Jemen - Mindestens 51 Tote bei Angriff auf Gefängnis - Huthi-Miliz macht Saudi-Arabien verantwortlich** — Nach einem Luftangriff auf ein Gefängnis im Jemen ist die Zahl der Todesopfer nach Angaben der Huthi-Miliz auf mindestens 51 gestiegen.
+- [13.12., 06:31] **Genf - Biowaffenkonvention: Vertragsstaaten machen Weg für Kontrollmechanismus frei** — Das internationale Übereinkommen über ein Verbot biologischer Waffen soll durch einen verbindlichen Kontrollmechanismus ergänzt werden.
+- [13.12., 06:31] **Mittelamerika - Nicaraguas Diktator Ortega im Krankenhaus, Gesundheitszustand unklar** — Nicaraguas sozialistischer Diktator Ortega ist in ein Krankenhaus eingeliefert worden.
+- [13.12., 06:31] **Diplomatie - Wadephul fordert von China "klare Botschaft an Putin"** — Bundesaußenminister Wadephul hat China mit Blick auf den Ukraine-Krieg aufgerufen, den Druck auf den russischen Staatschef Putin zu erhöhen.
+- [13.12., 06:31] **USA - "Shutdown" abgewendet: Trump unterschreibt Übergangshaushalt** — In den USA ist eine Haushaltssperre vorerst abgewendet.
+- [13.12., 06:31] **Konkurrenz für Le Pen? - Präsidentschaftswahl in Frankreich: Ultraliberaler Kandidat David Lisnard holt in Umfragen auf** — Der Bürgermeister von Cannes, David Lisnard, galt bei der Präsidentschaftswahl in Frankreich als Außenseiter. Doch in Umfragen hat der wirtschaftslibertäre Kandidat inzwischen alle Bewerber aus dem bürgerlich-rechten Lager überflügelt. …
+- [13.12., 06:31] **Vor G20-Gipfel - US-Vizepräsident Vance ruft "Ende des Globalismus" aus** — Kurz vor Beginn des G20-Gipfels hat US-Vizepräsident Vance erneut die Position seiner Regierung für eine Rückholung industrieller Produktion in die Vereinigten Staaten bekräftigt.
+- [13.12., 06:31] **Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an** — In Belgien hat König Philippe ein Rücktrittsgesuch von Ministerpräsident De Wever angenommen. Das teilte der Palast in Brüssel mit. Zuvor war es De Wever nicht gelungen, sich in den Haushaltsverhandlungen mit den fünf Regierungsparteien …
+- [13.12., 06:31] **Klimaschutz - EU-Mitgliedsländer können sich nicht auf Reform des Emissionshandels einigen** — Die EU-Kommission will die CO2-Vorgaben für die Industrie lockern, um Arbeitsplätze sichern. Die Mitgliedstaaten der Europäischen Union konnten sich aber vorerst nicht auf eine Reform des europäischen Emissionshandels einigen.
+- [13.12., 06:31] **Ukraine-Krieg - EU-Ratspräsident Costa begrüßt mögliche Feuerpausen über die Feiertage** — EU-Ratspräsident Costa hat die geplanten Feuerpausen im Ukraine-Krieg über die Feiertage begrüßt.
+- [13.12., 06:31] **Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen** — Rund neun Jahre nach seiner Flucht ist der katalanische Separatistenführer Puigdemont nach Spanien zurückgekehrt.
+- [13.12., 06:31] **Nach Moschee-Anschlag - KRM kritisiert Relativierung von Islamfeindlichkeit selbst auf Regierungsebene** — Muslimische Verbände konstatieren ein mangelndes Problembewusstsein der deutschen Politik im Umgang mit Islamfeindlichkeit.
+- [13.12., 06:31] **Elektrofestival - Erste vollwertige Asien-Ausgabe von "Tomorrowland" geht in Thailand zu Ende** — In Thailand geht heute die erste vollwertige Asien-Ausgabe des renommierten Elektronik-Festivals "Tomorrowland" zu Ende.
 
 ## FAZ
 
+- [13.12., 06:10] **Videopodcast Löhr & Pennekamp: AfD-Sieg: Wohlstand für Deutsche?** — In Sachsen-Anhalt regiert eine als rechtsextrem eingestufte Partei, in der EU formt sich ein neuer rechter Machtblock. Das Versprechen lautet: Mehr Geld für Einheimische. Geht die Rechnung auf?
+- [13.12., 06:01] **Biowaffenübereinkommen: Vertragsstaaten vereinbaren Kontrollen von Biowaffen-Verbot** — Seit 1975 gilt das Verbot biologischer Waffen. Doch ob es eingehalten wird, prüft niemand verbindlich. Das soll sich nun ändern – allerdings erst in einigen Jahren.
 - [13.12., 05:16] **Zustand offenbar „sehr ernst“: Nicaraguas Staatschef Ortega ins Krankenhaus eingeliefert** — Exilmedien sprechen von einem sehr ernsten Zustand des 81-Jährigen. Bei seinem letzten Auftritt hatte er offenbar einen Blumenstrauß mit einem Mikrofon verwechselt.
 - [13.12., 04:11] **Handelspolitik: Kanada und Indien schließen Freihandelsabkommen** — Vor zwei Jahren kam es nach einem Mordfall zum offenen Streit zwischen den Regierungen in Ottawa und Neu-Delhi. Nun nähern sich die beiden Länder wieder an – auch wegen Donald Trump.
 - [13.12., 03:38] **Liveblog Nahost: Zusammenstöße zwischen Demonstranten und Polizei in Tel Aviv** — Regierungsgegner blockieren Autobahn +++ Ultraorthodoxe kritisieren neuen Außenminister für Sabbat-Telefonat mit Wadephul +++ Botschafter Prosor wechselt von Deutschland in die USA +++ alle Entwicklungen im Liveblog
@@ -85,11 +87,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [12.12., 17:42] **4:1 in Paderborn: Elversberg peilt Europapokal an** — Die SV Elversberg gewinnt das Außenseiter-Duell der Fußball-Bundesliga bei Mitaufsteiger SC Paderborn verdient mit 4:1 – und kann nun nach Höherem streben.
 - [12.12., 17:41] **Sieg gegen Union: Der VfB Stuttgart darf wieder jubeln** — Durch einen knappen 2:1-Erfolg können die Schwaben in einer schwierigen Saisonphase wieder einen Sieg einfahren. Im Duell mit dem Vorletzten profitieren sie auch von einem Platzverweis.
 - [12.12., 17:36] **4:2 gegen Augsburg: Dortmund siegt dank starker erster Halbzeit** — Dank einer furiosen ersten Hälfte mit vier Treffern nach einem Standard kann der BVB die Tabellenführung zunächst ausbauen. Im zweiten Durchgang wird es dabei fast noch einmal eng.
-- [12.12., 17:36] **Grieg in Leipzig: Der Bestseller-Komponist und sein jüdischer Verleger** — Die Grieg-Begegnungsstätte in Leipzig hat eine neue ständige Ausstellung zum norwegischen Komponisten, die informativ und verspielt ist, aber sogar Kenner überrascht.
-- [12.12., 17:34] **4:1 gegen Leipzig: Köln zeigt sein Feiertagsgesicht** — Gegen enttäuschende Leipziger spielt sich der FC in Adventsstimmung und verschafft seinem Trainer Wagner Beinfreiheit. Vor allem Solokünstler Moore und Ersatztorwart Zieler überzeugen.
 
 ## Spiegel
 
+- [13.12., 06:35] **Shanghai: Wo die Stadt glänzt – und was sie lieber überstrahlen möchte** — Selfie-Queens, Hochglanz und leere Läden hinter verklebten Schaufenstern: Unsere China-Korrespondentin zeigt beide Seiten Shanghais. Und verrät ihre Lieblingsorte, vom kleinen Dumplingladen bis zum Disco-Supermarkt.
+- [13.12., 06:34] **»Der Teufel trägt Prada« gibt es jetzt als Musical. Was bietet es, das der Film nicht hat?**
+- [13.12., 06:12] **Serbien: Explodierte Munitionsfabrik soll Ukraine nicht beliefert haben – Staatstrauer angeordnet** — Mindestens elf Tote, fast 1800 Verletzte – das ist die Bilanz der Explosionsserie in einer Munitionsfabrik bei Belgrad. Die Unglücksursache ist unklar, auch über Sabotage im Kontext des Ukrainekriegs wird spekuliert.
 - [13.12., 05:30] **Liebesromane zum Verschenken: Fünf Bücher ohne Kitsch** — Manche Menschen lesen gern Romanzen, andere wittern sofort Schmalz. Hier sind fünf Bücher, die auch Skeptiker überzeugen.
 - [13.12., 05:30] **Furry-Pärchen: »Ich habe noch nie deinen richtigen Namen benutzt«** — Furries erschaffen sich als Tiere eine zweite Persönlichkeit. So lernten sich Stefanie und Tim als »Roxana« und »Haru« kennen. Ausgerechnet im Kostüm, sagen die beiden, müssten sie sich nicht verstellen.
 - [13.12., 05:13] **Tel Aviv: Israels Polizei setzt Wasserwerfer gegen Demonstranten ein** — In Tel Aviv gehen Menschen für und gegen die neue Regierung auf die Straße. Doch die Proteste eskalieren. Der umstrittene ehemalige Polizeiminister Itamar Ben-Gvir gerät in den Strahl eines Wasserwerfers.
@@ -112,30 +115,28 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [12.12., 19:56] **Hannover: Baby-Ausstellung von Ei Arakawa-Nash – Was denken Sie so über Leihmütter?** — Kunst-Star Ei Arakawa-Nash ließ auf der Biennale von Venedig das Publikum niedliche Babypuppen bemuttern. Nun kommen sie nach Deutschland – und mit ihnen eine heikle Frage.
 - [12.12., 19:19] **Formel 1: Ab 2028 keine Rennen mehr bei RTL und Sky** — RTL und Sky waren jahrelang die Anlaufstellen für deutsche Formel-1-Fans. Das wird sich bald ändern: Die zusammengeführte Sendergruppe gibt die Übertragungsrechte ab – sie hätten wirtschaftlich »keinen Sinn ergeben«.
 - [12.12., 19:09] **SPD: Spitze des NRW-Landesverbands will Hubertus Heil als Parteichef verhindern** — Erst der Rückzug von Lars Klingbeil, dann die Absage von Andreas Bovenschulte: Der Weg für Hubertus Heil an die SPD-Spitze schien frei. Doch nun stellt sich der größte Landesverband quer. Und bringt einen Neuen ins Spiel.
-- [12.12., 19:01] **Ettenheim im Ortenaukreis: Zwei Menschen sterben bei Absturz von Ultraleichtflugzeug** — Auf einem Flugplatz im Ortenaukreis ist ein Ultraleichtflugzeug in Flammen aufgegangen. Noch ist unklar, ob das Flugzeug bei Start oder Landung verunglückte.
-- [12.12., 18:16] **Serbien: Erst eine fatale Kettenreaktion, dann die Apokalypse** — Noch vor zwei Monaten kündigte Serbiens Regierung an, die Rüstungsfabrik »Erster Funke« auszubauen. Jetzt ist sie explodiert. Manche fragen sich nun: Zufall?
-- [12.12., 18:00] **Rechtsextremismus: Zehntausende demonstrieren gegen AfD-Regierung** — Bundesweit kamen Menschen zusammen, um gegen die Wahl von Ulrich Siegmund in Sachsen-Anhalt zu protestieren, die Demonstrationen forderten ein Parteiverbotsverfahren. Auch Friedrich Merz bekam Kritik ab.
 
 ## Zeit
 
+- [13.12., 06:14] **Sophie-Marie Schulz: Warum eine Journalistin Regierungssprecherin der AfD wird** — Sophie-Marie Schulz wird Regierungssprecherin in Sachsen-Anhalt. Was ist über sie bekannt? Und: Was bleibt von António Guterres’ zehn Jahren an der UN-Spitze?
+- [13.12., 06:09] **Ingenieur: »Die AfD-Regierung wird meiner Branche massiv schaden«** — Timo, 38, ist Ingenieur in Sachsen-Anhalt und verdient netto knapp 2.800 Euro. Er hat Angst vor Altersarmut und investiert deshalb jeden Monat 1.000 Euro in seine ETFs.
+- [13.12., 06:08] **Brunch: Brunch? Bitte nicht** — Zu Hause frühstücken? Herrlich! Frühstücken gehen? Furchtbar! Bei der intimsten Mahlzeit des Tages sollte man sich nicht fremden Menschen ausliefern.
+- [13.12., 06:08] **Unser Personal Trainer: Das Boxen mit Ball** — Mit dieser Übung kommen Sie sich vor wie ein echter Boxer – und haben ein perfektes Warm-up vor dem Krafttraining. Oder Sie steigern damit Ihre Reaktionsfähigkeit.
+- [13.12., 06:04] **Koalition: Die politische Macht verlagert sich nach München und Schwerin** — Lars Klingbeil zieht sich als Parteichef zurück, Friedrich Merz verliert in der Union an Rückhalt. Die Statik der Koalition ändert sich rasant.
+- [13.12., 06:00] **Linkspartei: Linke fordert in Anti-AfD-Plan »antifaschistische Wirtschaftspolitik«** — Nach dem Erfolg der AfD in Sachsen-Anhalt fordert die Linke ein Umdenken im Umgang mit der Partei – und mit der CDU. Man müsse die Menschen von Solidarität überzeugen.
+- [13.12., 06:00] **Adventszeit: Arbeitserlaubnis für Christkind und Wichtel**
+- [13.12., 06:00] **Bahnärgernis soll abnehmen: Fahrplanwechsel: Mehr Züge und Personal auf vier Linien**
+- [13.12., 06:00] **Energiekosten: Tierheime fordern Unterstützung bei Heizkosten und Sanierung**
+- [13.12., 05:54] **4:1-Sieg in Paderborn: Bilanz wie der FC Bayern: Elversberg trifft aus 37,38 Metern**
 - [13.12., 05:30] **Geldquellen von Extremisten: Wie Islamisten mit Bartöl und Zahnputzhölzern Geld verdienen**
 - [13.12., 05:30] **Musikbranche im Wandel: Mike Krüger: KI ist «eine Katastrophe» für Kreative**
 - [13.12., 05:30] **Malerei: Ein Jahr Galerie der Romantik in Greifswald - mehr Besucher**
 - [13.12., 05:30] **Strafvollzug: Vorzeitige Haftentlassung statt Weihnachtsamnestie**
-- [13.12., 05:30] **G20-Gipfel im Golfhotel: Showtime in Miami: Die Welt bei Trump zu Hause**
-- [13.12., 05:24] **Kriminalität: Autofahrer nach mutmaßlichem Rennen schwer verletzt**
-- [13.12., 05:23] **VfB gewinnt gegen Union: «Geschichte des Spiels» - Zagadou beeindruckt beim Comeback**
-- [13.12., 05:15] **Rigaer Straße: Polizei-Großeinsatz zur Räumung von linksextremer Hochburg**
 - [13.12., 04:54] **Biowaffen: UN machen Weg für Kontrollen von Biowaffen frei** — Eine Gruppe der Vereinten Nationen soll rechtsverbindliche Kontrollen zum Biowaffenverbot erarbeiten. Bisher hatten sich vor allem die USA einer Überprüfung widersetzt.
-- [13.12., 04:02] **G20-Gipfel in Miami: Wladimir Putin nimmt laut Donald Trump virtuell am G20-Gipfel teil** — US-Präsident Trump hatte seinen russischen Amtskollegen in die USA eingeladen, nun soll Wladimir Putin zugeschaltet werden. Wolodymyr Selenskyj zeigt sich frustriert.
-- [13.12., 03:28] **Explosionen nahe Belgrad: Serbien ruft Staatstrauer nach Explosionen in Munitionsfabrik aus** — In Serbien gilt nach dem Unglück mit elf Toten und 1.800 Verletzten eine dreitägige Staatstrauer. Die Staatsanwaltschaft für organisiertes Verbrechen ermittelt.
-- [13.12., 02:53] **Vor G20 in Miami: JD Vance ruft »Ende des Globalismus« aus** — Vor Wirtschaftsvertretern in Florida fordert der US-Vizepräsident unternehmerische Verantwortung. Der Kapitalismus müsse verteidigt und der Sozialismus abgewehrt werden.
-- [13.12., 01:15] **Vor G20-Gipfel: Kanada und Indien schließen Freihandelsabkommen** — Mark Carney und Narendra Modi einigen sich auf das bisher »umfassendste Abkommen«. Sie wollen über 95 Prozent der Zölle im bilateralen Handel abschaffen oder senken.
-- [12.12., 23:20] **Bahnverkehr: Deutsche Bahn und Flixtrain weiten Angebot mit Fahrplanwechsel aus** — In ihrem neuen Fahrplan bietet die Bahn weitere Sprinter sowie mehr Züge ins Ausland an. Brandenburgs Verkehrsminister kritisiert fehlende Ausweichpläne für Baustellen.
-- [12.12., 23:13] **Israel: Ron Prosor wird neuer israelischer Botschafter in den USA** — Der derzeitige Botschafter Israels in Deutschland, Ron Prosor, wird in die USA wechseln. Die Beziehungen zu dem Land seien zentral, sagt der neue Regierungschef Eisenkot.
 
 ## NZZ
 
+- [13.12., 06:26] **LIVE-TICKER - Die USA nach den Midterms: Trump plant Videoschalte mit Putin am G-20-Gipfel in Miami** — Die neuesten Meldungen aus den USA während der zweiten Amtszeit von Präsident Donald Trump.
 - [13.12., 05:30] **Nicky Hilton plädiert für gute Manieren – und wird zum Symbol für die entrückten Superreichen Amerikas** — Die Hotelerbin erzählt in einem Podcast, wie ihr Kindermädchen einen Hummersalat auf ihre Rechnung bestellt habe. Nun entlädt sich an ihr die Wut der inflationsgeplagten Bevölkerung.
 - [13.12., 05:30] **Wer seine Anlageentscheide protokolliert, wird zu einem besseren Investor** — Irren ist menschlich. Sich das schönzureden, ebenfalls. Anleger, die ihre Annahmen schriftlich festhalten, begehen weniger Fehler.
 - [13.12., 05:30] **«Sandro, nicht jedes Foul ist Gelb jetzt!» – Xherdan Shaqiri erklärt dem Schiedsrichter die Welt** — Dokus über Referees lehren einen vor allem eines: nie wieder über den Schiedsrichter zu schimpfen.
@@ -151,7 +152,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [13.12., 05:30] **Der Bund stellt Schoggi-Firmen an den Pranger** — Ein Bundesamt listet auf seiner Website Unternehmen auf, die sich nicht an freiwillige Werberegeln für Kinder halten. Die Branche reagiert aufgebracht.
 - [13.12., 05:30] **Oma sorgt sich, Opa ist ein Holzklotz: Dass Frauen emotional intelligenter sind, ist kein Naturgesetz – es liegt am Alter** — Fast jeder hält Frauen für einfühlsamer als Männer. Aber bei heutigen jungen Menschen gibt es diesen Unterschied kaum mehr. Die Kolumne «Psychologie des Alltags».
 - [13.12., 05:30] **«Lieb ihn!» – Nur mit Zuneigung liess sich Éric Cantona bändigen** — Éric Cantona vereint Engel und Dämon in sich. Im neuen Film über die französische Fussballlegende wird deutlich, wie es den Trainern Guy Roux und Alex Ferguson gelang, mit dem Spieler umzugehen.
-- [13.12., 05:30] **Den Pensionskassen geht es blendend: Der Spitzenreiter verzinst das Kapital dieses Jahr sogar mit 17 Prozent** — Während der AHV Milliarden fehlen, profitiert die zweite Säule vom Boom an der Börse. Doch die Differenz zwischen Gewinnern und Verlierern ist riesig.
 
 ## BBC World
 
@@ -177,8 +177,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [11.12., 20:32] **Eritrea threatens UK with 'reciprocal measures' over visa ban** — The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.
 - [11.12., 19:56] **Eritreans flee to the mountains as military call-up intensifies** — The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.
 - [11.12., 18:48] **Napoleon sword sells for €3.16m but must remain permanently in France** — The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.
-- [11.12., 18:03] **Cyclone lashes Maldives after triggering floods in Sri Lanka** — The Maldives has declared a state of national disaster ahead of Cyclone Kaani.
-- [11.12., 17:43] **At scene of Kyiv car bomb attack that killed Ukrainian military chiefs** — Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
 
 ## Guardian World
 
