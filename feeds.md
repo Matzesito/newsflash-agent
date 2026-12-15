@@ -1,13 +1,16 @@
 # Feed-Schnappschuss
 
-Erstellt: 15.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 15.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [15.12., 06:32] **11KM-Podcast: Warum Menschen an Verschwörungserzählungen glauben** — Echsenmenschen, die Erde als Scheibe, Chemtrails: Der Podcast 11KM widmet sich Verschwörungserzählungen. Warum Menschen an sie glauben - und was die Corona-Pandemie und Social Media verändert haben.
+- [15.12., 06:06] **tagesschau in 100 Sekunden**
+- [15.12., 05:52] **Erste Ergebnisse vom ersten Tag des G20-Gipfels in Miami**
+- [15.12., 05:49] **Kanzler Merz wendet sich bei G20-Gipfel in deutlichen Worten an russischen Außenminister Lawrow**
 - [15.12., 05:05] **Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela** — In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die "größte Amnestie der Geschichte". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.
-- [15.12., 04:56] **tagesschau in 100 Sekunden**
 - [15.12., 03:42] **EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?** — Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom "Verbrenner-Aus". Von Sarah López.
 - [15.12., 02:58] **USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam** — Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.
 - [15.12., 02:42] **Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida** — Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.
@@ -15,11 +18,9 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 00:34] **tagesschau**
 - [15.12., 00:33] **Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö** — In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.
 - [14.12., 23:28] **tagesthemen**
-- [14.12., 23:15] **Systematische Aufarbeitung von Missständen in ungarischen Kinderheimen**
 - [14.12., 22:45] **Brasilianischer indigener Umwelt- und Klimaaktivist Raoni Metuktire gestorben**
 - [14.12., 22:43] **Erstes Musterungszentrum der Bundeswehr in Schwerin**
 - [14.12., 22:40] **EU-Sanktionspaket unter anderem gegen russische Sportler**
-- [14.12., 22:29] **US-Präsident Trump lädt zum G20-Gipfel nach Miami: Russlands Präsident Putin nur per Video zugeschaltet**
 - [14.12., 21:55] **Abschließende Landtagssitzungen: Erste Regierungerkärung, Haushaltssperre und die Zukunft des Rundfunks** — Am Dienstag und Mittwoch tritt der Landtag erstmal unter AfD-Ministerpräsident Ulrich Siegmund zusammen. Die Regierungsarbeit, die Haushaltsperre und die Zukunft des Rundfunks stehen auf dem Programm.
 - [14.12., 21:17] **Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot** — Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren.
 - [14.12., 20:46] **tagesschau 20:00 Uhr** — G20-Gipfel im Luxus-Golf-Ressort von US-Präsident Trump in Miami, EU beschließt weiteres Sanktionspaket gegen Russland, Neue israelische Regierung beschließt Untersuchung der Hintergründe des Hamas-Überfalls 2023, Expertenkommission im …
@@ -30,38 +31,44 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [14.12., 20:20] **Besonderes Naturschauspiel: Livestream zeigt Kegelrobben vor Helgoland** — Es ist ein außergewöhnliches Naturschauspiel: Jedes Jahr zwischen November und Januar kommen vor Deutschlands einziger Hochseeinsel Helgoland mehr als 1.000 Kegelrobben zur Welt. Der NDR zeigt die Tiere in einem mehrtägigen Livestream.
 - [14.12., 20:15] **Europäische Zentralbank: Vögel bald auf Euro-Scheinen** — Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.
 - [14.12., 20:15] **Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick** — Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema "Flüsse und Vögel" durchgesetzt. Die neuen Scheine im Überblick.
-- [14.12., 20:11] **Wohnungen an der Rigaer Straße 94 in Berlin sollen geräumt werden** — Seit Jahrzehnten beschäftigt das in Teilen besetzte Haus in Berlin die Eigentümer, Polizei und Gerichte. Am Dienstag sollen Wohnungen im Gebäude an der Rigaer Straße 94 geräumt werden - es gilt als Hochburg der linksextremen Szene.
 
 ## Deutschlandfunk
 
-- [15.12., 05:36] **Neues Design - Euroscheine zieren künftig Vogelmotive** — Die Europäische Zentralbank hat das neue Aussehen der Euro-Geldscheine festgelegt. Flüsse und Vögel wie Mauerläufer, Weißstorch, Bienenfresser oder Basstölpel zieren künftig die Vorderseite der Banknoten.
-- [15.12., 05:36] **Florida - Viel Kritik an Putin zum Start des G20-Gipfels - Selenskyj dankt für Unterstützung** — Zum Auftakt des G20-Gipfels im US-Bundesstaat Florida haben mehrere europäische Spitzenpolitiker den russischen Staatschef Putin wegen des Kriegs in der Ukraine kritisiert. Auch Bundeskanzler Merz fand deutliche Worte.
-- [15.12., 05:36] **Hannover - Schutz vor Extremisten: Niedersachsens Landtag beschließt Verfassungsänderungen** — Zum Schutz vor Extremisten hat sich Niedersachsens Landtag mit einer Verfassungsänderung mehr Rechte gegeben.
-- [15.12., 05:36] **Diplomatie - Französische Region stoppt wegen AfD-Landesregierung Zusammenarbeit mit Sachsen-Anhalt** — Die französische Region Centre-Val de Loire hat angesichts der Regierungsübernahme durch die AfD ihre Partnerschaft mit Sachsen-Anhalt ausgesetzt.
-- [15.12., 05:36] **Weihnachten - Besucherrekord beim Stadionsingen in Hannover erwartet** — Beim vorweihnachtlichen Stadionsingen in Hannover wird heute Abend ein neuer Besucherrekord erwartet.
-- [15.12., 05:36] **Sachsen-Anhalt - BSW will Antrag der AfD auf Kündigung der Medienstaatsverträge zustimmen** — Das BSW in Sachsen-Anhalt hat angekündigt, einem AfD-Antrag zur Kündigung der Rundfunk- und Medienstaatsverträge zuzustimmen.
-- [15.12., 05:36] **Medienstaatsverträge - Wie AfD und BSW den MDR und andere Sender umbauen wollen** — Der öffentlich-rechtliche Rundfunk in Deutschland steht möglicherweise vor einschneidenden Veränderungen. Die BSW-Fraktion im Landtag von Sachsen-Anhalt hat angekündigt, einem AfD-Antrag zur Kündigung der Rundfunk- und Medienstaatsverträge …
-- [15.12., 05:36] **Linke, Grüne, SPD - Koalitionsverhandlungen in Berlin: Sicherheitsgipfel gegen Rechtsextremismus geplant** — Linke, Grüne und SPD haben bei ihren Koalitionsverhandlungen in Berlin einen Sicherheitsgipfel gegen Rechtsextremismus verabredet.
-- [15.12., 05:36] **Rigaer Straße 94 - Großaufgebot der Berliner Polizei für Teilräumung von linksextremem Szenetreff im Einsatz** — In Berlin-Friedrichshain begleitet die Polizei heute mit einem Großaufgebot die Teilräumung eines bekannten Szenetreffs von Linksextremisten.
-- [15.12., 05:36] **Diplomatische Beziehungen - Marokko entsendet erstmals Botschafterin nach Israel** — Marokko wertet seine diplomatischen Beziehungen zu Israel auf und entsendet erstmals eine Botschafterin in das Land.
-- [15.12., 05:36] **G20-Gipfel in Florida - USA besiegeln mit Indien und Vietnam weitere Schritte für Handelsabkommen** — Die USA und Indien haben am Rande des G20-Gipfels in Florida einen ersten Schritt zu einem neuen Handelsabkommen besiegelt.
-- [15.12., 05:36] **Südamerika - Kolumbien bricht diplomatische Beziehungen zu Kuba und Nicaragua ab** — Kolumbien hat seine diplomatischen Beziehungen zu Kuba und Nicaragua abgebrochen.
-- [15.12., 05:36] **Gesetzentwurf - Koalitionsfraktionen wollen der Bundestagspolizei mehr Kometenzen geben** — Union und SPD haben sich offenbar auf mehr Befugnisse für die Bundestagspolizei geeinigt.
-- [15.12., 05:36] **Mietrecht - Union und SPD wollen Regeln für Kurzzeitmietverträge und möblierte Wohnungen verschärfen** — Die Bundestagsfraktionen von Union und SPD haben sich auf Änderungen im Mietrecht geeinigt.
-- [15.12., 05:36] **Wegen AfD-Regierung - Trotz Kürzung bei "Demokratie leben!": Auch Prien verspricht Initiativen in Sachsen-Anhalt Unterstützung** — Bundesbildungsministerin Prien will Demokratieprojekten in Sachsen-Anhalt nach der Regierungsübernahme durch die AfD eine verlässliche Perspektive geben.
-- [15.12., 05:36] **Magdeburg - Beauftragte des Bundes fordern von AfD in Sachsen-Anhalt Wahrung der Grundrechte** — Sechs Beauftragte des Bundes haben die neue AfD-Regierung in Sachsen-Anhalt zur Wahrung der Grundrechte aufgefordert.
-- [15.12., 05:36] **Magdeburg - Sachsen-Anhalts Ministerpräsident Siegmund gibt erste Regierungserklärung ab** — In Sachsen-Anhalt gibt Ministerpräsident Siegmund eine Woche nach seiner Vereidigung die erste Regierungserklärung ab.
-- [15.12., 05:36] **Koalitionsbruch - Belgische Regierungsparteien wollen nach Rücktritt von De Wever Neuwahlen verhindern** — Nach dem Rücktritt von Belgiens Ministerpräsident De Wever haben die bisherigen fünf Regierungsparteien über das weitere Vorgehen beraten.
-- [15.12., 05:36] **Schutz europäischer Industrie - Ausschüsse im Europaparlament stimmen für "Made in Europe"-Vorgaben** — Bei öffentlichen Ausschreibungen und Förderprojekten soll in der EU künftig ein Mindestanteil des Materials oder der Bauteile aus Europa oder von wichtigen Handelspartnern stammen.
-- [15.12., 05:36] **Nigeria - ECOWAS hält an Gemeinschaftswährung „Eco“ ab 2027 fest** — Die westafrikanische Wirtschaftsgemeinschaft ECOWAS hält an der geplanten Einführung einer gemeinsamen Währung fest.
-- [15.12., 05:36] **Libanon - Israel bombardiert mutmaßliche Hisbollah-Ziele in der Bekaa-Ebene** — Das israelische Militär hat nach eigenen Angaben unterirdische Anlagen der Hisbollah-Miliz im Osten des Libanon angegriffen.
-- [15.12., 05:36] **Jemen-Krieg - Militärkoalition: Erneut Huthi-Rakete über Riad abgefangen** — Die von Saudi-Arabien geführte Militärkoalition hat nach eigenen Angaben eine auf die Hauptstadt Riad abgefeuerte Rakete der jemenitischen Huthi-Rebellen zerstört.
-- [15.12., 05:36] **Umweltaktivist - Brasilianischer Indigenen-Anführer Raoni gestorben - einst mit Sting um die Welt getourt** — Der brasilianische Indigenen-Anführer und Umweltaktivist Raoni Metuktire ist tot.
-- [15.12., 05:36] **Digitale Dienste - EU-Kommission macht Weg für Social-Media-Verbot in Frankreich für Kinder und Jugendliche frei** — Frankreich darf ein Social-Media-Verbot für Kinder und Jugendliche unter 15 Jahren einführen.
-- [15.12., 05:36] **Guter-Fisch-Liste - Nur noch elf Fisch-Arten nachhaltig** — Welchen Fisch aus dem Meer man noch guten Gewissens essen kann, das verrät die Guter-Fisch-Liste mit nachhaltigem Meeresfisch, die jetzt wieder aktualisiert wurde.
+- [15.12., 06:24] **Florida - Viel Kritik an Putin bei G20-Gipfel - Selenskyj dankt für Unterstützung** — In den USA beenden die Staats- und Regierungschefs der 20 führenden Industrie- und Schwellenländer heute ihren Gipfel. Zum Auftakt des Treffens hatte der russische Präsident Putin scharfen Widerspruch ausgelöst. In seiner Videoansprache …
+- [15.12., 06:24] **Neues Design - Euroscheine zieren künftig Vogelmotive** — Die Europäische Zentralbank hat das neue Aussehen der Euro-Geldscheine festgelegt. Flüsse und Vögel wie Mauerläufer, Weißstorch, Bienenfresser oder Basstölpel zieren künftig die Vorderseite der Banknoten.
+- [15.12., 06:24] **Hannover - Schutz vor Extremisten: Niedersachsens Landtag beschließt Verfassungsänderungen** — Zum Schutz vor Extremisten hat sich Niedersachsens Landtag mit einer Verfassungsänderung mehr Rechte gegeben.
+- [15.12., 06:24] **Diplomatie - Französische Region stoppt wegen AfD-Landesregierung Zusammenarbeit mit Sachsen-Anhalt** — Die französische Region Centre-Val de Loire hat angesichts der Regierungsübernahme durch die AfD ihre Partnerschaft mit Sachsen-Anhalt ausgesetzt.
+- [15.12., 06:24] **Weihnachten - Besucherrekord beim Stadionsingen in Hannover erwartet** — Beim vorweihnachtlichen Stadionsingen in Hannover erwartet die evangelische Kirche heute Abend einen neuen Besucherrekord.
+- [15.12., 06:24] **Sachsen-Anhalt - BSW will Antrag der AfD auf Kündigung der Medienstaatsverträge zustimmen** — Das BSW in Sachsen-Anhalt hat angekündigt, einem AfD-Antrag zur Kündigung der Rundfunk- und Medienstaatsverträge zuzustimmen.
+- [15.12., 06:24] **Medienstaatsverträge - Wie AfD und BSW den MDR und andere Sender umbauen wollen** — Der öffentlich-rechtliche Rundfunk in Deutschland steht möglicherweise vor einschneidenden Veränderungen. Die BSW-Fraktion im Landtag von Sachsen-Anhalt hat angekündigt, einem AfD-Antrag zur Kündigung der Rundfunk- und Medienstaatsverträge …
+- [15.12., 06:24] **Linke, Grüne, SPD - Koalitionsverhandlungen in Berlin: Sicherheitsgipfel gegen Rechtsextremismus geplant** — Linke, Grüne und SPD haben bei ihren Koalitionsverhandlungen in Berlin einen Sicherheitsgipfel gegen Rechtsextremismus verabredet.
+- [15.12., 06:24] **Rigaer Straße 94 - Großaufgebot der Berliner Polizei für Teilräumung von linksextremem Szenetreff im Einsatz** — In Berlin-Friedrichshain begleitet die Polizei heute mit einem Großaufgebot die Teilräumung eines bekannten Szenetreffs von Linksextremisten.
+- [15.12., 06:24] **Diplomatische Beziehungen - Marokko entsendet erstmals Botschafterin nach Israel** — Marokko wertet seine diplomatischen Beziehungen zu Israel auf und entsendet erstmals eine Botschafterin in das Land.
+- [15.12., 06:24] **G20-Gipfel in Florida - USA besiegeln mit Indien und Vietnam weitere Schritte für Handelsabkommen** — Die USA und Indien haben am Rande des G20-Gipfels in Florida einen ersten Schritt zu einem neuen Handelsabkommen besiegelt.
+- [15.12., 06:24] **Südamerika - Kolumbien bricht diplomatische Beziehungen zu Kuba und Nicaragua ab** — Kolumbien hat seine diplomatischen Beziehungen zu Kuba und Nicaragua abgebrochen.
+- [15.12., 06:24] **Gesetzentwurf - Koalitionsfraktionen wollen der Bundestagspolizei mehr Kometenzen geben** — Union und SPD haben sich offenbar auf mehr Befugnisse für die Bundestagspolizei geeinigt.
+- [15.12., 06:24] **Mietrecht - Union und SPD wollen Regeln für Kurzzeitmietverträge und möblierte Wohnungen verschärfen** — Die Bundestagsfraktionen von Union und SPD haben sich auf Änderungen im Mietrecht geeinigt.
+- [15.12., 06:24] **Wegen AfD-Regierung - Trotz Kürzung bei "Demokratie leben!": Auch Prien verspricht Initiativen in Sachsen-Anhalt Unterstützung** — Bundesbildungsministerin Prien will Demokratieprojekten in Sachsen-Anhalt nach der Regierungsübernahme durch die AfD eine verlässliche Perspektive geben.
+- [15.12., 06:24] **Magdeburg - Beauftragte des Bundes fordern von AfD in Sachsen-Anhalt Wahrung der Grundrechte** — Sechs Beauftragte des Bundes haben die neue AfD-Regierung in Sachsen-Anhalt zur Wahrung der Grundrechte aufgefordert.
+- [15.12., 06:24] **Magdeburg - Sachsen-Anhalts Ministerpräsident Siegmund gibt erste Regierungserklärung ab** — In Sachsen-Anhalt gibt Ministerpräsident Siegmund eine Woche nach seiner Vereidigung die erste Regierungserklärung ab.
+- [15.12., 06:24] **Koalitionsbruch - Belgische Regierungsparteien wollen nach Rücktritt von De Wever Neuwahlen verhindern** — Nach dem Rücktritt von Belgiens Ministerpräsident De Wever haben die bisherigen fünf Regierungsparteien über das weitere Vorgehen beraten.
+- [15.12., 06:24] **Schutz europäischer Industrie - Ausschüsse im Europaparlament stimmen für "Made in Europe"-Vorgaben** — Bei öffentlichen Ausschreibungen und Förderprojekten soll in der EU künftig ein Mindestanteil des Materials oder der Bauteile aus Europa oder von wichtigen Handelspartnern stammen.
+- [15.12., 06:24] **Nigeria - ECOWAS hält an Gemeinschaftswährung „Eco“ ab 2027 fest** — Die westafrikanische Wirtschaftsgemeinschaft ECOWAS hält an der geplanten Einführung einer gemeinsamen Währung fest.
+- [15.12., 06:24] **Libanon - Israel bombardiert mutmaßliche Hisbollah-Ziele in der Bekaa-Ebene** — Das israelische Militär hat nach eigenen Angaben unterirdische Anlagen der Hisbollah-Miliz im Osten des Libanon angegriffen.
+- [15.12., 06:24] **Jemen-Krieg - Militärkoalition: Erneut Huthi-Rakete über Riad abgefangen** — Die von Saudi-Arabien geführte Militärkoalition hat nach eigenen Angaben eine auf die Hauptstadt Riad abgefeuerte Rakete der jemenitischen Huthi-Rebellen zerstört.
+- [15.12., 06:24] **Umweltaktivist - Brasilianischer Indigenen-Anführer Raoni gestorben - einst mit Sting um die Welt getourt** — Der brasilianische Indigenen-Anführer und Umweltaktivist Raoni Metuktire ist tot.
+- [15.12., 06:24] **Digitale Dienste - EU-Kommission macht Weg für Social-Media-Verbot in Frankreich für Kinder und Jugendliche frei** — Frankreich darf ein Social-Media-Verbot für Kinder und Jugendliche unter 15 Jahren einführen.
+- [15.12., 06:24] **Guter-Fisch-Liste - Nur noch elf Fisch-Arten nachhaltig** — Welchen Fisch aus dem Meer man noch guten Gewissens essen kann, das verrät die Guter-Fisch-Liste mit nachhaltigem Meeresfisch, die jetzt wieder aktualisiert wurde.
 
 ## FAZ
 
+- [15.12., 06:15] **F.A.Z. Frühdenker: Was steht in Siegmunds 100-Tage-Programm?** — Der Magdeburger Landtag kommt zur ersten Sitzung seit der Wahl Siegmunds zusammen. Im VW-Tarifstreit findet die wohl letzte Runde vor Ende der Friedenspflicht statt. Der BGH beschäftigt sich mit der Maskenbeschaffung während der Pandemie. …
+- [15.12., 06:14] **erdbeben in china: Tausende Menschen bei Minusgraden auf Hilfe angewiesen** — Nach dem schweren Erdbeben im Nordwesten Chinas haben viele Menschen die erste Nacht in beheizten Zelten verbracht. Die Behörden halten weitere Nachbeben für möglich.
+- [15.12., 06:09] **neue Stalin-serien: Damit das russische Volk bloß nicht zweifelt** — Er hat es doch nur gut gemeint: Der Sowjetdiktator Stalin wird in Russland zum selbstlosen Helden hagiographischer Fernsehserien. Ihr Regisseur glänzte einst mit antisowjetischer Satire, nun findet er lobende Worte für ihn.
+- [15.12., 06:06] **Lockerung beim Verbrenner-aus: „Technologieoffenheit könnte 50.000 Arbeitsplätze retten“** — Mit den aktuell diskutierten Veränderungen am europäischen Regelwerk zu E-Autos und Verbrennerantrieb ist die oberste Vertreterin der deutschen Autobranche Hildegard Müller nicht zufrieden. Ihr schwebt anderes vor.
+- [15.12., 06:04] **Plünderung nach Demonstration: Zwei Frauen gegen den Mob in der Frankfurter Krawallnacht** — Viele haben die Ausschreitungen Ende Oktober begafft oder gefilmt. Zwei Frauen gingen entschlossen dazwischen. Hier berichten sie erstmals, woher sie den Mut dazu nahmen.
+- [15.12., 06:00] **Feuerwerk zu Silvester: Wo in Hessen Böller und Raketen verboten sind** — Eine Drohnenshow soll in Wiesbaden rund 10.000 Menschen anziehen, zugleich wird die feuerwerksfreie Zone in der Innenstadt erweitert. Auch in anderen Städten darf nicht jeder böllern, wo er will.
+- [15.12., 05:44] **Pacing bei ME/CFS: Wie funktioniert das 30-Sekunden-Training bei ME/CFS?** — Noch immer kann den meisten Menschen, die an ME/CFS leiden, nicht gut geholfen werden. Manche setzen Hoffnung in ein 30-Sekunden-Training. Ein Sportmediziner erklärt, wie man es anwendet.
 - [15.12., 05:16] **Mäuse und Kanninchen: Zahl der Tierversuche in Deutschland sinkt** — Mäuse bleiben die am häufigsten verwendeten Versuchstiere, auch wenn ihre Zahl leicht sank. Bei Ratten und Kaninchen zeigt sich ein anderer Trend.
 - [15.12., 05:00] **Bericht zu China: Wer keinen Alkohol trinkt, macht sich verdächtig** — Amnesty prangert schwere Menschenrechtsverletzungen an Uiguren und anderen muslimischen Minderheiten in China an. Selbst im Ausland fühlen sie sich nicht sicher.
 - [15.12., 04:28] **G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht** — Der G-20-Gipfel in Miami wird, wie erwartet, zur Trump-Show. Nur in der Ukraine-Frage überlassen die Europäer dem Gastgeber nicht die Regie.
@@ -80,16 +87,11 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [14.12., 20:17] **Da muss mehr gehen: Ein trauriges Dutzend Börsengänge** — Deutschland braucht mehr Börsengänge. Das Potential ist da, aber der Mut fehlt. Nicht nur aufseiten der Investoren.
 - [14.12., 20:02] **Linke in Neukölln: Ahmed Abed legt sich zu Extremisten nicht fest** — Der Neuköllner Bürgermeisterkandidat lässt offen, ob er nochmals mit Vertretern jener Organisationen zusammenwirken würde, mit denen er 2024 eine Vereinssatzung unterschrieb.
 - [14.12., 19:59] **Flaute an der Börse: Zu wenig frische Aktien für deutsche Anleger** — Die Zahl der hiesigen Börsengänge ist enttäuschend. Das liegt nicht allein an den Unternehmen. Bringt das Altersvorsorgedepot mehr Schwung in die zähe deutsche IPO-Landschaft?
-- [14.12., 19:46] **Le Pen und Meloni: Eine Mittelmeerunion gegen Berlin und Brüssel** — Der französisch-russische Philosoph Alexandre Kojève schlug Charles de Gaulle 1945 ein „lateinisches Imperium“ vor, ein katholisches Bündnis von Andalusien bis zum Rhein. Nun wird diese alte Idee wieder aktuell.
-- [14.12., 19:41] **Jüdische Diaspora: Erst eingeladen, dann ausgebeutet, dann weggeworfen** — Dara Horn zeigt, wie die Verfolgungsgeschichte der Juden für allgemeine Lehren über Menschlichkeit herhalten muss, während der Hass auf sie fortbesteht. Anne Frank ist nur das bekannteste Beispiel.
-- [14.12., 19:27] **Zukunftsagenda: Hessen plant Pilotprojekt zu Rechenzentren im All** — Hessen möchte in einem Pilotprojekt die Entwicklung von Rechenzentren im All testen und mit einem Standortkataster Informationen bündeln. Insgesamt zwölf Maßnahmen umfasst die neue „Zukunftsagenda Rechenzentren Hessen“.
-- [14.12., 19:18] **Viehscheid in der Arktis: Die Wahrheit über Rudolph** — Adventszeit ist Rentierzeit, auch in Finnlands hohem Norden, wo in diesen Tagen Tausende Tiere zum Viehscheid in der Arktis zusammenkommen. Nur rote Nasen sind nirgends zu sehen. Und Rudolph heißt auch keines.
-- [14.12., 19:11] **Resilienz-Bündnis im Ruhrgebiet: „Bei Drohnenangriffen 110 anzurufen, ist nicht die Lösung“** — Ruhrgebietsunternehmen starten einen „Resilienz-Dialog“, um die Bevölkerung in Krisen zu schützen. Chefs aus Energie-, Wasser-, Gesundheitswirtschaft erklären, wie das funktionieren soll.
-- [14.12., 19:05] **SPD-Vorsitz: Warum muss es unbedingt eine Doppelspitze sein?** — Realpolitisch wird Manuela Schwesig sowieso die stärkste Figur in der SPD sein. Warum stellt sie sich dann nicht allein an die Spitze der Partei?
-- [14.12., 19:04] **Union und SPD: Merz, Schwesig und Söder im Bermudadreieck der Macht** — Nun muss die Union also mit Manuela Schwesig zurechtkommen. CSU-Chef Markus Söder tut sich mit den SPD-Oberen bisweilen leichter als der CDU-Vorsitzende Friedrich Merz.
 
 ## Spiegel
 
+- [15.12., 05:54] **Hessen: Kann Boris Rhein dem HR das Gendersternchen verbieten?**
+- [15.12., 05:46] **News: Friedrich Merz bei G20, Landtagsitzung in Sachsen-Anhalt, Räumung Rigaer Straße 94 in Berlin** — Beim G20-Gipfel findet Friedrich Merz zu längst verloren geglaubter Stärke. In Magdeburg beginnt der rechtsextreme Regierungsalltag. Und in Berlin droht mal wieder Randale. Das ist die Lage am Dienstagmorgen.
 - [15.12., 05:30] **Fitness: Micro-Workouts – warum zehn Minuten Training reichen können** — Sie haben wenig Zeit, aber trotzdem sportliche Ziele? Der Alltagsfrust zwischen Job und Familie erwischt selbst Fitnesstrainerinnen wie Svenja Kinder. Hier erklärt sie, wie ihr Lieblingsworkout funktioniert – und wie Sie es nachmachen.
 - [15.12., 05:30] **Fitness: Vegane Sporternährung - läuft's ohne Fleisch genauso gut?** — Wer sich rein pflanzlich ernährt, versorgt seine Muskeln anders. Protein, Kreatin, Eisen brauchen sie immer. Was die Forschung über die Folgen für Kraft, Ausdauer und Erholung weiß und wie man Lebensmittel richtig auswählt.
 - [15.12., 04:53] **AfD-Talk bei »Hart aber fair«: Kevin Kühnert sagt bedauerlicherweise »Nein«** — Wie soll man reagieren auf die rechtsextreme Landesregierung in Magdeburg? Bei »Hart aber fair« betonen einige Gäste die Wehrhaftigkeit der Demokratie. Andere verteidigen sich. Und dann ist da noch der ehemalige SPD-Generalsekretär mit …
@@ -113,32 +115,31 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [14.12., 18:30] **Berlin: Mehrere SPD-Büros angegriffen** — Noch unbekannte Täter haben mehrere Büros der Berliner SPD attackiert. Die Spuren des Angriffs führen zu einem teilweise besetzten Haus in der Rigaer Straße, der Staatsschutz ermittelt.
 - [14.12., 18:30] **Berlin-Friedrichshain: Großeinsatz der Polizei soll Räumung der »Rigaer 94« begleiten** — Mehrere Wohnungen in der Rigaer Straße 94 sollen am Dienstag geräumt werden. Die linke Szene kündigte Protest an. Voraussichtlich werden Hunderte Polizistinnen und Polizisten im Einsatz sein.
 - [14.12., 18:23] **Nvidia: Interne Kontrollmängel rücken Wirtschaftsprüfer PwC in den Fokus** — Weil die internen Kontrollen bei Nvidia nicht funktionierten, wachsen die Zweifel an den Bilanzen des Chipherstellers. Und damit auch am Wirtschaftsprüfer PwC.
-- [14.12., 18:15] **Donald Trumps G20-Gipfel: Das sagt Friedrich Merz – Livestream** — Mit Russlands Präsident gab es eine Videoschalte. Mit dabei: der Bundeskanzler. Wie liefen die Gespräche beim Gipfel in Florida bisher? Das Statement im Video.
-- [14.12., 17:38] **Wahl von Ulrich Siegmund: Französische Region setzt Partnerschaft mit Sachsen-Anhalt aus** — Centre-Val de Loire und Sachsen-Anhalt pflegen seit 2004 eine Partnerschaft. Mit der Wahl von AfD-Politiker Ulrich Siegmund ist damit nun Schluss: Der französische Regionspräsident legt die Kooperation auf Eis.
 
 ## Zeit
 
-- [15.12., 05:30] **Lebensmittelkontrollen: Jede zehnte Fisch- und Käseprobe beanstandet**
-- [15.12., 05:30] **Corona-Pandemie: Bundesgerichtshof urteilt zu Maskenstreit - Worum geht es?**
-- [15.12., 05:28] **Kollision: Unfall auf A61 bei Swisttal - ein Schwerverletzter**
-- [15.12., 05:27] **Unfall auf A20: Auto überschlägt sich mehrfach - Feuerwehr befreit Fahrerin**
+- [15.12., 06:29] **Erneuerbare Energien: Beschäftigung durch Erneuerbare Energien wächst deutlich** — Mehr Menschen denn je arbeiten in Branchen wie Solar- und Windenergie oder Wärmepumpenproduktion. Laut einer Studie konzentrieren sich diese Jobs auf drei Bundesländer.
+- [15.12., 06:22] **Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht**
+- [15.12., 06:21] **Brände: Stand auf Erfurter Weihnachtsmarkt in Flammen**
+- [15.12., 06:18] **Wetter: Mild, nass und windig - der Norden bleibt ungemütlich**
+- [15.12., 06:10] **Regierungserklärung: Siegmund und seine 100-Tage-Pläne für Sachsen-Anhalt**
+- [15.12., 06:06] **Verkehrsunfall: Lkw kippt um - A52 am Kreuz Breitscheid gesperrt**
+- [15.12., 06:04] **Tierversuche: Zahl der Tierversuche in Deutschland ist gesunken** — 2025 kamen in Deutschland acht Prozent weniger Versuchstiere zum Einsatz als im Vorjahr, vor allem in der Grundlagenforschung. Die meisten Versuchstiere sind Mäuse.
+- [15.12., 06:00] **Versandhandel: Amazon baut Logistikzentrum in Leipzig um**
+- [15.12., 06:00] **Elbvertiefung: Der tägliche Newsletter aus Hamburg: Warum jetzt wieder Schiffe aus Hamburg durch den Suez-Kanal fahren** — Die Elbvertiefung am Dienstag – Mit einem Ordnungsgeld für Ex-Regierungssprecher Béla Anda, der ersten Anlage für Erdwärme aus der Tiefe und Kritik am Rekordhaushalt
+- [15.12., 06:00] **Folgen der Pandemie: Corona-Hilfen in Niedersachsen – Wer bekommt noch Geld?**
+- [15.12., 06:00] **Wildnis in der Metropole: Zebras mit Skyline-Blick – Nairobi-Nationalpark wird 80**
+- [15.12., 05:59] **Rundfunkstaatsverträge: AfD gegen die Öffis** — In Sachsen-Anhalt will die AfD die Rundfunk- und Medienstaatsverträge kündigen. Was hieße das für den Rundfunk? Und: Welche Rolle Dopamin in unserem Gehirn spielt.
 - [15.12., 05:26] **Atomwaffen: Nordkorea will Atomwaffenarsenal ausbauen** — Nordkoreas Führung will ihr Atomprogramm schneller vorantreiben. Ein Parteifunktionär begründet das mit einer angeblichen Bedrohung durch die USA, Südkorea und Japan.
-- [15.12., 05:18] **Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht**
-- [15.12., 05:12] **Linkes Szeneobjekt: Räumungseinsatz in «Rigaer 94» - Demonstranten protestieren**
 - [15.12., 05:10] **Tagesgeldzinsen: Lohnt es sich, für 4 Prozent Zinsen ständig neue Konten zu eröffnen?** — Profis nennen es Tagesgeldhopping: Wir rechnen hier durch, wann sich der Aufwand auszahlt. Und welche Fallstricke niemand übersehen sollte – Grüße an die Schufa!
 - [15.12., 05:09] **G20-Gipfel: Die 8000 Kilometer Abstand zu Berlin scheinen dem Kanzler gut zu tun** — Beim G20-Gipfel in Miami versucht Kanzler Friedrich Merz, seine Gesprächspartner zu mehr Druck auf Putin zu bewegen. Zugleich wächst zu Hause der Druck auf ihn selbst.
-- [15.12., 05:05] **Statistik: Immer mehr Menschen arbeiten im Bereich erneuerbare Energien**
-- [15.12., 05:01] **Arbeit: Wie es um die Jobs mit Erneuerbaren im Saarland steht**
-- [15.12., 04:21] **Trump Media & Technology: Aktionäre von Trump Media stimmen Zusammenschluss mit Energiefirma zu** — Der Aktienkurs der Medienfirma, zu der Truth Social gehört, ist seit Trumps Amtsantritt um 90 Prozent eingebrochen. Nun setzt das Unternehmen auf Kernfusion.
-- [15.12., 02:56] **Nahostkonflikt: Israel greift den Osten des Libanon an** — Kurz nach dem Regierungswechsel hat Israel mehrere Orte im Libanon bombardiert. Das Militär gab an, dort befänden sich unterirdische Anlagen der Hisbollah-Miliz.
-- [15.12., 02:50] **Handelsabkommen: USA und Indien beschließen Handelsabkommen** — Indien hat ein Handelsabkommen im Umfang von mindestens 500 Milliarden Dollar mit den USA geschlossen. Auch mit der EU will Indien ein Freihandelsabkommen unterschreiben.
-- [15.12., 02:29] **Delcy Rodríguez: Venezuelas Übergangspräsidentin begnadigt 1.200 Menschen** — Venezuelas Übergangspräsidentin Delcy Rodríguez hat unter anderem politische Gefangene begnadigt. Die Opposition dringt auf Präsidentschaftswahlen im Juli 2027.
 
 ## NZZ
 
+- [15.12., 06:28] **DIE NEUESTEN ENTWICKLUNGEN - Explosion in Munitionsfabrik bei Belgrad: Brand in Block B gelöscht, in Sektor A schwelt es weiter** — Bei einer Serie von Explosionen in einer Sprengstofffabrik im serbischen Baric sind mindestens vierzehn Personen ums Leben gekommen. Die Behörden liessen den Ort evakuieren. Die Ursache ist unklar.
 - [15.12., 05:35] **KOMMENTAR - Die KI entlarvt, wie träge die Verwaltung ist** — Bürger fluten Ämter und Gerichte mit umfangreichen KI-generierten Schreiben. Höhere Gebühren lösen das Problem nicht – der Staat muss sich endlich modernisieren.
 - [15.12., 05:30] **«Bridgerton» und Spiele: Warum Netflix fast 4 Milliarden Dollar für die Rechte an den nächsten zwei Fussball-WM zahlt** — Der Streaming-Riese setzt mehr denn je auf Live-Sport, um weiter zu wachsen. Die Kritik, dass die Fussball-Euphorie der Amerikaner hinter der Bezahlschranke erkalten werde, steckt er mühelos weg.
-- [15.12., 05:30] **Der Nationalrat entschärft in der Mammutdebatte über die EU-Verträge Begrenzungen der Personenfreizügigkeit** — Bis 1 Uhr 23 in der Nacht auf Dienstag hat die grosse Kammer die Abkommen mit Brüssel diskutiert. Ein Überblick über die wichtigsten Fragen und Entscheidungen.
+- [15.12., 05:30] **DIE NEUESTEN ENTWICKLUNGEN - Der Nationalrat entschärft in der Mammutdebatte über die EU-Verträge Begrenzungen der Personenfreizügigkeit** — Bis 1 Uhr 23 in der Nacht auf Dienstag hat die grosse Kammer die Abkommen mit Brüssel diskutiert. Ein Überblick über die wichtigsten Fragen und Entscheidungen.
 - [15.12., 05:30] **Die Explosion von Baric ist ein harter Schlag für die serbische Rüstungsindustrie – sie betrifft auch Europa und die Ukraine** — Die Sprengstofffabrik war ein Kernstück der Waffenproduktion in Serbien. Über Umwege erhielt auch Kiew serbische Granaten – was zu einem Streit mit dem Kreml führte. Die Katastrophe erfolgt zu einem heiklen Zeitpunkt.
 - [15.12., 05:30] **KOMMENTAR - Hängepartie bei der «Lex UBS»: Das Parlament spielt bei der Bankenregulierung auf Zeit – zum Schaden der Bank** — Die UBS und ihre Aktionäre brauchen endlich Klarheit über die künftigen Rahmenbedingungen der Grossbank. Die Ursache für die Verzögerung liegt auch bei Finanzministerin Karin Keller-Sutter.
 - [15.12., 05:30] **Ständerat kommt dem Pflegepersonal entgegen – die Hälfte der Kosten sollen die Prämienzahler übernehmen** — Der Nationalrat hat die Vorlage des Bundesrats zur Umsetzung der Pflegeinitiative stark abgespeckt. Der Ständerat nähert sich dem ursprünglichen Vorschlag wieder etwas an. Durch die Kosten werden die Prämien schätzungsweise um 1,5 Prozent …
@@ -151,7 +152,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 05:30] **Europas Wirtschaftswunder: Lange verliessen Millionen Menschen Polen – warum sie jetzt zurück in die Heimat ziehen** — Das einstige Ostblockland wächst seit Jahrzehnten und holt bald Japan ein. Nun steht es an der Schwelle zur G-20.
 - [15.12., 05:30] **INTERVIEW - Christian Jott Jenny: «Je schlechter es der Welt geht, desto besser geht es St. Moritz»** — Der Musiker und Entertainer tritt nach acht Jahren als Gemeindepräsident des schillerndsten Dorfes der Schweiz ab. Im Gespräch erzählt er vom Alltag mit Milliardären und Sozialhilfebezügern.
 - [15.12., 05:30] **«Und ein viertes wird es nicht geben»: warum sich Moskau als «drittes Rom» versteht und wie Putin den Mythos instrumentalisiert** — Das antike Rom ist gefallen, Byzanz ebenfalls. Wer rettet nun die christliche Welt? Moskau, sagt Moskau. Bei der imperialen Selbstkrönung übersehen Putin und sein Patriarch Kirill aber einen entscheidenden Punkt.
-- [15.12., 05:30] **Die Liebe ist gelogen, die Finanzgeschäfte sind faul: Sri Lanka wird zum Zentrum für Online-Betrug** — Nach der Schliessung von Betrugszentren in Myanmar, Vietnam und Kambodscha haben Kriminelle ihre Aktivitäten nach Sri Lanka verlegt. Im Jahr 2026 verhaftete die Polizei mehr als 1200 Online-Betrüger. Die Täter finden ihre Opfer auch dank …
 
 ## BBC World
 
