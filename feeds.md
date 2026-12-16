@@ -1,19 +1,20 @@
 # Feed-Schnappschuss
 
-Erstellt: 16.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 16.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 21 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [16.12., 06:35] **SPD-Präsidium berät über Co-Vorsitzenden - wer ist im Rennen?** — Manuela Schwesig will neue SPD-Chefin werden. Und wer noch? In der Kandidatensuche für die künftige Parteispitze schaltet sich heute das Präsidium der Partei zusammen. Welche Namen werden gehandelt? Von Moritz Rödle.
+- [16.12., 06:06] **tagesschau in 100 Sekunden**
+- [16.12., 05:50] **Zum Abschluss des G20-Gipfels zeigt sich US-Präsident Trump hoch zufrieden**
 - [16.12., 05:05] **Sachsen-Anhalt: Worum es beim AfD-Antrag zu Medien geht** — Die AfD-Fraktion in Sachsen-Anhalt beantragt, dass Ministerpräsident Siegmund sieben medienrechtliche Staatsverträge kündigen soll. Was ist damit gemeint und welche Auswirkungen hätte der Beschluss? Von Frank Bräutigam.
-- [16.12., 05:02] **tagesschau in 100 Sekunden**
 - [16.12., 04:55] **USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab** — Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. …
 - [16.12., 03:50] **Kuba will mehr als 700 Gefangene begnadigen** — Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen. Offen bleibt, ob politische Gefangene darunter sind. Laut Menschenrechtsorganisationen sitzen Hunderte Menschen aus politischen Gründen in …
 - [16.12., 02:32] **Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende** — Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.
 - [16.12., 01:26] **Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten** — Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.
 - [16.12., 01:04] **tagesschau**
-- [16.12., 01:02] **Letzter Tag des G20-Gipfels: Gespräche zwischen US-Präsident Trump und Chinas Ministerpräsident Xi**
 - [15.12., 23:33] **tagesthemen**
 - [15.12., 23:23] **Sechster Sieg, Halbfinale perfekt: Deutschlands EM-Märchen geht weiter** — Die deutschen Handball-Frauen haben den ersten EM-Halbfinaleinzug seit 18 Jahren perfekt gemacht. Kroatien wurde mit 38:20 (22:10) besiegt. Es war der sechste Sieg im sechsten EM-Spiel.
 - [15.12., 23:16] **Expertenkommission schlägt grundlegende Änderung des Gesundheitssystems vor**
@@ -30,38 +31,47 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 19:45] **Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit** — Masken wurden zu Beginn der Corona-Pandemie dringend gebraucht. Der Bund empfing zunächst alle Lieferanten mit offenen Armen - wollte dann aber nicht immer zahlen. Nun hat der BGH über vier Fälle entschieden. Von A. Stein und A. Stephany.
 - [15.12., 19:26] **Tarifkonflikt bei VW: Zweite Verhandlungsrunde endet ohne Ergebnis** — Drei Stunden lang verhandelten Vertreter der IG Metall und Volkswagen, doch auch die zweite Tarifrunde blieb ohne Ergebnis. In den laufenden Gesprächen soll es nun auch um den Weiterbetrieb der drei bedrohten Werke gehen.
 - [15.12., 19:13] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Mittwoch gibts im Norden viele Wolken mit gelegentlichem Nieselregen. Im Süden, vor allem über den Bergen, ist es oft sonnig, in der Mitte teils sonnig, teils trüb. 2 bis 14 Grad.
-- [15.12., 19:06] **Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen** — Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.
 
 ## Deutschlandfunk
 
-- [16.12., 05:36] **G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu** — In Miami im US-Bundesstaat Florida ist der G20-Gipfel mit einer Abschlusserklärung zu Ende gegangen, die jedoch nicht von allen Staaten mitgetragen wurde. Das Dokument enthält keine Aussagen zum Ukraine-Krieg oder zum Klimawandel. Vor …
-- [16.12., 05:36] **Öffentliche Investitionen - Ministerium veröffentlicht Liste mit Projekten aus Sonderschulden-Paket** — Wer wissen will, welche Projekte aus den 500-Milliarden-Euro-Sonderschulden finanziert werden, kann sich darüber künftig auf der Homepage des Bundesfinanzministeriums informieren.
-- [16.12., 05:36] **Ukraine - Selenskyj bietet Amtsverzicht bei Kriegsende an, Merz: "allergrößter Respekt"** — Der ukrainische Präsident Selenskyj ist nach ‌eigenen ⁠Worten bereit, ⁠sein Amt abzugeben, falls Russland den Krieg beendet.
-- [16.12., 05:36] **Ukraine-Krieg - Generalinspekteur Breuer: "Gefährlichste Zeit in meinen 42 Dienstjahren"** — Der Generalinspekteur der Bundeswehr, Breuer, warnt vor einer möglichen weiteren Eskalation des Ukraine-Kriegs auch wegen fehlender Kommunikationskanäle.
-- [16.12., 05:36] **Vermittelt vom Vatikan - Kubas Regierung kündigt Begnadigung von mehr als 700 Gefangenen an** — In Kuba hat die kommunistische Führung die Begnadigung von über 700 Gefangenen angekündigt.
-- [16.12., 05:36] **Nach G20-Gipfel - Trump empfängt Xi Jinping zu Abendessen** — US-Präsident Trump und Chinas Staatschef Xi haben sich in Florida zu einem Abendessen getroffen.
-- [16.12., 05:36] **US-Grenzschutz - Anklage wegen tödlicher Schüsse auf Pfleger erhoben** — Die Staatsanwaltschaft im US-Bundesstaat Minnesota hat wegen der tödlichen Schüsse auf einen Krankenpfleger Anklage gegen einen Grenzschutzbeamten erhoben.
-- [16.12., 05:36] **Bundesregierung - Merz sieht Koalition durch Führungswechsel der SPD nicht in Gefahr** — Bundekanzler Merz sieht die schwarz-rote Koalition durch den anstehenden Führungswechsel in der SPD nicht bedroht.
-- [16.12., 05:36] **Magdeburg - Sachsen-Anhalts Landtag debattiert über mögliche Kündigung der Medienstaatsverträge** — Der Landtag von Sachsen-Anhalt berät heute über eine Kündigung der Medienstaatsverträge.
-- [16.12., 05:36] **Unklare Zukunft - VW-Vorstand will laut IG Metall in Tarifverhandlungen über Werke in Zwickau, Emden und Hannvor sprechen** — Der Volkswagen-Vorstand hält nach Angaben des Betriebsrats den Weiterbetrieb der Werke Zwickau, Emden und Hannover für möglich.
-- [16.12., 05:36] **Strukturreformen - Kritik von Patientenvertretern und DGB an Experten-Empfehlungen zu Gesundheitswesen** — Die Empfehlungen einer Expertenkommission für Strukturreformen im Gesundheitswesen stoßen bei Patientenvertretern und den Gewerkschaften auf Kritik.
-- [16.12., 05:36] **Ukraine-Krieg - UNO-Kommission wirft Russland Kriegsverbrechen an ukrainischen Kindern vor** — Eine Untersuchungskommission der Vereinten Nationen wirft Russland wegen des Umgangs mit ukrainischen Kindern in den besetzten Gebieten Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor.
-- [16.12., 05:36] **Ukraine-Krieg - Tote nach russischen Raketenangriffen** — Bei einem russischen Raketenangriff sind in der ukrainischen Hauptstadt Kiew mindestens sieben Menschen getötet worden.
-- [16.12., 05:36] **Nord- und Mittelamerika - Brasilien, Kanada und Mexiko vereinbaren vertiefte Zusammenarbeit** — Brasilien, Kanada und Mexiko haben sich auf eine neue wirtschaftliche und ökologische Zusammenarbeit verständigt.
-- [16.12., 05:36] **Film - "Das geträumte Abenteuer" schafft es in die Vorrunde der Oscars** — Der Film "Das geträumte Abenteuer" der in Berlin lebenden Regisseurin Valeska Grisebach hat es bei der Vorauswahl für den Oscar auf eine Shortlist von 15 Kandidaten in der Sparte Bester Internationaler Film geschafft.
-- [16.12., 05:36] **Weltall - So will die ESA die europäische Raumfahrt unabhängiger machen** — Die europäische Raumfahrtbehörde ESA will in zehn Jahren erstmals selbst Astronauten in den Weltraum schicken. Die 23 Mitgliedsländer der europäischen Raumfahrtbehörde Esa beschlossen in Rom, entsprechende Vorbereitungsarbeiten …
-- [16.12., 05:36] **Kattowitz - Handball-Frauen erreichen EM-Halbfinale** — Die deutschen Handballerinnen haben das Halbfinale bei der Europameisterschaft erreicht.
-- [16.12., 05:36] **IOC-Exekutivkomitee - Pferdesport auf Streichliste für Olympische Spiele 2032** — Das Internationale Olympische Komitee hat 38 der 47 Disziplinen für das Wettkampfprogramm der Olympischen Sommerspiele 2032 im australischen Brisbane bestätigt.
-- [16.12., 05:36] **IOC - Schweiz nimmt wichtige Hürde bei Bewerbung um Olympische Winterspiele 2038** — Die Schweiz steht kurz vor dem Zuschlag für die Olympischen Winterspiele 2038.
-- [16.12., 05:36] **Wetter - Vielerorts grau und trüb, 3 bis 13 Grad** — Das Wetter: Im Norden und Nordosten ganztags bedeckt, aber nur wenig Regen. Sonst teils neblig trüb und hochnebelartig bewölkt, gebietsweise auch sonnige Abschnitte. Höchsttemperaturen von 4 Grad im Südosten und bis 13 Grad am Niederrhein. …
+- [16.12., 06:29] **G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu** — In Miami im US-Bundesstaat Florida ist der G20-Gipfel mit einer Abschlusserklärung zu Ende gegangen, die jedoch nicht von allen Staaten mitgetragen wurde. Das Dokument enthält keine Aussagen zum Ukraine-Krieg oder zum Klimawandel. Vor …
+- [16.12., 06:29] **Magdeburg - Sachsen-Anhalts Landtag debattiert über mögliche Kündigung der Medienstaatsverträge** — Der Landtag von Sachsen-Anhalt berät heute über eine Kündigung der Medienstaatsverträge.
+- [16.12., 06:29] **Öffentliche Investitionen - Ministerium veröffentlicht Liste mit Projekten aus Sonderschulden-Paket** — Wer wissen will, welche Projekte aus den 500-Milliarden-Euro-Sonderschulden finanziert werden, kann sich darüber künftig auf der Homepage des Bundesfinanzministeriums informieren.
+- [16.12., 06:29] **Nach Angriff auf Kühlsysteme - Frankreich verschärft Vorgaben für Cybersicherheit deutlich** — Das französische Parlament hat ein Gesetz zum Schutz vor Cyberangriffen verabschiedet.
+- [16.12., 06:29] **Ukraine - Selenskyj bietet Amtsverzicht bei Kriegsende an, Merz: "allergrößter Respekt"** — Der ukrainische Präsident Selenskyj ist nach ‌eigenen ⁠Worten bereit, ⁠sein Amt abzugeben, falls Russland den Krieg beendet.
+- [16.12., 06:29] **Ukraine-Krieg - Generalinspekteur Breuer: "Gefährlichste Zeit in meinen 42 Dienstjahren"** — Der Generalinspekteur der Bundeswehr, Breuer, warnt vor einer möglichen weiteren Eskalation des Ukraine-Kriegs auch wegen fehlender Kommunikationskanäle.
+- [16.12., 06:29] **Vermittelt vom Vatikan - Kubas Regierung kündigt Begnadigung von mehr als 700 Gefangenen an** — In Kuba hat die kommunistische Führung die Begnadigung von über 700 Gefangenen angekündigt.
+- [16.12., 06:29] **Nach G20-Gipfel - Trump empfängt Xi Jinping zu Abendessen** — US-Präsident Trump und Chinas Staatschef Xi haben sich in Florida zu einem Abendessen getroffen.
+- [16.12., 06:29] **US-Grenzschutz - Anklage wegen tödlicher Schüsse auf Pfleger erhoben** — Die Staatsanwaltschaft im US-Bundesstaat Minnesota hat wegen der tödlichen Schüsse auf den Krankenpfleger Alex Pretti Anklage gegen einen Grenzschutzbeamten erhoben.
+- [16.12., 06:29] **Bundesregierung - Merz sieht Koalition durch Führungswechsel der SPD nicht in Gefahr** — Bundekanzler Merz sieht die schwarz-rote Koalition durch den anstehenden Führungswechsel in der SPD nicht bedroht.
+- [16.12., 06:29] **Unklare Zukunft - VW-Vorstand will laut IG Metall in Tarifverhandlungen über Werke in Zwickau, Emden und Hannvor sprechen** — Der Volkswagen-Vorstand hält nach Angaben des Betriebsrats den Weiterbetrieb der Werke Zwickau, Emden und Hannover für möglich.
+- [16.12., 06:29] **Strukturreformen - Kritik von Patientenvertretern und DGB an Experten-Empfehlungen zu Gesundheitswesen** — Die Empfehlungen einer Expertenkommission für Strukturreformen im Gesundheitswesen stoßen bei Patientenvertretern und den Gewerkschaften auf Kritik.
+- [16.12., 06:29] **Ukraine-Krieg - UNO-Kommission wirft Russland Kriegsverbrechen an ukrainischen Kindern vor** — Eine Untersuchungskommission der Vereinten Nationen wirft Russland wegen des Umgangs mit ukrainischen Kindern in den besetzten Gebieten Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor.
+- [16.12., 06:29] **Ukraine - Tote nach russischen Raketenangriffen** — Bei einem russischen Raketenangriff sind in der ukrainischen Hauptstadt Kiew mindestens sieben Menschen getötet worden.
+- [16.12., 06:29] **Nord- und Mittelamerika - Brasilien, Kanada und Mexiko vereinbaren vertiefte Zusammenarbeit** — Brasilien, Kanada und Mexiko haben sich auf eine neue wirtschaftliche und ökologische Zusammenarbeit verständigt.
+- [16.12., 06:29] **Film - "Das geträumte Abenteuer" schafft es in die Vorrunde der Oscars** — Der Film "Das geträumte Abenteuer" der in Berlin lebenden Regisseurin Valeska Grisebach hat es bei der Vorauswahl für den Oscar auf eine Shortlist von 15 Kandidaten in der Sparte Bester Internationaler Film geschafft.
+- [16.12., 06:29] **Weltall - So will die ESA die europäische Raumfahrt unabhängiger machen** — Die europäische Raumfahrtbehörde ESA will in zehn Jahren erstmals selbst Astronauten in den Weltraum schicken. Die 23 Mitgliedsländer der europäischen Raumfahrtbehörde Esa beschlossen in Rom, entsprechende Vorbereitungsarbeiten …
+- [16.12., 06:29] **Kattowitz - Handball-Frauen erreichen EM-Halbfinale** — Die deutschen Handballerinnen haben das Halbfinale bei der Europameisterschaft erreicht.
+- [16.12., 06:29] **IOC-Exekutivkomitee - Pferdesport auf Streichliste für Olympische Spiele 2032** — Das Internationale Olympische Komitee hat 38 der 47 Disziplinen für das Wettkampfprogramm der Olympischen Sommerspiele 2032 im australischen Brisbane bestätigt.
+- [16.12., 06:29] **IOC - Schweiz nimmt wichtige Hürde bei Bewerbung um Olympische Winterspiele 2038** — Die Schweiz steht kurz vor dem Zuschlag für die Olympischen Winterspiele 2038.
+- [16.12., 06:29] **Wetter - Vielerorts grau und trüb, 3 bis 13 Grad** — Das Wetter:
 
 ## FAZ
 
+- [16.12., 06:35] **Pateiverbot: Warum die Einwände gegen ein AfD-Verbot nicht überzeugen** — In Sachsen-Anhalt regiert die AfD. Der Bundesrat prüft am 18. Dezember ein Parteiverbot, und die alten Einwände kehren zurück. Sie halten einer Prüfung jedoch nicht stand. Das wahre Problem ist die Zögerlichkeit der Politik.
+- [16.12., 06:32] **AfD in Sachsen-Anhalt: Nur Naive warten darauf, dass sich die AfD entzaubert** — So wie es kein richtiges Leben im Falschen gibt, so gibt es auch keine gute Wirtschaftspolitik, die auf die Ziele einer als gesichert rechtsextrem eingestuften Partei einzahlt.
+- [16.12., 06:25] **Postnatale Depression: Sportmoderatorin Sedlaczek: Alles schien mir zu entgleiten** — Nach der Geburt ihrer Tochter fand sich Esther Sedlaczek eines Nachts im Garten wieder, nach Luft ringend. Und fühlte eine Art Kontrollverlust. Ihr gelang es, sich aus dieser Phase herauszuarbeiten.
+- [16.12., 06:19] **F.A.Z.-Jahresrückblick: Die wichtigsten Sachbücher des Jahres 2026** — Von polnischen Prozessen gegen NS-Täter über Foucaults Hermaphroditen bis zur Frage nach dem Bewusstsein von KI: Welche Sachbücher sollte man 2026 nicht verpasst haben? Zehn Empfehlungen.
+- [16.12., 06:17] **gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief** — Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger. Die Erneuerbaren steigern ihren Anteil.
+- [16.12., 06:02] **HPV: Dank Impfung nur noch halb so viel Gebärmutterhalskrebs** — Hunderten jungen Menschen in Deutschland bleibt jedes Jahr eine Krebserkrankung erspart, weil gegen HPV geimpft wird. Doch die Impfquote bleibt weit hinter den Zielen zurück.
+- [16.12., 06:00] **Hilfe für Ehrenamtler: Rheinland-Pfalz übernimmt GEMA-Gebühren für Vereine** — Auf kommerziellen Weihnachtsmärkten wird es weiterhin eher still bleiben. Ehrenamtliche Narren dürfen fortan aber auf Kosten des Landes auf die Pauke hauen.
+- [16.12., 05:49] **Berufliche Neuorientierung: 1000 Euro weniger im Monat, aber glücklich** — Viele Menschen fangen mitten im Berufsleben noch mal ganz was Neues an. Drei Wechsler haben uns erzählt, wie sich das auf ihr Gehalt ausgewirkt hat.
+- [16.12., 05:46] **F.A.Z. Frühdenker: Wer wird die SPD an Schwesigs Seite führen?** — AfD und BSW beschließen in Sachsen-Anhalt wohl die Kündigung der Rundfunkstaatsverträge. Manuela Schwesig schlägt der SPD vor, wer neben ihr die Partei führen soll. Und den Führerschein gibt es ab heute auch digital.
 - [16.12., 05:24] **Liveblog Ukrainekrieg: Trump spricht Selenskyj Friedenswillen ab und fordert Neuwahlen** — Trump: Putin hingegen sei zu einer Einigung bereit +++ Ukraine und Russland tauschen 1000 Kriegsgefangene aus +++ Merz zollt Selenskyj Respekt für Rückzugs-Angebot bei Kriegsende +++ alle Neuigkeiten im Liveblog
 - [16.12., 05:10] **Neuseeländer: Der „Gebildetster Mensch der Welt“ will 14. Uni-Abschluss** — 13 Abschlüsse von Elite-Universitäten hat Jamie Beaton schon geschafft, nebenbei hat er eine erfolgreiche Firma gegründet. Dennoch will der 31-Jährige weiter studieren.
 - [16.12., 04:42] **TV-Kritik Maischberger: Amthor und Bovenschulte spielen heile Koalition – Maischberger fragt „Echt jetzt?“** — Zwei gegen Maischberger: Philipp Amthor und Andreas Bovenschulte schimpfen bei der Moderatorin über die Presse, die auf Ulrich Siegmunds Show hereinfällt. Damit haben sie recht. Dann führen sie selbst eine auf.
-- [16.12., 04:39] **G-20-Gipfel: KI als zentrale Herausforderung für das Weltdirektorium** — Die Risiken, die mit Künstlicher Intelligenz verbunden sind, rufen nach Kontrolle. Die G-20 wäre das richtige Format dafür. Aber nicht einmal unter den westlichen Mitgliedstaaten herrscht Einigkeit, was zu tun ist.
-- [16.12., 04:37] **Business-Ticker: Nvidia-Chef soll weitere Affären mit Ausländerinnen eingeräumt haben** — Jensen Huang soll Geheimdienstausschuss die Beziehungen gestanden haben +++ Streit um E-Gitarre vor Gericht +++ Paris verhängt 275 Millionen Euro Geldstrafe gegen Meta +++ alle Neuigkeiten im Unternehmen-Liveblog
+- [16.12., 04:39] **G-20-Gipfel: KI als zentrale Herausforderung für das Weltdirektorium** — Die Risiken, die mit Künstlicher Intelligenz verbunden sind, rufen nach Kontrolle. Die G20 wäre das richtige Format dafür. Aber nicht einmal unter den westlichen Mitgliedstaaten herrscht Einigkeit, was zu tun ist.
+- [16.12., 04:37] **Business-Ticker: Nvidia-Chef soll weitere Affären mit Ausländerinnen zugegeben haben** — Jensen Huang soll Geheimdienstausschuss die Beziehungen gestanden haben +++ Streit um E-Gitarre vor Gericht +++ Paris verhängt 275 Millionen Euro Geldstrafe gegen Meta +++ alle Neuigkeiten im Unternehmen-Liveblog
 - [16.12., 04:16] **INsel-Diktatur: Kuba kündigt Begnadigung von mehr als 700 Gefangenen an** — Der Schritt erfolge im Rahmen einer Vereinbarung mit dem Vatikan, hieß es in einer in den Staatsmedien verbreiteten Erklärung der Regierung in Havanna.
 - [16.12., 03:14] **Florida: Baby in Kita von Waschbär totgebissen** — Der Allesfresser wurde als Haustier gehalten und durfte frei zwischen Kleinkindern und Säuglingen herumlaufen. Diesen Leichtsinn bezahlte ein vier Monate altes Mädchen mit dem Leben.
 - [16.12., 02:00] **Algerische Boxerin: Imane Khelif gewinnt ihren Comeback-Kampf** — Nach langer Abstinenz ist Imane Khelif zurück im Ring. Während Olympia 2024 gab es eine Geschlechterdebatte rund um die Algerierin. In ihrem ersten Profikampf danach gewinnt sie vorzeitig.
@@ -73,18 +83,10 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 21:27] **Marokko und Israel: Trumps Leute finden diese Annäherung „großartig“** — Nach dem Regierungsantritt Gadi Eisenkots schickt Marokko zum ersten Mal eine Botschafterin nach Israel. Bei den Lockerungsübungen hilft auch Washington nach.
 - [15.12., 21:05] **Autohandel in den USA: Ein letzter Senator kämpft für Mercedes** — Der US-Kongress will chinesische Autos verbannen. Allein der Senator Rand Paul blockiert das Gesetz, um Mercedes zu schützen. Doch das Unternehmen hat sich längst arrangiert.
 - [15.12., 21:03] **Annäherung an USA?: Kolumbien bricht diplomatische Beziehungen zu Kuba und Nicaragua ab** — Kolumbiens Staatschef begründet die Entscheidung mit Menschenrechtsverletzungen in den Staaten. Kubas Regierung beschuldigt insbesondere die USA.
-- [15.12., 20:40] **SchnalsTal in Südtirol: Kind stürzt beim Skifahren in Tiefe** — Ein zehnjähriger Junge ist bei eine Skiunfall in Südtirol dutzende Meter in die Tiefe gestürzt und tödlich verunglückt. Unklar ist bislang, warum die Schutznetze das Kind nicht aufhielten – die Ermittlungen laufen.
-- [15.12., 20:07] **Avengers-Komponist: „Gibt es einen beeindruckenderen Bösewicht als Thanos?“** — Alan Silvestri prägt den Sound von „Avengers: Doomsday“. Im Gespräch verrät er, welcher Marvel-Held sein Favorit sei, und erklärt, wie man Kampfszenen am besten musikalisch unterlegt.
-- [15.12., 20:00] **Filz-Vorwürfe: Wie die DFB-Zentrale an Wert gewann** — Mit einem Immobiliengeschäft im Frankfurter Stadtwald handelte sich Eintracht Frankfurt Vorwürfe der Vetternwirtschaft ein. Doch Fachleute sehen keinen Skandal.
-- [15.12., 19:52] **Hilde-Spiel-Werkausgabe: Immer wieder erproben, wo man zu Hause ist** — Sie war der Überzeugung, dass menschliche Begegnungen den Reichtum eines Lebens ausmachen: Hilde Spiels gesammelte Werke laden zur Wiederentdeckung ein.
-- [15.12., 19:37] **österreich: Freispruch für Siegfried Wolf** — Die Beweise im Korruptionsprozess um den Industriellen reichen nicht für eine Verurteilung. Doch die Chats im Prozess geben Einblicke in Österreichs Elitenetzwerke.
-- [15.12., 19:34] **Palast von Westminster: Ein Parlament fällt auseinander** — Das britische Parlament muss dringend saniert werden. Doch die Abgeordneten tun sich schwer mit der Entscheidung – nicht nur wegen der Kosten in Milliardenhöhe.
-- [15.12., 19:22] **Schrumpfkurs: Europas Topkanzleien verlieren reihenweise Anwälte** — CMS bleibt die größte Kanzlei innerhalb der EU, zählt aber fast zehn Prozent weniger Anwälte als im Vorjahr. Zwei prominente Konkurrenten aus Spanien und Deutschland wachsen gegen den Trend.
-- [15.12., 19:14] **Liveblog Nahost: Israels Außenminister Lapid kritisiert Gewalt durch Siedler** — Netanjahu habe „nicht genug getan, um dieses Phänomen auszulöschen +++ Kallas sieht Chance für Neustart der EU-Israel-Beziehungen +++ Marokko entsendet Botschafterin nach Israel +++ alle Entwicklungen im Liveblog
-- [15.12., 19:14] **Mehr Infektionen: Die Erkältungswelle nimmt Fahrt auf** — Zurzeit melden sich wieder mehr Menschen wegen eines Atemweginfekts krank. Die Zahl der Corona-Infektionen steigt. Doch bisher liegen die Werte noch unter denen der Vorjahre.
 
 ## Spiegel
 
+- [16.12., 05:38] **Bücher schenken: »Oh, danke. Ein Buch.« Wie Sie Begeisterung auslösen und Fehler vermeiden**
 - [16.12., 05:34] **Finanzen: 12 Tipps, mit denen Sie bis Silvester Hunderte Euro sparen können** — Das Jahr ist fast vorbei, doch mit den richtigen Kniffen bekommen Sie jetzt noch ordentlich Geld raus. Was Sie jetzt noch erledigen sollten.
 - [16.12., 05:30] **News: EU-Freihandelsabkommen mit Indien, SPD sucht nach Doppelspitze, Bundeswehr soll Frühwarnsatelliten bekommen** — Die EU unterzeichnet ein Freihandelsabkommen mit Indien. Die SPD sucht weiter nach einer Spitze neben Manuela Schwesig. Und die Bundeswehr soll zwei Satelliten zur Früherkennung von Raketenangriffen bekommen. Das ist die Lage am …
 - [16.12., 04:47] **Sergej Lawrow erklärt US-russischen Diesel-Deal für gescheitert** — Kein Tropfen russischen Diesels hat die USA erreicht, trotz eines lautstark beworbenen Abkommens beider Länder. Und dabei wird es laut Außenminister Sergej Lawrow auch bleiben: Der Plan ist eingestampft.
@@ -109,25 +111,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 18:31] **RBB-Prozess: Auftritt Dagmar Reim beim Patricia-Schlesinger-Prozess** — Im Prozess gegen Ex-RBB-Intendantin Patricia Schlesinger hat deren Vorgängerin Dagmar Reim ausgesagt. Es ging um ein gemeinsames Abendessen und das Vergütungssystem des Senders.
 - [15.12., 18:17] **Neue Euroscheine: Endlich verleiht sich Europa Flügel – Meinung** — Unsere Geldscheine bekommen ein Vogel- und Flussdesign. Damit ist der Beweis erbracht: Bargeld schafft Einheit.
 - [15.12., 18:15] **Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart** — In seiner ersten Regierungserklärung hat AfD-Ministerpräsident Ulrich Siegmund eine »Koordinierungsstelle Remigration« angekündigt und die politische Konkurrenz zu Gesprächen eingeladen. Einschätzungen von SPIEGEL-Redakteur Peter Maxwill.
-- [15.12., 18:11] **Bundeswehr soll Frühwarnsystem gegen ballistische Raketen bekommen** — Vom All aus sollen Raketen schon beim Start auffallen, lange bevor Radare am Boden sie sehen: Die Bundeswehr plant ein Frühwarnsystem für 2,7 Milliarden Euro. Bei anderen wichtigen Weltraumprojekten bremst der Bundestag aber.
 
 ## Zeit
 
-- [16.12., 05:24] **Fotografie: Bilder des Tages**
-- [16.12., 05:21] **Handball: DHB-Spielerin beklagt Vertragsende wegen Schwangerschaft**
+- [16.12., 06:27] **Wettervorhersage: Wechsel zwischen Sonne und Wolken in Nordrhein-Westfalen**
+- [16.12., 06:15] **Sechsstelliger Schaden: Feuer in Wohnhaus – Nachbarhäuser zeitweise ohne Strom**
+- [16.12., 06:14] **Gesundheitssystem: Grünenpolitiker fordert weitere schnelle Gesundheitsreformen** — Die Bundesregierung müsse zügig weitere Reformen des Gesundheitssystems vorantreiben, fordert Janosch Dahmen. Strukturelle Probleme bestünden weiterhin.
+- [16.12., 06:08] **Wetter: Sonnig und mild in Alpennähe – sonst trüb**
+- [16.12., 06:05] **Wetteraussichten: Anhaltender Regen in Rheinland-Pfalz und dem Saarland**
+- [16.12., 06:05] **René Obermann: René Obermann, wann ist der richtige Zeitpunkt weiterzuziehen?** — Er war CEO der Telekom und Airbus-Aufsichtsratsvorsitzender. Im Podcast spricht er über seinen Ehrgeiz. Und den Wunsch nach mehr Nähe zwischen Politik und Wirtschaft.
+- [16.12., 06:02] **Wetteraussichten: Regenwolken halten sich hartnäckig über Hessen**
+- [16.12., 06:00] **AfD-Verbotsverfahren: Gesichert rechtsextrem? 682 Seiten weitere Belege** — Der Verfassungsschutz hat neue Belege dafür geliefert, um die AfD bundesweit als rechtsextrem einzustufen. Welche? Und: Wie finanziert sich künftig das Gesundheitssystem?
+- [16.12., 06:00] **Chatbots: Verstehen Maschinen Menschen, Antonio Krüger?** — Moderne Chatbots verhalten sich oft wie menschliche Gesprächspartner. Aber was heißt eigentlich Verstehen? Und welche Rolle spielt dabei die eigene Lebenswirklichkeit?
+- [16.12., 06:00] **Elbvertiefung: Der tägliche Newsletter aus Hamburg: Hier sind sie: Die Lieblingsbuchhandlungen unserer Leserschaft** — Die Elbvertiefung am Mittwoch – Mit einer Wendung bei den Zinnwerken, einer Würdigung von Esther Bejarano und der Frage, wer den »Wanderer über dem Nebelmeer« malte
+- [16.12., 06:00] **Fernsehen: Das «ZDF Magazin Royale» endet: Was bleibt von Böhmermann?**
+- [16.12., 05:55] **Bis zu 13 Grad am Donnerstag: Weiterhin mildes Wetter im Südwesten**
+- [16.12., 05:30] **Hamburgische Bürgerschaft: 48,5 Milliarden Euro und trotzdem muss Hamburg sparen**
 - [16.12., 05:18] **Krieg in der Ukraine: Selenskyj bietet bei Kriegsende Abgabe seines Amts an** — Sollte Russland den Krieg beenden, ist der ukrainische Präsident dazu bereit, sein Amt niederzulegen. US-Präsident Donald Trump fordert ihn schon jetzt dazu auf.
 - [16.12., 05:10] **Stress im Körper: Mein Blutdruck: 164 zu 93, viel zu hoch** — In einer Stressambulanz lässt sich unser Autor kontrolliert unter Stress setzen. Ein raffinierter Test. Und lernt danach, was hilft, besser mit Stress umzugehen.
-- [16.12., 05:10] **Zukunftssorgen: Trotz drohenden Olympia-Aus: Verbände bleiben optimistisch**
-- [16.12., 05:08] **Gulag-Museum in Moskau: Was hier geschah, soll vergessen werden** — In Russland wird die Vergangenheit entsorgt: Wladimir Putin lässt die Erinnerung an die Verbrechen des Sowjetstaates verschwinden. Eine letzte Reise zum Archipel Gulag
-- [16.12., 05:07] **AfD in Sachsen-Anhalt: So sieht die neue Medienordnung der AfD aus** — Kündigen, gängeln, reformieren: Die AfD in Sachsen-Anhalt setzt den öffentlich-rechtlichen Rundfunk unter Druck. Wie weit kann sie wirklich gehen?
-- [16.12., 05:03] **Jensen Huang: Nvidia-Chef hat in geheimer Anhörung wohl weitere Affären eingeräumt** — Vor dem US-Kongress soll der Nvidia-Chef von weiteren mutmaßlichen Verhältnissen zu ausländischen Frauen gesprochen haben. Ein Sprecher bestreitet Widersprüche.
-- [16.12., 05:00] **Frist Ende Januar: Noch viele Führerscheine nicht umgetauscht - So geht's**
-- [16.12., 05:00] **Impfquote sehr niedrig: Dank Impfung nur noch halb so viel Gebärmutterhalskrebs**
-- [16.12., 05:00] **Alkoholmissbrauch: 866 Jugendliche wegen Alkoholvergiftung in Sachsens Kliniken**
-- [16.12., 05:00] **Silvester: Polizei lockt illegale Böllerhändler in die Falle**
-- [16.12., 05:00] **Kriminalität: Autoteile-Diebe seltener am Werk - doch Fälle werden teurer**
-- [16.12., 03:44] **Begnadigungen in Kuba: Kubas Präsident will mehr als 700 Gefangene begnadigen** — Die Regierung in Kuba hat zum dritten Mal in diesem Jahr Begnadigungen angekündigt. Unklar ist, ob dabei auch politische Gefangene freikommen sollen.
-- [16.12., 03:31] **USA und Großbritannien: Britischer Botschafter sieht in Trumps Nähe zu Putin Friedenshindernis** — Der US-Präsident stehe unter Druck und sei wütend, schreibt der Botschafter in einer internen Notiz an Premier Andy Burnham. Großbritannien kündigt eine Untersuchung an.
 
 ## NZZ
 
@@ -136,7 +137,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [16.12., 05:30] **KOMMENTAR - Man war ja nur im Zeltlager: Die AfD weigert sich, ihr Verhältnis zum Nationalsozialismus glaubwürdig zu klären** — In anderen Ländern mässigen sich die Rechtspopulisten, wenn sie an die Macht kommen. Nicht so in Deutschland.
 - [16.12., 05:30] **Kunden aus der Biotech-Branche geben sich in Basel nur mit dem Neuesten vom Neuen zufrieden** — Basel gehört zu den weltweit führenden Standorten in der pharmazeutischen Forschung. Doch wegen eines Überangebots stehen Büros und Labors dort zunehmend leer. Das ist auch ein Problem für die Architekten von Herzog & de Meuron.
 - [16.12., 05:30] **«Die Rolle der Köche in der Weltgeschichte wird unterschätzt»** — Earl of Sandwich, Graf Nesselrode oder der Sklave von Thomas Jefferson: Historische Figuren prägen die Kulinarik bis heute. Der ehemalige Spitzendiplomat Martin Dahinden erklärt, wie die Kochkunst die grosse Politik beeinflusst hat – und …
-- [16.12., 05:30] **Während Serbien um die Opfer der Explosion von Baric trauert, beginnen die Schuldzuweisungen und Sticheleien** — Die Katastrophe trifft ein Land in einer heiklen politischen Übergangsphase. Das Lager des ehemaligen Präsidenten Aleksandar Vucic nutzt den Vorfall, um die Studentenbewegung zu diskreditieren. Diese lässt sich nicht auf die Spielchen ein, …
+- [16.12., 05:30] **Während Serbien um die Opfer der Explosion von Baric trauert, beginnen die Schuldzuweisungen** — Die Katastrophe trifft ein Land in einer heiklen politischen Übergangsphase. Das Lager des ehemaligen Präsidenten Aleksandar Vucic nutzt den Vorfall, um die Studentenbewegung zu diskreditieren. Diese lässt sich nicht auf die Spielchen ein, …
 - [16.12., 05:30] **«Ihr SS-Opa war wohl stolz darauf»: Polens Aussenminister attackiert Alice Weidel scharf** — Mit ihren Aussagen über alliierte Luftangriffe im Zweiten Weltkrieg sorgt die AfD-Chefin in Warschau für Empörung. Radoslaw Sikorski wirft ihr nicht zum ersten Mal Geschichtsrevisionismus vor.
 - [16.12., 05:30] **ERKLÄRT - Wenn der Kofferraum schrumpft: So kommen Ihre Ski sicher in die Berge** — Nach dem Umstieg auf ein kleineres Auto fehlt oft Stauraum. Wir zeigen, welche Träger für Dach oder Heck überzeugen und wo Gefahren lauern.
 - [16.12., 05:30] **PODCAST «NZZ GEOPOLITIK» - Moscheen, Häfen und Drohnen: Wie die Türkei in Afrika zur Grossmacht wurde** — Anders als die ehemaligen europäischen Kolonialmächte präsentiert sich die Türkei auf dem afrikanischen Kontinent als Partnerin auf Augenhöhe. Im Podcast erklärt die Türkei-Expertin Mira Demirdirek, mit welchem Rezept sich die Türkei ihren …
@@ -150,7 +151,8 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## BBC World
 
-- [16.12., 03:34] **Trump closes G20 summit saying Putin wants a deal, but Zelensky does not** — The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+- [16.12., 05:54] **Doomsday for Doomsday: Critics pan Marvel's Avengers reunion** — Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+- [16.12., 05:49] **Trump closes G20 summit saying Putin wants a deal, but Zelensky does not** — The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 - [16.12., 02:44] **G20 exposes rifts between Trump and allies on Russia** — The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 - [16.12., 01:25] **Ballet helps children in Nairobi's biggest slum leap towards their dreams** — Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
 - [16.12., 01:23] **They built a $200m migrant bail empire - now they face disturbing allegations of abuse** — Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
@@ -172,7 +174,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [15.12., 12:15] **Massive search operation after mine explosion in West Bengal** — More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
 - [15.12., 12:08] **US star Dionne Warwick, 86, announces retirement from performing** — Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
 - [15.12., 12:00] **Oklahoma town reels after police force quits following violent traffic stop** — A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
-- [15.12., 09:47] **What's at stake as Trump and Xi meet for the fourth time this year?** — Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.
 - [15.12., 08:53] **Ghana's controversial anti-LGBT bill heads to president for approval** — The legislation is among the toughest in Africa, with jail terms for anyone convicted of "promoting" homosexuality.
 - [15.12., 08:42] **'Some of them I do not like': Trump on G20 leaders** — Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
 
