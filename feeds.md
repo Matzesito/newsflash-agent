@@ -1,14 +1,17 @@
 # Feed-Schnappschuss
 
-Erstellt: 18.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 18.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [18.12., 06:08] **Börsenskandale: Was können die Anleger daraus lernen?** — Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.
+- [18.12., 06:05] **tagesschau in 100 Sekunden**
+- [18.12., 05:38] **Bundestag beschließt Stärkung der Bundeswehr-Reserve**
+- [18.12., 05:36] **Bundesrat berät über den Umgang mit der AfD**
 - [18.12., 05:00] **US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert** — Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von …
 - [18.12., 04:51] **Bundestag schließt Lücke bei Rentenausgleich nach Scheidung** — Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Zukünftig werden auch nachträgliche Korrekturen berücksichtigt. Altersarmut, insbesondere bei Frauen, soll damit bekämpft werden.
-- [18.12., 04:44] **tagesschau in 100 Sekunden**
 - [18.12., 03:03] **Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren** — Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.
 - [18.12., 01:07] **Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend** — Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.
 - [17.12., 23:48] **tagesschau**
@@ -19,10 +22,8 @@ Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [17.12., 20:54] **tagesschau 20:00 Uhr** — Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt, Schwesig will mit Heil an SPD-Spitze, EZB erhöht Leitzins und erwartet mehr Inflation, US-Repräsentantenhaus und …
 - [17.12., 20:22] **Auch US-Senat überstimmt Trumps Epstein-Veto** — Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.
 - [17.12., 20:19] **Ex-Verkehrminister Scheuer wegen Falschaussage verurteilt**
-- [17.12., 20:19] **Bundestag stärkt Schutz von Mietern**
-- [17.12., 20:18] **EZB erhöht Leitzins auf 2,75 Prozent**
-- [17.12., 20:18] **Vorschlag für die neue SPD-Doppelspitze steht: Schwesig und Heil treten zusammen an**
 - [17.12., 20:17] **tagesschau**
+- [17.12., 20:14] **Beide US-Kongresskammern überstimmen Blockade des US-Präsidenten bei Epstein-Akten**
 - [17.12., 19:31] **Bundestag beschließt Investitionspflicht für Streamingdienste** — Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um …
 - [17.12., 19:30] **Was das Duo Schwesig-Heil für die Koalition bedeuten könnte** — Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.
 - [17.12., 19:18] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Freitag ist es oft wolkenverhangen mit etwas Regen im Westen und Nordwesten. Lichtblicke gibt es nur wenige, die Chancen auf Sonnenschein sind im Süden und Osten am größten. 0 bis 13 Grad.
@@ -30,37 +31,43 @@ Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [17.12., 18:52] **BGH-Urteil: Auch Cookie-Drittanbieter können haften** — Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. …
 - [17.12., 18:11] **Marktbericht: DAX auf Erholungskurs** — Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung.
 - [17.12., 17:56] **Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen** — Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.
-- [17.12., 16:42] **Betreiber von Online-Drogenhandel im Darknet muss in Haft** — Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.
 
 ## Deutschlandfunk
 
-- [18.12., 04:57] **Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor** — Kurz vor der morgigen Entscheidung des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens hat Innenminister Dobrindt einen Alternativ-Vorschlag vorgelegt. Laut dem Papier, das auch unserem Hauptstadtstudio vorliegt, soll ein unabhängiges …
-- [18.12., 04:57] **Bundesrat - Entscheidung über Prüfung der Chancen eines AfD-Verbotsverfahrens** — Der Bundesrat entscheidet heute über eine Initiative zur Prüfung der Erfolgsaussichten eines AfD-Verbotsverfahrens.
-- [18.12., 04:57] **Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz** — Der Bundestag hat für das Reservestärkungsgesetz gestimmt, das für die Landes- und Bündnisverteidigung mehr Unterstützung vorsieht.
-- [18.12., 04:57] **Neues Gesetz - Autobahn GmbH darf erstmals Kredite aufnehmen - Kritik von Grünen und AfD** — Der Bundestag hat mit Stimmen von Union und SPD ein Gesetz beschlossen, das die Finanzierung der Autobahnen auf eine neue Grundlage stellt.
-- [18.12., 04:57] **Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel** — Der Bundestag hat ein Gesetz beschlossen, um stärker gegen Menschenhandel in Deutschland vorzugehen.
-- [18.12., 04:57] **Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren** — Die designierte SPD-Chefin Schwesig hat ihre Forderung bekräftigt, die abschlagsfreie Rente nach 45 Beitragsjahren beizubehalten.
-- [18.12., 04:57] **Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz** — In den USA haben sowohl der Senat als auch das Repräsentantenhaus das Veto von US-Präsident Trump zu den Epstein-Akten überstimmt. In beiden Kammern kam die nötige Zwei-Drittel-Mehrheit zustande.
-- [18.12., 04:57] **Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel** — In Israel ist es bei Protesten gegen die neue Regierung von Ministerpräsident Eisenkot erneut zu Ausschreitungen gekommen.
-- [18.12., 04:57] **Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang** — In der Anhörung zur Affäre um Nvidia-Chef Huang hat US-Handelsminister Lutnick Vorwürfe von Versäumnissen zurückgewiesen.
-- [18.12., 04:57] **Fußball - Conference-League: Freiburg zieht ins Achtelfinale ein** — Fußball-Bundesligist SC Freiburg ist in der Conference League ins Achtelfinale eingezogen.
-- [18.12., 04:57] **Strafverschärfung - Sexualverbrechen an Kindern kann in Frankreich nicht mehr verjähren** — In Frankreich wird die Verjährungsfrist für schwere Sexualverbrechen an Kindern abgeschafft.
-- [18.12., 04:57] **Finanzen - EZB hebt Leitzins auf 2,75 Prozent an** — Die Europäische Zentralbank ‌hebt ⁠den Leitzins ⁠zum dritten Mal in diesem Jahr an.
-- [18.12., 04:57] **Bundestag - Investitionspflicht für Streamingportale beschlossen** — Große Streaminganbieter wie Netflix, Disney+ und Amazon Prime müssen künftig einen Teil ihrer Einnahmen in den Filmstandort Deutschland investieren.
-- [18.12., 04:57] **"House of Lords" - Britischer Premier Burnham will Oberhaus durch gewählten Senat ersetzen** — Der britische Premierminister Burnham plant einen Umbau des Parlaments. Der Labour-Politiker sagte, er wolle das Oberhaus des Parlaments in seiner jetzigen Form abschaffen.
-- [18.12., 04:57] **USA - Nach Senat stimmt auch Repräsentantenhaus für Importverbot chinesischer Autos bis 2042** — Der US-Kongress hat einem Importverbot für chinesische Autos zugestimmt.
-- [18.12., 04:57] **Diskussion um AfD-Verbotsverfahren - Breites Bündnis mahnt in offenem Brief zu Eile** — Vor der Bundesrats-Entscheidung über ein Prüfverfahren für ein AfD-Verbot hat ein breites Bündnis die Politik zur Eile gemahnt.
-- [18.12., 04:57] **Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen** — Nach den Explosionen in einer serbischen Sprengstofffabrik mit 14 Toten will die EU 60 Millionen Euro Nothilfe bereitstellen.
-- [18.12., 04:57] **Vorfall in Pufferzone - UNO-Generalsekretär verurteilt Tötung von vier Blauhelmen durch israelischen Beschuss in Syrien** — UNO-Generalsekretär Guterres hat den Tod von vier Blauhelmsoldaten bei israelischem Artilleriefeuer in Syrien auf das Schärfste verurteilt.
-- [18.12., 04:57] **Raketenlieferung - Israel und Deutschland vereinbaren Rüstungsvertrag** — Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen.
-- [18.12., 04:57] **84 Jahre Auschwitz-Erlass - NS-Völkermord an Sinti und Roma in Erinnerung gerufen** — In der KZ-Gedenkstätte Sachsenhausen ist an den NS-Völkermord an Sinti und Roma erinnert worden.
-- [18.12., 04:57] **Hass im Netz - Jugendschützer fordern aktiven Widerspruch gegen digitale Anfeindungen** — Angesichts der verbreiteten digitalen Anfeindungen haben die Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ) und die Initiative klicksafe zu aktivem Widerspruch aufgerufen.
-- [18.12., 04:57] **Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr** — Die EU-Kommission hat eine Strafe in Milliardenhöhe gegen die Plattform TikTok verhängt. TikTok soll wegen süchtig machender Funktionen 1,91 Milliarden Euro zahlen. Zudem verlangte die Kommission grundlegende Änderungen der App. Konkret …
-- [18.12., 04:57] **Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft** — Die EU hat eine Strafe von 1,91 Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Der Plattform wird vorgeworfen, nicht genug zum Schutz von Kindern und anderen besonders gefährdeten Nutzern zu unternehmen. Ein Überblick.
-- [18.12., 04:57] **Wetter - Am Freitag meist bewölkt, in der Westhälfte etwas Regen** — Das Wetter:
+- [18.12., 06:32] **Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz** — In den USA haben sowohl der Senat als auch das Repräsentantenhaus das Veto von US-Präsident Trump zu den Epstein-Akten überstimmt. In beiden Kammern kam die nötige Zwei-Drittel-Mehrheit zustande.
+- [18.12., 06:32] **Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor - Bundesrat entscheidet heute über Prüfung** — Kurz vor der Entscheidung des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens hat Innenminister Dobrindt einen Alternativ-Vorschlag vorgelegt. Laut dem Papier, das auch unserem Sender vorliegt, soll ein unabhängiges Expertengremium die …
+- [18.12., 06:32] **Nahost - Israel: Schussfehler führte zu Tod von UNO-Blauhelmen in Syrien** — Israel hat den Tod von vier nepalesischen Blauhelmsoldaten in Syrien auf einen Schussfehler seiner Streitkräfte zurückgeführt.
+- [18.12., 06:32] **SPD - Schwesig und Heil präsentieren sich in Berlin** — Die designierten SPD-Parteivorsitzenden Schwesig und Heil wollen sich heute in Berlin vorstellen.
+- [18.12., 06:32] **Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz** — Der Bundestag hat für das Reservestärkungsgesetz gestimmt, das für die Landes- und Bündnisverteidigung mehr Unterstützung vorsieht.
+- [18.12., 06:32] **Neues Gesetz - Autobahn GmbH darf erstmals Kredite aufnehmen - Kritik von Grünen und AfD** — Der Bundestag hat mit Stimmen von Union und SPD ein Gesetz beschlossen, das die Finanzierung der Autobahnen auf eine neue Grundlage stellt.
+- [18.12., 06:32] **Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel** — Der Bundestag hat ein Gesetz beschlossen, um stärker gegen Menschenhandel in Deutschland vorzugehen.
+- [18.12., 06:32] **Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren** — Die designierte SPD-Chefin Schwesig hat ihre Forderung bekräftigt, die abschlagsfreie Rente nach 45 Beitragsjahren beizubehalten.
+- [18.12., 06:32] **Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel** — In Israel ist es bei Protesten gegen die neue Regierung von Ministerpräsident Eisenkot erneut zu Ausschreitungen gekommen.
+- [18.12., 06:32] **Strafverschärfung - Sexualverbrechen an Kindern kann in Frankreich nicht mehr verjähren** — In Frankreich wird die Verjährungsfrist für schwere Sexualverbrechen an Kindern abgeschafft.
+- [18.12., 06:32] **Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang** — In der Anhörung zur Affäre um Nvidia-Chef Huang hat US-Handelsminister Lutnick Vorwürfe von Versäumnissen zurückgewiesen.
+- [18.12., 06:32] **Fußball - Conference-League: Freiburg zieht ins Achtelfinale ein** — Fußball-Bundesligist SC Freiburg ist in der Conference League ins Achtelfinale eingezogen.
+- [18.12., 06:32] **Finanzen - EZB hebt Leitzins auf 2,75 Prozent an** — Die Europäische Zentralbank ‌hebt ⁠den Leitzins ⁠zum dritten Mal in diesem Jahr an.
+- [18.12., 06:32] **Bundestag - Investitionspflicht für Streamingportale beschlossen** — Große Streaminganbieter wie Netflix, Disney+ und Amazon Prime müssen künftig einen Teil ihrer Einnahmen in den Filmstandort Deutschland investieren.
+- [18.12., 06:32] **"House of Lords" - Britischer Premier Burnham will Oberhaus durch gewählten Senat ersetzen** — Der britische Premierminister Burnham plant einen Umbau des Parlaments. Der Labour-Politiker sagte, er wolle das Oberhaus des Parlaments in seiner jetzigen Form abschaffen.
+- [18.12., 06:32] **USA - Nach Senat stimmt auch Repräsentantenhaus für Importverbot chinesischer Autos bis 2042** — Der US-Kongress hat einem Importverbot für chinesische Autos zugestimmt.
+- [18.12., 06:32] **Diskussion um AfD-Verbotsverfahren - Breites Bündnis mahnt in offenem Brief zu Eile** — Vor der Bundesrats-Entscheidung über ein Prüfverfahren für ein AfD-Verbot hat ein breites Bündnis die Politik zur Eile gemahnt.
+- [18.12., 06:32] **Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen** — Nach den Explosionen in einer serbischen Sprengstofffabrik mit 14 Toten will die EU 60 Millionen Euro Nothilfe bereitstellen.
+- [18.12., 06:32] **Vorfall in Pufferzone - UNO-Generalsekretär verurteilt Tötung von vier Blauhelmen durch israelischen Beschuss in Syrien** — UNO-Generalsekretär Guterres hat den Tod von vier Blauhelmsoldaten bei israelischem Artilleriefeuer in Syrien auf das Schärfste verurteilt.
+- [18.12., 06:32] **Raketenlieferung - Israel und Deutschland vereinbaren Rüstungsvertrag** — Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen.
+- [18.12., 06:32] **84 Jahre Auschwitz-Erlass - NS-Völkermord an Sinti und Roma in Erinnerung gerufen** — In der KZ-Gedenkstätte Sachsenhausen ist an den NS-Völkermord an Sinti und Roma erinnert worden.
+- [18.12., 06:32] **Hass im Netz - Jugendschützer fordern aktiven Widerspruch gegen digitale Anfeindungen** — Angesichts der verbreiteten digitalen Anfeindungen haben die Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ) und die Initiative klicksafe zu aktivem Widerspruch aufgerufen.
+- [18.12., 06:32] **Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr** — Die EU-Kommission hat eine Strafe in Milliardenhöhe gegen die Plattform TikTok verhängt. TikTok soll wegen süchtig machender Funktionen 1,91 Milliarden Euro zahlen. Zudem verlangte die Kommission grundlegende Änderungen der App. Konkret …
+- [18.12., 06:32] **Suchtgefahr - Was die EU-Kommission TikTok genau vorwirft** — Die EU hat eine Strafe von 1,91 Milliarden Euro gegen die Social-Media-Plattform TikTok verhängt. Der Plattform wird vorgeworfen, nicht genug zum Schutz von Kindern und anderen besonders gefährdeten Nutzern zu unternehmen. Ein Überblick.
+- [18.12., 06:32] **Wetter - Am Freitag meist bewölkt, in der Westhälfte etwas Regen** — Das Wetter:
 
 ## FAZ
 
+- [18.12., 06:29] **Neue Flugzeuge: Luftfahrtindustrie warnt vor Verzögerungen über 2030 hinaus** — Lange Wartezeiten auf neue Flugzeuge sind ein Problem für Airlines. Die Industrie beklagt eine unterfinanzierte europäische Zertifizierungsbehörde. Das könnte auch das nächste neue Airbus-Modell ausbremsen.
+- [18.12., 06:27] **Künstliche Intelligenz: Wie die Mähdrescher der KI uns Autoren überflüssig machen** — KI war für mich nur ein Kürzel für „Kein Interesse“. Ich wollte das Unvermeidliche nicht wahrhaben. Heute sind die Antiquariate leer geräumt, und meine Tagebücher liegen als Trainingsdaten im Netz.
+- [18.12., 06:14] **Begrünung der Innenstadt: Warum Bäume in den Städten weniger statt mehr werden** — Es mangelt nicht an hochgesteckten Zielen: Ob Frankfurt, Berlin oder München: Alle Städte haben sich vorgenommen, tausende neue Bäume zu pflanzen. Doch der Raum dafür scheint schon vergeben.
+- [18.12., 06:09] **TV-KRITIK: MAYBRIT ILLNER: Wie Schwesig den Kanzler beruhigt** — Bei ihrem ersten Auftritt als designierte neue SPD-Vorsitzende in einer Talkshow zeigt sich Manuela Schwesig von ihrer sanften Seite. Und stößt auf viel Wohlwollen in der Runde. Nur ein Gast gibt den Skeptiker.
+- [18.12., 06:00] **Klimaschutz in Mainz: Konzern Stadt setzt auf E-Busse und PV-Anlagen** — Auf dem Weg zur „Klimaneutralität bis 2035“ ist der Konzern Stadt in Mainz gefragt: beim Kauf von Elektrobussen etwa und dem Betrieb von Photovoltaikanlagen.
+- [18.12., 05:45] **F.A.Z. Frühdenker: Welche Strafe erhält Todesschütze Luigi Mangione?** — Der Bundesrat stimmt über die Einrichtung einer Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD ab. Im Prozess um tödliche Schüsse auf einen US-Versicherungschef fällt das Urteil. Und: Die neue Harry-Potter-Serie startet zu Weihnachten. …
 - [18.12., 05:31] **Kolumne „Gesundheitsmythen“: Wem Probiotika wirklich helfen** — Probiotika sollen Verdauungsprobleme beheben, beim Abnehmen helfen und sogar Depressionen lindern. Was davon stimmt und warum sie bei manchen keinen Effekt haben.
 - [18.12., 05:01] **Podcast „Richtig essen“: „Die Zeit für Margarine ist vorbei“** — Olivenöl geht immer: Andreas Michalsen erzählt im Podcast, warum er Ernährungsmediziner wurde, was seine ehemaligen Herzpatienten damit zu tun haben – und wie man mit der richtigen Kost einem Infarkt vorbeugt.
 - [18.12., 04:40] **Deutschland Liveblog: Reiche zu Gasversorgung: „Werden über den Winter kommen“** — Wirtschaftsministerin trotz niedriger Füllstände zuversichtlich +++ Bund will Vermittlungsausschuss zum Spritpreisdeckel verhindern +++ Schwesig: Stehe „selbstverständlich“ zur Koalition mit der Union +++ alle Entwicklungen im Liveblog
@@ -80,15 +87,13 @@ Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [17.12., 20:20] **Veto gegen epstein-gesetz: Trumps krachende Niederlage** — Donald Trumps Versuch, das Epstein-Transparenzgesetz per Veto zu blockieren, scheitert erst an den eigenen Abgeordneten und dann auch noch an den Senatoren. Sein Einfluss in der Partei schwindet.
 - [17.12., 20:09] **Wirtschaftspodcast: Was bedeutet chinesischer Designklau für europäische Autos?** — Im neuen Autopodcast der F.A.Z. diskutieren Autospezialisten der Redaktion über kontroverse Themen der Branchen. Zum Auftakt geht es um das Car of the Year und eine erfolgreiche Klage von Land Rover gegen BYD.
 - [17.12., 20:08] **USA unter Trump: Kongress überstimmt Trumps Epstein-Veto** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
-- [17.12., 19:50] **Syrische Flüchtlinge: Ein normaler Vorgang** — Das Bundesamt für Migration und Flüchtlinge hat mit der Überprüfung des Schutzstatus syrischer Flüchtlinge begonnen. Mit „Remigration“ hat das nichts zu tun.
-- [17.12., 19:22] **Rhein-Main-Liveblog: Urteil gegen Altenpfleger nach Insulingaben erwartet** — Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.
-- [17.12., 19:20] **Business-Ticker: Autobahn GmbH darf Kredite aufnehmen** — Airbus und OHB bauen Überwachungs-Satelliten für die Bundeswehr +++ Sanierung des Hamburger Fernsehturms stockt +++ BayernLB bekommt neuen Chef +++ Bahn senkt Trassenpreise für 2027 um 100 Millionen Euro +++ alle Neuigkeiten im …
-- [17.12., 19:17] **Wiesbaden: Fußgängerin stirbt nach Kollision mit Auto** — Am frühen Donnerstagmorgen überquert eine Frau eine Landesstraße in Wiesbaden. Dabei wird sie von einem Auto erfasst. Ihre Verletzungen sind so schwer, dass sie kurze Zeit später stirbt.
-- [17.12., 19:07] **Fotograf wehrt sich: BGH schickt Streit um KI-Training nach Luxemburg** — Ein Fotograf klagt nicht gegen den KI-Anbieter, sondern gegen den Verein, der sein Bild für Trainingsdaten sammelt. Nun ist der EuGH am Zug.
-- [17.12., 19:05] **Vier Jahre Haft: Lehrer wegen Vergewaltigung einer Schülerin verurteilt** — Er bot der Fünfzehnjährigen „Therapiestunden“ an – und missbrauchte sie dann sexuell. Ein Hausmeister deckte den Fall auf. Nun ist in Hanau das Urteil gefallen.
 
 ## Spiegel
 
+- [18.12., 06:22] **Silvester: Tierschutzbeauftragte Silvia Breher fordert strengere Regeln fürs Böllern** — »So kann das nicht weitergehen«: Die Tierschutzbeauftragte der Bundesregierung beklagt das Leid von Tieren zum Jahreswechsel. Die CDU-Politikerin Silvia Breher spricht sich für Einschränkungen bei Privatfeuerwerk aus.
+- [18.12., 06:21] **AfD-Verbot: Was hinter der neuen Bundesratsinitiative steckt** — Der Bundesrat will prüfen lassen, ob die AfD verboten werden kann. Die Länderkammer will am Freitag dazu eine Arbeitsgruppe einsetzen. Antworten auf die wichtigsten Fragen.
+- [18.12., 05:41] **Ulrich Siegmund lacht und lacht und lacht. Wie ernst muss man das nehmen?**
+- [18.12., 05:38] **News: Geisteszustand von Donald Trump, mögliche AfD-Klage gegen Bundeshaushalt, Debatte um Böllerverbot** — Donald Trumps Macht zerrinnt. Die AfD könnte gegen den Bundeshaushalt klagen. Und alle Jahre wieder winkt ein Böllerverbot. Das ist die Lage am Freitagmorgen.
 - [18.12., 05:09] **Mark Zuckerberg: Facebook-Gründer wird erneut Vater – erster Sohn geboren** — Das ging flott: Gerade erst hatte Mark Zuckerberg verkündet, dass Nachwuchs unterwegs ist – nun ist der Sprössling schon da. Auch beim Namen fassten sich der Facebook-Boss und Gattin Priscilla eher kurz.
 - [18.12., 04:58] **Nvidia-Skandal? Handelsminister Howard Lutnick erklärt sich für unschuldig** — Howard Lutnick wurde bei der Nvidia-Anhörung im US-Kongress von den Abgeordneten hart angegangen. Einige forderten sogar den Rücktritt des Handelsministers. Der bestritt jegliche Mitverantwortung und zeigte auf andere.
 - [18.12., 03:55] **Hohe Energiepreise: Wirtschaftsweise Schnitzer warnt vor neuen Gasheizungen** — Die Kosten für Gas steigen, zugleich wächst die Sorge vor einem Energiepreisschock in diesem Winter. Das sieht auch die Wirtschaftsweise Monika Schnitzer so: Sie appelliert an Privathaushalte.
@@ -110,31 +115,28 @@ Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [17.12., 19:43] **Flüchtlinge aus Syrien: Bundesamt für Migration prüft Verschärfung der Asylkriterien für Syrer** — Bisher sollten vor allem straffällige Syrer in ihre Heimat zurückgeschickt werden. Das könnte sich nun ändern. Das Bundesamt erwägt offenbar, zwei weiteren Personengruppen ihren Schutzstatus zu entziehen.
 - [17.12., 19:16] **Von »Last Christmas« bis »Stille Nacht«: Küren Sie Ihren Lieblings-Weihnachtssong** — »In der Weihnachtsbäckerei«, »Last Christmas« oder »Stille Nacht«? Die Weihnachtszeit hat ihre ganz eigene Playlist. Welcher Song ist Ihr Favorit? Hier können Sie wählen und sehen, wie andere abgestimmt haben.
 - [17.12., 19:14] **Ihr Kind hängt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe dafür zahlen** — Rekordstrafe: TikTok muss fast zwei Milliarden Euro zahlen. Denn die EU findet: Das Design der App macht Jugendliche abhängig und schadet der Gesundheit. Was dran ist an den Vorwürfen. Und was Eltern jetzt tun sollten.
-- [17.12., 19:11] **Rüstungsausgaben: Verteidigungsministerium rechtfertigt Abbruch des Fregattenprojekts** — Milliarden sind in das Projekt geflossen, doch Boris Pistorius stoppte den Bau von sechs Schiffen für die Marine trotzdem. Das Verteidigungsministerium sieht die Schuld bei der Werft.
-- [17.12., 19:09] **»Avengers: Doomsday«: Diese Marvel-Filme sollten Sie vor dem Kinobesuch sehen** — Inzwischen existieren mehr als 40 Marvelfilme und -serien. Aber welche muss man wirklich gesehen haben, um »Avengers: Doomsday« zu verstehen? Wir erklären es.
-- [17.12., 18:58] **China: US-Repräsentantenhaus beschließt Importverbot von chinesischen Autos** — Autos aus China sollen künftig nicht mehr in die USA verkauft werden. Dafür sprach sich eine Mehrheit im Repräsentantenhaus aus. Die Regulierung gilt als der bedeutendste Eingriff in die Branche seit Jahrzehnten.
-- [17.12., 18:46] **Andreas Scheuer: Verurteilung wegen Falschaussage ist gut für die Demokratie** — Ein Gericht hat Ex-Verkehrsminister Andreas Scheuer wegen Falschaussage verurteilt, das Urteil ist noch nicht rechtskräftig. SPIEGEL-Chefkorrespondent Gerald Traufetter sieht in dem Richterspruch eine Warnung an Politiker.
 
 ## Zeit
 
-- [18.12., 05:30] **Panikattacke durch Predigt: Nach Eklat im Weihnachtsgottesdienst: Verfahren geht weiter**
-- [18.12., 05:28] **Feuer in Rüdesheim am Rhein: Feuerwehr rettet drei Menschen aus brennendem Haus**
-- [18.12., 05:05] **Debatte um Böllerverbot: Privates Feuerwerk in Niedersachsen - ja oder nein?**
-- [18.12., 05:00] **Tiere: 30 Hunde in der Wohnung - «Animal Hoarding» greift um sich**
-- [18.12., 05:00] **Doppelhaushalt: Brandenburg entscheidet über Haushalt - Mehrheit erwartet**
-- [18.12., 05:00] **Jahresrückblick 2026: Plüsch-Bratwurst und Kebab-Wasser: Kurioses in Berlin**
-- [18.12., 05:00] **Verkehr: Straße, Schiene, Luft: Der Weihnachtsverkehr beginnt**
-- [18.12., 05:00] **Konsum: Verbraucher verzichten und vergleichen mehr**
-- [18.12., 04:05] **Rentenreform: Manuela Schwesig will an »Rente mit 63« festhalten** — Manuela Schwesig will die abschlagsfreie Rente nach 45 Beitragsjahren erhalten. Die designierte SPD-Chefin bekräftigt zugleich ihre Kompromissbereitschaft.
-- [18.12., 03:40] **Menschenhandel: Menschenhandel soll mit strengerem Gesetz geahndet werden** — Ein vom Bundestag beschlossenes Gesetz sieht härtere Strafen für Personen vor, die von Menschenhandel profitieren. Es gilt auch bei Nagelstudios oder Baustellen.
-- [18.12., 03:38] **Antisemitischer Terroranschlag in Sydney: Untersuchungskommission sieht Juden in Australien in Gefahr** — Ein Jahr nach dem Anschlag in Sydney hat eine Untersuchungskommission ihren Bericht vorgestellt. Sie sieht Juden im Land »erheblich bedroht«.
-- [18.12., 02:51] **USA: Netflix erwirbt Fußball-WM-Rechte für die USA** — Die kommenden beiden Fußball-Weltmeisterschaften der Männer werden in den USA auf Netflix zu sehen sein. Der Streaming-Anbieter zahlt dafür rund 3,75 Milliarden Dollar.
-- [18.12., 02:49] **Proteste in Israel: Erneut Ausschreitungen bei Anti-Regierungs-Demos in Israel** — Zehn Menschen sollen bei Kundgebungen in mehreren israelischen Städten festgenommen worden sein. Unter den Demonstrierenden waren auch ehemalige Regierungsmitglieder.
-- [18.12., 02:25] **AfD-Parteiverbot: Dobrindt schlägt neues Gremium in Debatte um AfD-Verbot vor** — Der Bundesinnenminister hat sich erneut gegen eine Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots ausgesprochen. Er schlägt ein anderes Gremium vor.
-- [18.12., 01:30] **Donald Trumps Veto: Seine Macht schwindet** — Die Republikaner verlieren bald ihre Mehrheiten im Kongress. Doch schon vor dem Machtwechsel ist ihre Loyalität zum Präsidenten nicht mehr selbstverständlich.
+- [18.12., 06:34] **USA: Jahrespass für US-Nationalparks ab 2027 wieder ohne Trump-Porträt** — Für das kommende Jahr zeigt die Jahreskarte des US-Nationalparks entsprechend der Vorgaben wieder ein preisgekröntes Nationalparkmotiv. Es ersetzt ein Porträt Trumps.
+- [18.12., 06:30] **Literatur-Neuerscheinungen: Diese Bücher bringt das Frühjahr 2027**
+- [18.12., 06:28] **Rentenreform: Manuela Schwesig will an »Rente mit 63« festhalten** — Manuela Schwesig will die abschlagsfreie Rente nach 45 Beitragsjahren erhalten. Die designierte SPD-Chefin bekräftigt zugleich ihre Kompromissbereitschaft.
+- [18.12., 06:20] **EU-Sanktionen gegen Russland: Sorge um Münchens Olympia-Plan: Das sagt der Staatsminister**
+- [18.12., 06:19] **Wettervorhersage: Wolken und etwas Regen am letzten Adventswochenende**
+- [18.12., 06:13] **Hilfe für Frauen: Brandenburger Frauenhäuser sind für Sachsen-Anhalt offen**
+- [18.12., 06:10] **Conference League: Achteilfinale erreicht: SC Freiburg lässt seine Fans träumen**
+- [18.12., 06:07] **Gasspeicher in Deutschland: Deutschlands Gasspeicher: Voll genug für den Winter?** — Die deutschen Gasspeicher haben einen historischen Tiefstwert erreicht. Was bedeutet das für die Energiesicherheit? Und: Ukraine und Russland tauschen Kriegsgefangene aus
+- [18.12., 06:05] **Maserati: Außen Italien, innen China** — Die italienische Luxusmarke Maserati lässt als erster europäischer Premium-Hersteller die Elektrovarianten seiner neuen Modelle in China entwickeln. Kann das gutgehen?
+- [18.12., 06:04] **Regionalligareform: So soll die größte Ungerechtigkeit im deutschen Fußball behoben werden** — »Meister müssen aufsteigen!«: Zwischen 3. und 4. Liga ist das nicht erfüllt. Daher will der DFB heute auf einem Kongress die Zahl der Ligen reduzieren. Was geplant ist
+- [18.12., 06:00] **Leckereien: Zimt, Zucker, Zeitreise: Was hinter Weihnachtsgebäck steckt**
+- [18.12., 06:00] **Astrophysik: Heino Falcke, wo ist Gott?** — Der Astrophysiker fotografierte als Erster ein Schwarzes Loch, und er predigt in der Kirche. Im Podcast erzählt er, wie er die Weihnachtsgeschichte neu entdeckte.
+- [18.12., 06:00] **Elbvertiefung: Der tägliche Newsletter aus Hamburg: Der Geschmack von Hamburger Weihnachten** — Die Elbvertiefung am Freitag – mit einer weltweiten Erfolgsgeschichte, die im Jahr 30 mit 20 Leuten begann, Neuem zur Kühne-Oper und Last-Minute-Lesespaß für Kinder
+- [18.12., 06:00] **Tierische Begleiter: Warum Hündin Lillis Vermittlung Zeit und Geduld braucht**
+- [18.12., 06:00] **Hohe Hürde auf Weg ins ZDF: Warum Zarrellas zweiter Karrierestart so schwer war**
 
 ## NZZ
 
+- [18.12., 06:26] **Herzumarmung der Heimat – Volter Kilpis Klassiker «Zur Kirche» ist eine berauschende Feier des Daseins** — Der finnische Schriftsteller Volter Kilpi (1874–1939), ein Meister der Moderne, harrt immer noch der Entdeckung. Sein hochvirtuoser Roman «Zur Kirche» handelt zwar von Dutzenden von Personen, aber er umfasst nur etwa drei Stunden ihres …
 - [18.12., 05:35] **DER ANDERE BLICK - Neue deutsche Härte: Niemand ist so schlecht auf einen Lagerwahlkampf vorbereitet wie die CDU** — Was in vielen westlichen Ländern längst politischer Alltag ist, erfasst nun auch Deutschland: eine unversöhnliche Auseinandersetzung zwischen links und rechts. Der Kanzler Friedrich Merz braucht aber die Sozialdemokraten zum Regieren – …
 - [18.12., 05:30] **Keine chinesischen Autos für 15 Jahre: Die USA wollen ihre Fahrzeugbauer vor günstiger Konkurrenz schützen** — Der Kongress will mit dem Verbot auch verhindern, dass China Autos und Software als Spionagewerkzeug missbrauchen kann. Der amerikanische Markt wird zunehmend zur protegierten Insel.
 - [18.12., 05:30] **Die neue Weltunordnung – Guterres trägt daran mehr Schuld, als man glaubt** — Antonio Guterres verlässt die Uno nach zehn Jahren mit einer Rekordzahl an Kriegen. Er sieht sich als Opfer von Trump, der multipolaren Ordnung und der eigenen Machtlosigkeit, doch viele Probleme sind hausgemacht
@@ -150,7 +152,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [18.12., 05:30] **Forscher gegen Geheimdienste: Eine alte Konfrontation entflammt wegen KI erneut** — 1976 brachen Wissenschafter das staatliche Monopol auf Verschlüsselung – und ermöglichten so eine Forschungskultur, die bis heute die Sicherheit des Internets garantiert. In seiner heutigen Version hat dieser Machtkampf neue Protagonisten.
 - [18.12., 05:30] **PODCAST «NZZ QUANTENSPRUNG» - KI-Agenten: Diese persönlichen Assistenten gehen einkaufen, bauen Websites, koordinieren Termine** — Die digitalen Helferlein Muse von Meta und Dots von Open AI sollen uns den Alltag erleichtern. Doch wirklich nützlich sind sie erst, wenn sie Zugriff auf alle unsere Daten bekommen. Lohnt sich das?
 - [18.12., 05:30] **KOMMENTAR - Die Schande der Meere: Es ist klar, wie Schiffe beim Klimaschutz helfen können. Aber es wird nicht getan.** — Ozeanriesen heizen mit ihren Abgasen die Atmosphäre auf. Die Schifffahrt könnte die erste Branche mit einem globalen Klimaplan sein. Er zerschellt an kurzfristigem Denken.
-- [18.12., 05:30] **INTERVIEW - Armeechef über die Abwehr von Luftangriffen auf die Schweiz: «Da haben wir praktisch nichts»** — Seit einem Jahr führt Benedikt Roos die Schweizer Armee. Nun räumt der langjährige Berufsoffizier ein, man habe die Drohnenentwicklung unterschätzt – und erklärt, warum die Soldaten mit anderen Armeen trainieren müssen.
 
 ## BBC World
 
