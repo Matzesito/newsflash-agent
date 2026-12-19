@@ -1,6 +1,6 @@
 # Feed-Schnappschuss
 
-Erstellt: 19.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 19.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 20 · Guardian World: FEHLER (HTTP 403)
 
@@ -34,34 +34,36 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [19.12., 04:54] **Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an** — Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die "Bild"-Zeitung schreibt unter Berufung auf Regierungskreise, …
-- [19.12., 04:54] **Berlin - Gedenken an Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche** — Zehn Jahre nach dem islamistischen Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche in Berlin erinnern heute Politiker und betroffene Menschen an die Opfer.
-- [19.12., 04:54] **Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein** — Der Bund steigt beim Rüstungskonzern KNDS ein.
-- [19.12., 04:54] **USA - Mord an Versicherungsmanager in New York: Täter Luigi Mangione zu mehr als 35 Jahren Haft verurteilt** — Zwei Jahre nach dem Mord an einem Versicherungsmanager hat ein Bundesgericht in New York den Täter zu 35 Jahren Haft verurteilt.
-- [19.12., 04:54] **Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg** — In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.
-- [19.12., 04:54] **Auch Fachschulen betroffen - Skandal um fehlerhafte Zeugnisse in in Niedersachsen weitet sich aus - Forderung nach Entschädigung** — In Niedersachsen weitet sich ein Skandal über fehlerhafte Zeugnisse an Schulen aus.
-- [19.12., 04:54] **"Offene Flanken" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links** — Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.
-- [19.12., 04:54] **Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028** — Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefroren werden.
-- [19.12., 04:54] **Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst** — Im Schwarzen Meer sind nach rumänischen Angaben drei Handelsschiffe von Drohnen getroffen worden.
-- [19.12., 04:54] **Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben** — Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.
-- [19.12., 04:54] **Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027** — In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.
-- [19.12., 04:54] **EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich** — Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.
-- [19.12., 04:54] **Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0** — Im Freitagsspiel der Fußball-Bundesliga hat der Deutsche Meister Bayern München gegen Werder Bremen mit 2:0 gewonnen.
-- [19.12., 04:54] **Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück** — Für die Stahlindustrie im Nordwesten und im Osten Deutschlands haben Tarifverhandlungen begonnen.
-- [19.12., 04:54] **Bayern - Nach Tod von Hubert Aiwanger: Freie Wähler bestimmen neue Parteiführung** — Gut sechs Wochen nach dem Tod von Hubert Aiwanger wählen die bayerischen Freien Wähler heute eine neue Parteiführung.
-- [19.12., 04:54] **Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: "Gemeinsame Verantwortung"** — Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des …
-- [19.12., 04:54] **"Interview der Woche" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg** — Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im "Interview der Woche" des Deutschlandfunks vor einer …
-- [19.12., 04:54] **USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen** — In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.
-- [19.12., 04:54] **Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren** — In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.
-- [19.12., 04:54] **Außenminister-Treffen - Wadephul: "Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen"** — Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten.
-- [19.12., 04:54] **Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an** — Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.
-- [19.12., 04:54] **Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor** — Die Vorsitzenden von CDU, CSU, SPD und Grünen haben Bayerns Landtagspräsidentin Aigner offiziell für das Bundespräsidentenamt vorgeschlagen.
-- [19.12., 04:54] **Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen** — In Sachsen-Anhalt will die neue Landesregierung innerhalb der nächsten zwei Wochen entscheiden, ob die Einstufung des AfD-Landesverbands als rechtsextremistisch aufgehoben wird.
-- [19.12., 04:54] **Berlin - Bundesrat billigt Führerscheinreform - Kosten sollen gesenkt werden** — Die Reform des Erwerbs des Führerscheins ist endgültig beschlossen.
-- [19.12., 04:54] **Neue EU-Sanktionen - Schröder lässt Aufsichtsratsmandat bei russischer Supermarktkette Hyperglobus ruhen** — Der frühere Bundeskanzler Schröder lässt sein Aufsichtsratsmandat bei der russischen Supermarktkette "Hyperglobus' ruhen.
+- [19.12., 06:38] **Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an** — Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die "Bild"-Zeitung schreibt unter Berufung auf Regierungskreise, …
+- [19.12., 06:38] **Gesundheitspolitik - Stärkere Digitalisierung und datengetriebene Prävention: Linnemann (CDU) will 2027 Krankenkassenreform durchsetzen** — Bundesgesundheitsminister Linnemann will im kommenden Jahr eine Reform der Krankenkassen durchsetzen.
+- [19.12., 06:38] **Berlin - Gedenken an Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche** — Zehn Jahre nach dem islamistischen Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche in Berlin erinnern heute Politiker und betroffene Menschen an die Opfer.
+- [19.12., 06:38] **Bildung - Zeugnisskandal weitet sich aus: Auch Fachschulen in Niedersachsen betroffen** — Der Zeugnisskandal an Schulen in Niedersachsen weitet sich aus.
+- [19.12., 06:38] **Jahrestag - Vietnam erinnert an Beginn des Indochinakriegs gegen die Kolonialmacht Frankreich vor 80 Jahren** — Mit einem Staatsakt und Mahnwachen erinnert Vietnam an den Beginn des Indochinakriegs vor 80 Jahren.
+- [19.12., 06:38] **Historie - Indischer Bundesstaat Goa feiert 65. Jahrestag des Endes der Kolonialzeit** — Der westindische Bundesstaat Goa begeht heute den 65. Jahrestag seiner Befreiung von der portugiesischen Kolonialherrschaft.
+- [19.12., 06:38] **Rundfunkrat - WDR-Aufseher pochen auf unabhängige Medien nach Staatsvertrag-Kündigung in Sachsen-Anhalt** — Der WDR-Rundfunkrat pocht nach der Kündigung der Medienstaatsverträge in Sachsen-Anhalt auf unabhängige Sender.
+- [19.12., 06:38] **Frankfurt - Urteil gegen "Bild"-Zeitung - Muslimin Hübsch darf nicht als „Islamistin“ bezeichnet werden** — Die Bezeichnung einer Person als „Islamistin“ ist ohne ausreichende Tatsachengrundlage unzulässig.
+- [19.12., 06:38] **Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein** — Der Bund steigt beim Rüstungskonzern KNDS ein.
+- [19.12., 06:38] **USA - Mord an Versicherungsmanager in New York: Populärer Täter zu mehr als 35 Jahren Haft verurteilt** — Zwei Jahre nach dem Mord an einem Versicherungsmanager hat ein Bundesgericht in New York den Täter zu 35 Jahren Haft verurteilt.
+- [19.12., 06:38] **"Offene Flanken" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links** — Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.
+- [19.12., 06:38] **Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028** — Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefroren werden.
+- [19.12., 06:38] **Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg** — In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.
+- [19.12., 06:38] **Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst** — Im Schwarzen Meer sind nach rumänischen Angaben drei Handelsschiffe von Drohnen getroffen worden.
+- [19.12., 06:38] **Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben** — Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.
+- [19.12., 06:38] **Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027** — In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.
+- [19.12., 06:38] **EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich** — Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.
+- [19.12., 06:38] **Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0** — Im Freitagsspiel der Fußball-Bundesliga hat der Deutsche Meister Bayern München gegen Werder Bremen mit 2:0 gewonnen.
+- [19.12., 06:38] **Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück** — Für die Stahlindustrie im Nordwesten und im Osten Deutschlands haben Tarifverhandlungen begonnen.
+- [19.12., 06:38] **Bayern - Nach Tod von Hubert Aiwanger: Freie Wähler bestimmen neue Parteiführung** — Gut sechs Wochen nach dem Tod von Hubert Aiwanger wählen die bayerischen Freien Wähler heute eine neue Parteiführung.
+- [19.12., 06:38] **Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: "Gemeinsame Verantwortung"** — Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide sprachen in Berlin auf einer gemeinsamen Pressekonferenz. Des Weiteren äußerten sie sich auch zur Rolle des scheidenden …
+- [19.12., 06:38] **Wirtschaft - Nach Hellweg-Insolvenz: Kartellamt erlaubt Toom Übernahme von 21 Baumärkten** — Nach der Insolvenz der Baumarktkette Hellweg darf der Konkurrent Toom 21 Standorte übernehmen.
+- [19.12., 06:38] **"Interview der Woche" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg** — Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im "Interview der Woche" des Deutschlandfunks vor einer …
+- [19.12., 06:38] **USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen** — In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.
+- [19.12., 06:38] **Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren** — In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.
 
 ## FAZ
 
+- [19.12., 06:32] **Major League Soccer: Müller und Vancouver gewinnen erstmals MLS-Titel** — Die Whitecaps schlagen New England im MLS-Finale 1:0. Für den früheren Bayern-Star Thomas Müller ist es der 36. Titel seiner Karriere.
+- [19.12., 06:02] **Vereinte Nationen: UN-Sicherheitsrat plant offenbar Einsetzung von Übergangschefin** — Der Sicherheitsrat kann sich auf keinen Nachfolger für António Guterres festlegen. Dennoch könnte bald erstmals eine Frau an der Spitze der Vereinten Nationen stehen, wenn auch nur kommissarisch.
 - [19.12., 05:27] **Vier Monate vor der Präsidentschaftswahl: Frankreich setzt umstrittenen Sparhaushalt für 2027 durch** — Premierminister Sébastien Lecornu übersteht vier weitere Misstrauensvoten, weil Le Pens Partei nicht mitzieht. Die Schulden steigen auf fast 122 Prozent der Wirtschaftsleistung.
 - [19.12., 05:05] **F.A.Z. Machtprobe: Radikale Siedler: Wie konnte die Gewalt im Westjordanland so eskalieren?** — Eine Reise durch das Westjordanland zeigt: Die Gewalt ist völlig außer Kontrolle geraten. Was sagen die Siedler selbst dazu? Und wird Israels neue Regierung das Problem angehen?
 - [19.12., 04:52] **Business-Ticker: Anthropic schränkt KI-Forschung mit Claude ein** — Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein +++ Karlsberg-Brauerei ruft falsch etikettiertes Bier zurück +++ Briefporto wird teurer +++ alle Neuigkeiten im Unternehmen-Liveblog
@@ -85,11 +87,13 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [18.12., 19:39] **Allen Levis Roman: Der Heilige von Golden** — Allen Levi hat mit „Theo in Golden“ einen Weltbestseller geschrieben, den niemand auf dem Zettel hatte. Der Erfolg des charmanten Romans hat seine Gründe.
 - [18.12., 19:29] **Prozess in Frankfurt: Ehemalige Pflegerin wegen versuchten Mordes verurteilt** — Um in der Nachtschicht ungestört zu bleiben, schaltet eine Pflegerin lebenswichtige Überwachungsgeräte bei Wachkoma-Patienten ab. Bei der Urteilsverkündung am Landgericht Frankfurt kommt es zu dramatischen Szenen.
 - [18.12., 19:26] **Aiwanger-Nachfolger: Bayerns Wirtschaftsminister setzt auf Ludwig Erhard** — Tobias Gotthardt möchte den Kurs seines Vorgängers Hubert Aiwangers fortsetzen. Dabei setzt er auf Ludwig Erhard und lässt sich von ChatGPT beraten.
-- [18.12., 19:19] **Sieg gegen Ungarn: Deutsche Handballerinnen ziehen ins EM-Finale ein** — Die deutsche Frauen-Handballnationalmannschaft hat nach einem überzeugenden 29:25-Sieg gegen Ungarn den Einzug in das EM-Finale klargemacht. Es ist eine Premiere nach 32 Jahren.
-- [18.12., 19:04] **Gefährdete Republik: Weimar am Scheideweg** — Gesundheitspflege, soziale Fürsorge, Leibesübungen – das waren die Themen der Düsseldorfer „GeSoLei“. Mit 7,5 Millionen Besuchern war sie die größte Ausstellung der Weimarer Republik. Warum ist sie dennoch fast vergessen?
 
 ## Spiegel
 
+- [19.12., 06:30] **»ZDF Magazin Royale«: Jan Böhmermann trollt Kritiker in letzter Ausgabe** — Jan Böhmermann trollt seine Kritiker: Der Moderator macht die finale Ausgabe des »ZDF Magazin Royale« zur großen Entschuldigungsshow. Und zeigt damit allen Nörglern den Stinkefinger.
+- [19.12., 06:08] **Vor zehn Jahren kamen bei dem Terror vom Breitscheidplatz 13 Menschen ums Leben. Warum fällt es uns so schwer, an sie zu erinnern?**
+- [19.12., 06:03] **News: Zehn Jahre Terroranschlag Breitscheidplatz, Aiwanger-Nachfolge bei Freien Wählern, Alkoholkonsum, Manuela Schwesig** — Der Terroranschlag am Berliner Breitscheidplatz jährt sich zum zehnten Mal. Wer tritt bei den Freien Wählern die Aiwanger-Nachfolge an? Die Deutschen trinken etwas weniger. Das ist die Lage am Samstagmorgen.
+- [19.12., 05:49] **Mit Insiderwissen auf Maduro-Sturz gewettet: US-Elitesoldat wegen Betrugs verurteilt** — Er wusste vorab, dass Maduros Tage als Präsident Venezuelas gezählt sind und wollte mit Wetten darauf viel Geld verdienen. Dafür wurde ein US-Soldat nun in New York verurteilt. Den Vorwurf des Insiderhandels ließ das Gericht fallen.
 - [19.12., 05:30] **Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro** — Hier zeigen wir Ihnen acht Bücher, mit denen Leserinnen und Leser die Welt erkunden können: für alle, die schon jetzt Inspiration für die erste Reise im neuen Jahr suchen.
 - [19.12., 05:30] **Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee** — Jetzt raus und ein verlängertes Wochenende wandern? Wir zeigen Ihnen Routen für traumhafte Touren ‒ im besten Fall mit viel Schnee.
 - [19.12., 05:16] **Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«** — Kaum hat die Schwarz-rote Koalition die Regeln für die Teilkrankschreibung festgelegt, gibt es heftige Kritik von den Hausärzten. Ein Funktionär spricht von »Formular-Wahnsinn«.
@@ -111,28 +115,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [18.12., 20:10] **Handball-EM der Frauen 2026: Deutschland siegt über Ungarn und steht im Finale** — Acht Spiele, acht Siege: Nach einer Topleistung gegen Ungarn ist die perfekte EM für Deutschland ganz nah. Emily Vogel gewann ein Familienduell, Viola Leuchter traf nach Belieben – und ein TV-Interview wurde zur Party.
 - [18.12., 19:33] **Serbien: Zahl der Toten nach Explosion in serbischer Rüstungsfabrik steigt auf 16** — Noch bis Donnerstag brannten Feuer nach der Explosion einer Sprengstofffabrik in Barič. Ermittler können erst jetzt das Gelände betreten.
 - [18.12., 18:52] **Derek Jarmans »Moderne Natur«: Vom Paradies am Ende der Welt** — Die Tagebuchaufzeichnungen des britischen Künstlers und Schwulenaktivisten Derek Jarman sind ein einzigartiges Zeugnis von Optimismus – botanische Tipps gibt es dazu.
-- [18.12., 18:50] **Heizkosten: Warum Heizen mit Holz teuer werden kann** — Weil Öl und Gas teuer sind, heizen mehr Menschen mit Holz, gleichzeitig werden weniger Bäume gefällt – mit Folgen für die Preise. Betrüger nutzen die Lage aus. Was Verbraucher jetzt machen können.
-- [18.12., 18:41] **Wien – Richard »Mörtel« Lugner: Simone Lugner muss Luxus-Villa räumen** — Die Witwe des österreichischen Baulöwen Richard »Mörtel« Lugner wollte in seinem Haus bleiben. Nun muss Simone Lugner ausziehen. Dafür gibt es offenbar eine saftige Abfindung.
-- [18.12., 18:37] **Lily Collins schwänzt »Emily in Paris«-Party – nachdem sich JD Vance selbst eingeladen hat** — JD Vance ist großer »Emily in Paris«-Fan, bei der Feier der Netflix-Serie in Washington wollte der US-Vizepräsident deshalb nicht fehlen. Doch dann zog die Hauptdarstellerin ihre Teilnahme zurück.
-- [18.12., 18:30] **AfD erwägt Klage gegen den Bundeshaushalt: Operation Kassenkampf** — Mit der Unterstützung von Ministerpräsident Ulrich Siegmund plant die AfD eine Klage gegen den Bundeshaushalt. Tatsächlich bietet die Merz-Regierung gleich mehrere Angriffspunkte.
 
 ## Zeit
 
+- [19.12., 06:29] **Strafmaßnahmen gegen Russland: EU-Sanktionen: DOSB warnt vor Schaden für europäischen Sport**
+- [19.12., 06:19] **Tödlicher Angriff in New York: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione**
+- [19.12., 06:14] **Tödlicher Unfall bei Potsdam: ICE rammt Auto an Bahnübergang - Ost-West-Achse blockiert**
+- [19.12., 06:12] **Haushaltssperre für Sachsen-Anhalt: AfD in Sachsen-Anhalt – wann wird sparen politisch?** — In Sachsen-Anhalt sorgt eine Haushaltssperre für Unsicherheit bei Vereinen und Trägern. Welche Folgen hat das? Und: Wie gefährlich ist die aufgeheizte Stimmung in Israel?
+- [19.12., 06:12] **Dresdner Christstollen: Warum ich auf fünf Dresdner Christstollen sitzen geblieben bin** — Unser Autor möchte gern Dresdner Christstollen verschenken – was schwieriger ist als gedacht. Aber soll man deshalb gleich schnöde Lebkuchen verteilen?
+- [19.12., 06:04] **Altersabstand zwischen Geschwistern: Schnell noch ein Baby, weil sie dann so schön spielen?** — Geringe Altersabstände zwischen Geschwistern werden gerne romantisiert. Doch es gibt gute wissenschaftliche und gesundheitliche Gründe, die eher dagegensprechen.
+- [19.12., 06:00] **Messen: Hamburgs Messeveranstalter erwartet Rekordumsatz**
+- [19.12., 06:00] **Koalition in Sachsen: Kretschmer: Wir haben Demokratiegeschichte geschrieben**
+- [19.12., 06:00] **Das perfekte Fest: Planung für Weihnachten: Warum Frauen mehr organisieren**
+- [19.12., 05:58] **Susan Sziborra-Seidlitz: »Ich bin wütend auf Sven Schulze«** — Der CDU-Fraktionschef behauptet, Abgeordnete von SPD und Grüne hätten sich bei der Wahl von Ulrich Siegmund enthalten. Die Grüne Susan Sziborra-Seidlitz nennt das infam.
+- [19.12., 05:55] **Fußball-Bundesliga: Trotz Bayern-Niederlage: Thioune sieht Werder auf gutem Weg**
 - [19.12., 05:34] **Krieg gegen die Ukraine: Drohnen treffen drei Handelsschiffe im Schwarzen Meer** — Rumänien macht Russland für Angriffe auf Schiffe im Schwarzen Meer verantwortlich. Ukraines Ex-Armeechef Saluschnyj gibt Botschafterposten in London auf. Das Liveblog
 - [19.12., 05:30] **Tiere und Hobby: Hamburger Imker mit Honigsaison 2026 mehr als zufrieden**
 - [19.12., 05:27] **Breitscheidplatz: Anschlag am Berliner Breitscheidplatz jährt sich zum zehnten Mal** — Vor zehn Jahren tötete ein Terrorist auf dem Weihnachtsmarkt am Berliner Breitscheidplatz 13 Menschen. Zur Gedenkfeier wird auch Bundespräsident Steinmeier erwartet.
-- [19.12., 05:21] **Handball-EM: Unbesiegt und unersättlich: DHB-Frauen planen den Gold-Coup**
-- [19.12., 05:20] **Gemeinsam glücklich quizzen: Kneipenkultur in Leipzig: 80er-Hits und ein Hauch Nostalgie**
-- [19.12., 05:12] **NHL in Düsseldorf: Stützle übt Selbstkritik nach Debakel in der Heimat**
-- [19.12., 05:05] **Fußball-Bundesliga: Emotionales Jahresfazit von Kompany: «120 Mal aufgestanden»**
-- [19.12., 05:00] **10. Jahrestag: Als der Terror nach Berlin kam**
-- [19.12., 05:00] **Weihnachten hinter Gittern: Zwischen Darts und Entenbraten - Weihnachten in der JVA**
-- [19.12., 05:00] **Erste Vorsitzende Benner: IG Metall zu Beiträgen gegen De-Industrialisierung bereit**
 - [19.12., 04:41] **Bahn: ICE-Strecke bei Potsdam nach tödlichem Unfall gesperrt** — Eine wichtige Umleitung für den Bahnverkehr zwischen Berlin und Hannover ist in der Nacht gesperrt worden. Ein Auto war mit einem ICE kollidiert. Zwei Menschen starben.
-- [19.12., 04:18] **UN-Generalsekretär: UN-Sicherheitsrat findet keine Nachfolge für Generalsekretär Guterres** — António Guterres räumt in elf Tagen seinen Posten als UN-Generalsekretär. Der Sicherheitsrat ist sich über seine Nachfolge uneins. Nun wird eine Übergangslösung erwogen.
-- [19.12., 02:30] **Kreis Gütersloh: Kritik an versuchter Abschiebung aus Kirchenasyl** — Behörden in NRW haben versucht, eine Familie aus dem Kirchenasyl abzuschieben. Die Aktion misslang, da die Mutter nicht angetroffen wurde. Kirchenvertreter üben Kritik.
-- [19.12., 02:23] **BKA: Großteil der Gefährder in Deutschland sind weiter Islamisten** — Die mit Abstand meisten Gefährder in Deutschland sind laut Bundeskriminalamt auch Ende 2026 Islamisten. An zweiter Stelle stehen Rechtsextremisten.
-- [19.12., 00:33] **Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch** — Der französische Premier Lecornu bringt den Haushalt für 2027 durchs Parlament. Dabei stützt er sich auf die Hilfe des rechtspopulistischen Rassemblement National.
 
 ## NZZ
 
@@ -155,6 +155,8 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## BBC World
 
+- [19.12., 06:13] **Ukraine strikes Russian bridge to Crimea, Russia says** — Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+- [19.12., 05:47] **Fiji extends state of disaster as El Niño fuels severe drought** — Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
 - [19.12., 04:33] **Release of new Epstein files face uncertain path even with new law, legal experts say** — The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 - [19.12., 04:10] **Japan approves major defence spending boost in response to 'strong sense of crisis'** — The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
 - [19.12., 02:58] **How Tulum's 'barefoot-luxury' tourism boom went bust** — Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
@@ -165,11 +167,9 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [19.12., 01:01] **A little boy's thank you letter takes this Indian film to Oscars** — The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.
 - [19.12., 00:54] **Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO** — Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
 - [19.12., 00:01] **Our activist friend got 10 more years in jail and now he's scared we'll forget him** — Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-- [18.12., 22:45] **Ukraine strikes Russian bridge to Crimea, Russia says** — Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 - [18.12., 22:18] **Chile firefighters and forestry workers get long jail terms for starting deadly blazes** — Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.
 - [18.12., 20:57] **UN peacekeepers to phase out Lebanon withdrawal over next year** — The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.
 - [18.12., 20:55] **Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial** — "We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
-- [18.12., 20:09] **Black man stopped by police nearly a dozen times wins landmark Canada court case** — Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.
 - [18.12., 16:51] **German states back commission to assess possible ban on far-right AfD** — Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 - [18.12., 15:21] **US fans enjoy 'Dunesday' as blockbuster films released on same day** — The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 - [18.12., 13:49] **Justin Timberlake tells documentary he was abused as a toddler** — A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
