@@ -1,6 +1,6 @@
 # Feed-Schnappschuss
 
-Erstellt: 22.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 22.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
@@ -18,7 +18,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [21.12., 22:11] **UN ohne Führung: Die Suche nach einem neuen Generalsekretär**
 - [21.12., 22:05] **Land im Krieg: Stimmung in Moskau**
 - [21.12., 22:00] **Stand der Reformen: Die Aufgaben der Bundesregierung für 2027**
-- [21.12., 21:51] **Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle** — Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.
+- [21.12., 21:51] **Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle** — Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.
 - [21.12., 20:43] **Insolvenzverfahren für Flughafen Rostock-Laage angeordnet** — Seit Tagen kein ziviler Flugverkehr, seit Wochen keine Löhne und nun die vorläufige Insolvenz: Die Zahlunsgunfähigkeit des Airports geht aus einer öffentlichen Bekanntmachung des Amtsgerichtes Rostock hervor.
 - [21.12., 20:32] **Neue Vorschläge für ein Prüfverfahren eines AfD-Verbots**
 - [21.12., 20:27] **Experiment von OpenAI wegen selbstständiger KI-Agenten abgebrochen**
@@ -60,11 +60,18 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## FAZ
 
+- [22.12., 06:30] **Haus Wertheim: Frankfurts ältestes Fachwerkhaus steht wieder zum Verkauf** — Das einzige im Original erhaltene Fachwerkhaus Frankfurts sollte in den Besitz eines Unternehmers übergehen. Den Kaufpreis hat dieser bislang jedoch nicht gezahlt. Jetzt greift eine Zusatzregelung im Kaufvertrag.
+- [22.12., 06:26] **Liveblog Ukrainekrieg: Merz: Zusammenhang zwischen Explosion in Serbien und Ukrainekrieg „liegt praktisch auf der Hand“** — Kanzler: Genauere Umstände und Verursacher des Anschlages noch unbekannt +++ Krim-Brücke ist offenbar stärker beschädigt als angenommen +++ alle Neuigkeiten im Liveblog
+- [22.12., 06:22] **Unsicherer als erhofft: Die Zweifel an den Robotaxis wachsen** — Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.
+- [22.12., 06:13] **Deutschland Liveblog: Merz über Schwesig: „Führungsbewusst und führungsstark“** — Bundeskanzler mit lobenden Worten für die designierte SPD-Chefin +++ Hessens Innenminister Poseck für Richtergremium zur Prüfung eines AfD-Verbots +++ Hagel warnt nach Brandanschlag vor „Antisemitismus ohne Juden“ +++ alle Entwicklungen im …
+- [22.12., 06:08] **Neue Biographie: Ringer, Freigeist – Hochstapler? Oder: Wer ist dieser Juri Knorr?** — Die Biographie „Juri Knorr. Der Spielmacher“ zeichnet den Handball-Nationalspieler als Suchenden zwischen Genie und Wahnsinn. Dass er nicht beim Fußball landete, erscheint nur zum Teil natürlich.
+- [22.12., 06:08] **Kolumne „Eder für sich“: „Ich wäre gern noch ein bisschen geblieben“** — Jahrzehntelang fürchtet sich die Großmutter davor, allein zu sterben. Am Sterbebett ist von der Angst nichts mehr zu spüren. Was unser Kolumnist daraus gelernt hat.
+- [22.12., 05:58] **F.A.Z. Frühdenker: Starb Diego Maradona aufgrund ärztlicher Versäumnisse?** — Trump und Eisenkot lernen sich „zielgerichtet“ in Mar-a-Lago kennen, in der Causa Maradona fällt ein Urteil. Und: Spanien zieht das große Los. Der F.A.Z. Frühdenker.
+- [22.12., 05:44] **Business-Ticker: Commerzbank-Chefin Orlopp und drei weitere Vorstände zum Rücktritt bereit** — Rückzug erfolgt auf Druck der Unicredit +++ Anthropic verschärft Sicherheitsregeln für KI-Modelle +++ Quantum Systems springt auf Bewertung von elf Milliarden Dollar +++ alle Neuigkeiten im Unternehmen-Liveblog
 - [22.12., 05:36] **Cortisol, Melatonin, Insulin: Keine Angst vorm Festtagsstress!** — Fettes Essen, Alkohol und wenig Schlaf bringen den Stoffwechsel durcheinander und sorgen für ein Chaos der Hormone. Eine Endokrinologin klärt auf.
-- [22.12., 04:20] **Verbotsdebatte: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage** — Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der großen Mehrheit der Ministerpräsidenten der Länder an. Ihren Vorschlag dazu blockt er ab.
+- [22.12., 04:20] **debatte um Verbot: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage** — Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der Mehrheit der Ministerpräsidenten der Länder an – und mit der designierten SPD-Vorsitzenden. Ihren Vorschlag dazu blockt er ab.
 - [22.12., 03:25] **Weltall: SpaceX fängt bei Starship-Testflug Raketen-Booster erfolgreich auf** — Dem US-Raumfahrtunternehmen SpaceX gelingt ein wichtiger Schritt auf dem Weg zum vollständig wiederverwendbaren Raketensystem.
 - [22.12., 02:35] **Liveblog Nahost: Eisenkot: Iran wird bei Treffen mit Trump „das wichtigste Thema“ sein** — Bundesregierung: Netanjahu muss das Wahlergebnis akzeptieren +++ Auswärtiges Amt: „Israel ist ein Rechtsstaat“ +++ Verstärkter Polizeischutz für Eisenkots Polizeiminister +++ Netanjahu ruft zum Regierungssturz auf +++ alle Entwicklungen im …
-- [22.12., 02:35] **Deutschland Liveblog: Schwesig fordert im Streit um AfD-Verbots-Prüfung Bund-Länder-Gespräche** — Hessens Innenminister Poseck für Richtergremium zur Prüfung eines AfD-Verbots +++ Hagel warnt nach Brandanschlag vor „Antisemitismus ohne Juden“ +++ alle Entwicklungen im Liveblog
 - [22.12., 01:10] **USA unter Trump: US-Repräsentantenhaus stimmt für strengere Chip-Exportkontrollen** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [21.12., 22:28] **Barbara Klemm in China: Wie aus einem mittelalterlichen Land eine alles verschlingende Zukunftsmaschine wurde** — Ein neuer Band zeigt beeindruckende Aufnahmen der Fotografin Barbara Klemm aus China im Jahr 1985. Sie machen eine ganze Kultur begreifbar – und den Aufstieg des Landes zur globalen Führungsmacht.
 - [21.12., 22:09] **Vereinte Nationen: UN-Sicherheitsrat einigt sich auf Interimslösung** — Catherine Pollard, eine Diplomatin aus Guyana, soll kommissarische UN-Generalsekretärin werden. Um einen dauerhaften Nachfolger Guterres’ wird in New York derweil weiter gerungen.
@@ -78,18 +85,16 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [21.12., 20:11] **Gilberto Teodoro Jr.: Der Minister, der auf offener Bühne China trotzte** — Der philippinische Verteidigungsminister konterte auf einem Sicherheitsforum Chinas Ansprüche im Südchinesischen Meer. Peking macht er schwere Vorwürfe.
 - [21.12., 20:08] **Hörbuch „Löwe“: Nicht endende Enttäuschung, nie erlahmende Liebe** — Zum Heulen schön: Mit „Löwe“ hat Sonya Walger ein Buch über die Liebe einer Tochter zu ihrem Vater geschrieben – einem Mann, dem tausend Dinge wichtiger sind als sein Kind. Nun ist das Hörbuch erschienen.
 - [21.12., 20:03] **Rhein-Main-Liveblog: Krank vom Mittagessen: Schule in Bad Camberg wieder geöffnet** — Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.
-- [21.12., 19:38] **Mühlhausen: Drei Personen an Schule in Thüringen verletzt – 17-Jähriger festgenommen** — Kurz vor den Weihnachtsferien sind zwei Schüler und ein Vater eines Schülers an einer Schule in Thüringen verletzt worden. Die Hintergründe sind noch unklar. Gegen einen 17-Jährigen wird ermittelt.
-- [21.12., 19:06] **Neue Parteispitze: Die Realitätsverweigerung der SPD** — Ob zur Rente mit 63 oder zu den hohen Arbeitskosten: Wer den Menschen nur erzählt, was sie hören wollen, schadet dem Land.
-- [21.12., 19:05] **Koalitionsklima: CDU: Ohne Arbeitsmarktreform keine schärfere Reichensteuer** — Der designierte SPD-Vorsitzende Hubertus Heil bremst die Erwartungen, was die Arbeitsmarktreform betrifft. Die CDU bekräftigt im Gegenzug ihre Steuerblockade.
-- [21.12., 19:04] **ARD-Chef Florian Hager: Der Mann, der den Rundfunk reformieren möchte** — Florian Hager ist bis Ende des Jahres Vorsitzender der ARD. Außerdem ist er Intendant des Hessischen Rundfunks. An beiden Stellen hat er bei den Öffentlich-rechtlichen für Bewegung gesorgt.
-- [21.12., 18:53] **Regen an den Feiertagen: Weiße Weihnacht bleibt wieder nur ein Traum** — Alle Jahre wieder dieselbe Frage: Wird es weiße Weihnachten geben? Und wie so oft lautet die Antwort: Nein. Anders als im Vorjahr wird das Fest meteorologisch eine recht triste Angelegenheit.
-- [21.12., 18:50] **Schiffbau: Reederei MSC könnte bei Meyer Werft einsteigen** — Monatelang wurde verhandelt, nun steht ein Milliardengeschäft über den Bau neuer Luxusliner bei der Meyer Werft – was der Auftrag für die Beschäftigten und die Standort-Auslastung bedeutet.
-- [21.12., 18:45] **Wirtshaus in Wiesbaden: Neues Leben auf der Burg Sonnenberg** — Der Gastronom Günter Gollner wird im Mai nächsten Jahres ein Wirtshaus an seiner alten Wirkungsstätte im Wiesbadener Stadtteil Sonnenberg eröffnen. Dafür will er einen fast siebenstelligen Betrag investieren.
 
 ## Spiegel
 
-- [22.12., 05:30] **Fitness: Warum Ihre Knochen ein anderes Training brauchen als Ihr Herz** — Schon ab 30 nimmt die Knochenmasse ab, Brüche können die Folge sein. Eine australische Forscherin erklärt, wie Sie sich davor schützen – und warum Hüpfen hilft.
+- [22.12., 06:34] **Ein Blick in den Kalender von Top-Beraterin Christina Ellringmann** — Sie fing als Beraterin an, heute ist Christina Ellringmann Managing Partner bei der Unternehmensberatung Bain. Hier erzählt sie, warum sie gerade Nachwuchskräften von KI abrät und wie lange die Arbeitstage wirklich sind.
+- [22.12., 06:10] **Renten-System: Was die Abweichung vom Konzept der Rentenkommission kostet** — Union und SPD wollen in entscheidenden Punkten vom Konzept der Rentenkommission abweichen. Nun haben Mitglieder des Gremiums die Pläne durchgerechnet – und schlagen Alarm: »Das Rentenpaket steht auf der Kippe«.
+- [22.12., 06:04] **Friedrich Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbot ab** — Im Streit über die Prüfung eines AfD-Verbotsantrags legt sich Friedrich Merz mit der großen Mehrheit der Ministerpräsidenten der Länder an. Ihren Vorschlag blockt er ab – mit einer formalen Begründung.
+- [22.12., 05:57] **»Dungeon Crawler Carl«: Ist dieses Buch das perfekte Weihnachtsgeschenk für Männer?** — Der amerikanische Autor Matt Dinniman hat mit »Dungeon Crawler Carl« einen Roman geschrieben, der wie ein Videospiel funktioniert. Klingt komisch? Bringt aber Jungs endlich wieder zum Lesen.
+- [22.12., 05:40] **News: Gadi Eisenkot bei Donald Trump, Catherine Pollard soll Uno kommissarisch führen, Peta im Streit mit Frank Zander** — Israels neuer Premier reist zum Antrittsbesuch in die USA. Die Uno bekommt eine kommissarische Leitung. Und Tierschützer kritisieren Frank Zanders Weihnachtsessen für Obdachlose. Das ist die Lage am Dienstagmorgen.
 - [22.12., 05:30] **Fitness: Was Ihre Griffkraft über ein langes Leben verrät** — Der Kardiologe Darryl Leong erklärt, warum die Hand Hinweise darauf geben kann, wie hoch das eigene Sterberisiko ist. In Videos zeigt die Fitnesstrainerin Svenja Kinder, wie Sie Ihren Griff am besten trainieren.
+- [22.12., 05:30] **Fitness: Warum Ihre Knochen ein anderes Training brauchen als Ihr Herz** — Schon ab 30 nimmt die Knochenmasse ab, Brüche können die Folge sein. Eine australische Forscherin erklärt, wie Sie sich davor schützen – und warum Hüpfen hilft.
 - [22.12., 04:52] **Richard Portnow ist tot: »Sopranos«-Star mit 79 Jahren gestorben** — Mal wurde er als Gangster besetzt, mal als Polizist – oder eben als Rechtsanwalt: In letzterer Rolle brachte es Richard Portnow in »The Sopranos« zu Berühmtheit. Nun ist der Schauspieler unerwartet verstorben.
 - [22.12., 03:43] **Darts: Martin Schindler rechnet mit Onlinehassern ab** — Im Wettkampf bewahrt er kühlen Kopf. Doch abseits der Bühne lässt Martin Schindler die Emotionen raus. Ziel seiner Wut sind Verfasser von Hassnachrichten im Netz. Der Dartsportler: »Ich kann gar nicht genug fluchen.«
 - [22.12., 03:27] **US-Kongress verbietet Wetten auf Todesfälle und Kriege** — Sollen makabre Wetten auf Kriege und Todesfälle in den USA weiterhin möglich sein? Der Kongress ist dagegen und hat ein entsprechendes Gesetz beschlossen. Nun fehlt noch die Unterschrift von Donald Trump.
@@ -103,34 +108,29 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [21.12., 21:57] **Mühlhausen: Vater überwältigt Messerangreifer - »Held des Jahres«** — Ein 17-Jähriger sticht an einer Schule auf Menschen ein, ein Vater hält ihn auf: Dafür gibt es in Mühlhausen Lob vom Oberbürgermeister. Die Ermittler berichten von einer weiteren Festnahme.
 - [21.12., 20:58] **AfD in Sachsen-Anhalt: Ulrich Siegmund bekommt keinen Besuch von den Sternsingern** — Die Heiligen Drei Könige werden in diesem Jahr nicht bei der Magdeburger Staatskanzlei klingeln. Das Bistum hat den Besuch abgesagt: Völkischer Nationalismus und Christentum seien nicht vereinbar.
 - [21.12., 20:57] **E-Autos: EU und Großbritannien wenden Zölle erneut ab** — Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.
-- [21.12., 20:56] **AfD-Verbot: Alexander Dobrindt bewegt sich doch** — Blockiert der Innenminister die Prüfung eines AfD-Verbots, obwohl ein Dutzend Bundesländer und die SPD dafür sind? Der Eindruck entstand zuletzt. Aber er ist falsch.
-- [21.12., 20:56] **Diskriminierung bei der Jobsuche: Was das neue Gesetz gegen Scheinbewerber wirklich bewirkt** — Wer sich nur bewirbt, um für die Absage Geld zu kassieren, soll leer ausgehen. Das schreibt der Bundestag nun ins Gleichbehandlungsgesetz. Und lässt eine entscheidende Lücke bestehen, sagt Arbeitsrechtler Michael Fuhlrott.
 - [21.12., 20:56] **Israel: Wie Benjamin Netanyahu eine Generation radikalisierter Regierungsgegner prägte** — Offiziell mahnt Benjamin Netanyahu zu Gewaltverzicht, doch seine Anhänger sind verantwortlich für Ausschreitungen. Der Ex-Premier hat eine ganze Generation geprägt – die in der neuen Regierung nun ein Unrechtsregime sieht.
+- [21.12., 20:56] **Diskriminierung bei der Jobsuche: Was das neue Gesetz gegen Scheinbewerber wirklich bewirkt** — Wer sich nur bewirbt, um für die Absage Geld zu kassieren, soll leer ausgehen. Das schreibt der Bundestag nun ins Gleichbehandlungsgesetz. Und lässt eine entscheidende Lücke bestehen, sagt Arbeitsrechtler Michael Fuhlrott.
+- [21.12., 20:56] **AfD-Verbot: Alexander Dobrindt bewegt sich doch** — Blockiert der Innenminister die Prüfung eines AfD-Verbots, obwohl ein Dutzend Bundesländer und die SPD dafür sind? Der Eindruck entstand zuletzt. Aber er ist falsch.
 - [21.12., 19:11] **Christina Block: Warum Ermittler Tonaufnahmen der »Zeit« nicht beschlagnahmen durften** — Im Entführungsfall Block nimmt eine Journalistin Interviews auf. Dann werden die Dateien beschlagnahmt. Nun hat das Hamburger Oberlandesgericht entschieden: Das Vorgehen der Justiz war rechtswidrig. Die Hintergründe.
 - [21.12., 19:00] **Alkopopsteuer: Aperol und Eierlikör bleiben von neuer Abgabe verschont** — Durch die Änderung der Alkopopsteuer hatten Branchenvertreter befürchtet, dass einige Produkte künftig doppelt besteuert werden. Nun gibt das Finanzministerium Entwarnung – unter anderem für Aperitifs.
-- [21.12., 18:44] **Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren** — Schon länger kämpft der Airport mit großen Problemen, seit Anfang Dezember ruht der zivile Flugbetrieb in Rostock-Laage. Nun ist der Flughafen insolvent – hat dies aber offenbar nicht selbst angemeldet.
-- [21.12., 18:37] **Rheinland-Pfalz: Verfassungsgericht kippt Ausschluss von AfD-Abgeordnetem** — Im September schloss die AfD-Landtagsfraktion in Rheinland-Pfalz Benjamin Haupt aus. Nun hat das Verfassungsgericht des Landes die Entscheidung aufgehoben. Die Begründung ist eine Klatsche für die Partei.
-- [21.12., 18:30] **AfD: Was wird jetzt aus der neuen Prüf-AG?** — Die Mehrheit der Bundesländer will eine Arbeitsgruppe, die ein AfD-Verbotsverfahren prüft. Innenminister Dobrindt hält davon wenig und setzt auf ein Richtergremium. Die wichtigsten Fragen und Antworten zu der Debatte.
-- [21.12., 18:24] **Meyer Werft: Milliardendeal mit MSC Cruises komplett** — Vier neue Kreuzfahrtschiffe sollen in der angeschlagenen Meyer Werft entstehen. Womöglich steigt Vertragspartner MSC bald auch als Eigentümer ein.
-- [21.12., 18:07] **Deutsche Bahn: Strecke Berlin–Hamburg nach Großbrand wieder freigegeben** — Auf der Pendlerstrecke zwischen Berlin und Hamburg war der Bahnverkehr für mehrere Stunden unterbrochen: Eine Lagerhalle am Bahnhof von Neustadt (Dosse) hat Feuer gefangen. Mittlerweile ist die Strecke wieder frei.
 
 ## Zeit
 
+- [22.12., 06:32] **»Trump-Konten«: Musk und SpaceX übertragen Millionen Kindern je zwei SpaceX-Aktien** — Mehr als 70 Millionen »Trump-Konten« hat die US-Regierung für Kinder eingerichtet. Elon Musk selbst spendete dafür je eine SpaceX-Aktie, die andere kommt vom Konzern.
+- [22.12., 06:30] **Russische Benzinimporte: Verhindert ausgerechnet Europa eine Treibstoffkrise in Russland?** — Weil die Ukraine Raffinerien in Russland zerstört, muss das Land jetzt Benzin importieren. Handelsdaten zeigen, dass dieses auch aus der EU kommen könnte.
+- [22.12., 06:30] **Schwere chronische Erkrankung: ME/CFS nach Corona: Die 16-jährige Marlene hat neue Hoffnung**
+- [22.12., 06:19] **Hängepartie um Amt: Krise der UN? Was eine Generalsekretärin auf Zeit bedeutet**
+- [22.12., 06:19] **Wetter: Nass und mild vor Weihnachten - Böen an der Küste**
+- [22.12., 06:11] **Vollsperrung auf der A4: Dieselspur nach Unfall: A4 Richtung Frankfurt gesperrt**
+- [22.12., 06:05] **Veraltete Vorsorgeverträge: So nutzen Sie das AV-Depot mit Riester, Rürup und Co.** — Viele alte Vorsorgeverträge bringen kaum Rendite. Doch manche sind echte Schätze. Zusammen mit einer Expertin klären wir, welche ihr behalten solltet – und welche nicht.
+- [22.12., 06:02] **Fußball-Bundesliga: 1:8 als Wendepunkt? Das sagt Schalkes Sportchef**
+- [22.12., 06:01] **Unfälle: 30-Jähriger stirbt bei Unfall auf B 431**
+- [22.12., 06:00] **Pferdekauf: Der verschwundene Hund und das verschwiegene Pferd** — Ein verschwiegenes Pferd, ein Hund auf der Flucht, Katzen mit Unterhalt. Amtsrichter Thomas Melzer zeigt, wie viel Gefühl in Tierstreits steckt.
+- [22.12., 06:00] **Häusliche Gewalt: Häusliche Gewalt: Warum die Gefahr an Feiertagen steigt** — Weihnachten steht bevor. Doch mit den Feiertagen nimmt auch familiäre Gewalt zu. Woran liegt das, und wie können sich Betroffene schützen? Und: Todesurteile im Iran
+- [22.12., 06:00] **Astronomisches Phänomen: An Heiligabend ist ein «Supermond» am Himmel zu sehen**
+- [22.12., 06:00] **Weihnachtsfest: Zwei Enkel und zwei Hunde dabei: Weihnachten bei Woidkes**
+- [22.12., 05:56] **Israels neuer Regierungschef: Gadi Eisenkot sieht Iran als Hauptthema bei US-Antrittsbesuch** — Der neue israelische Ministerpräsident ist für ein Treffen mit US-Präsident Donald Trump in die USA geflogen. Israel hofft auf Unterstützung für eine neue Iran-Offensive.
 - [22.12., 05:36] **Thomas Ostermeier: »Sei weniger verbissen«** — Der Theatermacher Thomas Ostermeier verrät, was er gerne früher in seinem Leben gewusst hätte. Zum Beispiel, dass man sich für seine Herkunft nicht schämen muss.
-- [22.12., 05:35] **Inklusion in der Schule: Auf welche Schule gehen denn Ihre Kinder?** — Weil die AfD Kinder mit Behinderung aus dem regulären Schulsystem verbannen will, sind plötzlich alle anderen für die Inklusion. Bisschen scheinheilig.
-- [22.12., 05:35] **Altersvorsorgedepot: Wie der Staat die Sparer warten lässt** — Die Finanzindustrie wirbt ausgiebig für das Altersvorsorgedepot. Das für Sparer wichtigste Produkt aber fehlt bislang. Woran es hängt – und wie Sie damit umgehen können.
-- [22.12., 05:30] **Wohnen: Mieten steigen 2027 weiter, Käufer haben mehr Spielraum**
-- [22.12., 05:30] **Freizeit: Regelrechter «Glücksmoment» - Winterbaden liegt im Trend**
-- [22.12., 05:30] **Entwicklung der Parteien: CDU und SPD verlieren weiter Mitglieder - Unmut über Berlin**
-- [22.12., 05:30] **Rock'n'Roll-Legende: Wie Peter Kraus über Handy-Filmer bei seinen Konzerten denkt**
-- [22.12., 05:30] **Regionales Brauchtum: Tradition der Rauhnächte in der Lüneburger Heide**
-- [22.12., 05:30] **Gefahren an der Küste: 15 Jahre tödlicher Abbruch - Steilküste bleibt gefährlich**
-- [22.12., 05:12] **AfD-Verbot: Merz ist gegen Bund-Länder-Gruppe zur Prüfung eines AfD-Verbots** — Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen. Friedrich Merz spricht sich dagegen aus. Es werde so einen Arbeitskreis nicht geben, sagte der Bundeskanzler.
-- [22.12., 05:06] **Kennenlernen in Florida: Trump trifft erstmals Eisenkot - darum dürfte es gehen**
-- [22.12., 05:00] **Gefahrenabwehr: Islamistischer Gefährder eingesperrt - wie geht es weiter?**
-- [22.12., 04:33] **Irankrieg: Irak wirft USA nach Angriff auf Auto Verletzung des Völkerrechts vor** — Mehreren Berichten zufolge haben die USA tödliche Angriffe auf iranische Ziele im Irak ausgeführt. Der Iran beschießt eine US-Basis in Kuwait. Das Liveblog
-- [22.12., 03:27] **Vereinte Nationen: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin** — Die Suche nach einer Nachfolge für António Guterres bleibt schwierig. Nun soll die Diplomatin Catherine Pollard die Vereinten Nationen zwei Monate kommissarisch führen.
-- [22.12., 02:22] **Mieten: Mietkosten haben sich einer Studie zufolge stabilisiert** — Haushalte gaben 2024 im Schnitt weniger für Miete aus als elf Jahre zuvor. Wer umziehen muss, findet dennoch weniger bezahlbaren Wohnraum, heißt es in einer IfW-Studie.
 
 ## NZZ
 
@@ -153,7 +153,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## BBC World
 
-- [22.12., 04:36] **Thousands without power in northwest US as winter storm threatens Christmas travel** — More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
+- [22.12., 04:36] **Hundreds of thousands lose power in US as winter storm threatens Christmas travel** — More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
 - [22.12., 02:35] **US Congress passes AI chip export restrictions in wake of Nvidia scandal** — The European Commission criticised the bill saying it runs counter to shared goals of "ensuring economic security".
 - [22.12., 00:06] **Hydropower project threatens one of India's richest biodiversity hotspots** — A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
 - [22.12., 00:02] **Why Canada is asking citizens to keep cash on hand** — New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.
