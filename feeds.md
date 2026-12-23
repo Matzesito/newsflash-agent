@@ -1,11 +1,12 @@
 # Feed-Schnappschuss
 
-Erstellt: 23.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 23.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 22 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [23.12., 05:50] **US-Schauspieler und Regisseur Clint Eastwood ist tot**
 - [23.12., 05:30] **Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft** — Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.
 - [23.12., 05:06] **Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben** — Der Schauspieler und Oscar-prämierte Filmemacher Clint Eastwood ist im Alter von 96 Jahren gestorben. Dies bestätigte Familiensprecherin Susie Arons. In einer Erklärung hieß es, der Schauspieler sei auf seiner Ranch in Carmel, Kalifornien, …
 - [23.12., 05:01] **tagesschau in 100 Sekunden**
@@ -17,7 +18,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [22.12., 23:31] **Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots**
 - [22.12., 21:55] **SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen** — Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.
 - [22.12., 20:48] **UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres**
-- [22.12., 20:44] **Diplomatin Catherine Pollard wird interimsmäßig Generalsekretärin der Vereinten Nationen**
 - [22.12., 20:41] **Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg**
 - [22.12., 20:33] **Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt** — Ein verurteilter Ex-JA-Landeschef aus NRW führt das Büro des neuen AfD-Justizministers in Sachsen-Anhalt. Das Ministerium verweist auf gesetzliche Vorgaben.
 - [22.12., 20:17] **tagesschau**
@@ -34,38 +34,43 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [23.12., 03:54] **Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben** — Der Schauspieler und Oscar-prämierte Filmemacher Clint Eastwood ist im Alter von 96 Jahren gestorben.
-- [23.12., 03:54] **Deutschland - Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft** — Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet.
-- [23.12., 03:54] **Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran** — US-Präsident Trump und Israels neuer Ministerpräsident Eisenkot wollen derzeit nicht erneut gegen den Iran militärisch vorgehen.
-- [23.12., 03:54] **Ukrainekrieg - Russland greift mit Raketen Kiew an** — Eine Nacht vor der angekündigten Waffenruhe im Ukraine-Krieg hat das russische Militär die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen.
-- [23.12., 03:54] **Straßenverkehr - Tesla darf hochautomatisiertes Fahrassistenzsystem installieren** — In Deutschland dürfen bald Tesla-Autos mit einem hochautomatisierten Assistenzsystem fahren.
-- [23.12., 03:54] **USA - Präsident Trump ernennt Jarrod Agen zu neuem Kommunikationsdirektor** — US-Präsident Trump hat den Leiter des Nationalen Energierats, Jarrod Agen, zu seinem neuen Kommunikationsdirektor ernannt.
-- [23.12., 03:54] **Raumfahrt - SpaceX fängt bei "Starship"-Testflug beide Raketenstufen erfolgreich auf** — Dem US-Raumfahrtunternehmen "SpaceX" ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt.
-- [23.12., 03:54] **Verteidigung gegen Russland - Ukraine erwartet Flugabwehr-Munition aus den USA und erhält Geld von der EU** — Die Ukraine erwartet in Kürze von den USA eine neue Lieferung wichtiger Munition für die Flugabwehr. Das teilte der ⁠ukrainische Präsident Selenskyj nach einem Telefonat mit US-Präsident Trump mit. Zuletzt hatte die US-Regierung …
-- [23.12., 03:54] **Ukrainekrieg - Russland attackiert Saporischschja und Kiew** — Russland hat am Abend wieder die Ukraine aus der Luft angegriffen.
-- [23.12., 03:54] **Baltikum - Litauen schränkt Immobilienkauf für Russen und Belarussen weiter ein** — Litauen verbietet allen Russen und Belarussen den Erwerb von Immobilien in der Nähe von strategisch wichtigen Standorten und militärischer Einrichtungen.
-- [23.12., 03:54] **Italien - Abgeordnetenkammer stimmt Haushalt für 2027 zu** — In Italien hat die Abgeordnetenkammer dem umstrittenen Haushalt für 2027 zugestimmt.
-- [23.12., 03:54] **Explosion im Hafen von Beirut - Mehr als 50 ehemalige Amtsträger wegen Mordes angeklagt** — Rund sechs Jahre nach der Explosion im Hafen von Beirut mit mehr als 200 Toten werden rund 50 ehemalige Amtsträger wegen Mordes angeklagt.
-- [23.12., 03:54] **Karibik - US-Militär hält Manöver nahe Kuba ab** — Das US-Militär hält in der Karibik nahe Kuba See- und Landungsübungen ab.
-- [23.12., 03:54] **Verteidigung - 78 Prozent der befragten 18-Jährigen haben kein Interesse an Wehrdienst** — Rund 78 Prozent der 18-jährigen Deutschen zeigen laut einer Umfrage kein Interesse an einem Wehrdienst in der Bundeswehr.
-- [23.12., 03:54] **Sachsen - Landtag in Dresden beschließt Doppelhaushalt für 2027/2028 - CDU-Politiker verlässt Fraktion** — Der Landtag in Sachsen hat mit den Stimmen von CDU, SPD, Grünen und Linken einen Doppelhaushalt für die Jahre 2027 und 2028 beschlossen.
-- [23.12., 03:54] **USA - Senat: Demokraten laden Verteidigungsminister Hegseth für Januar vor** — Der US-Senat in Washington hat Verteidigungsminister Hegseth für den 12. Januar zu einer Anhörung zum Iran-Krieg geladen.
-- [23.12., 03:54] **UNO - Palästinensergebiete benötigen im kommenden Jahr zehn Prozent mehr Spenden** — Besetzte Palästinensergebiete wie der Gazastreifen benötigen nach Einschätzung der Vereinten Nationen im kommenden Jahr deutlich mehr finanzielle Unterstützung.
-- [23.12., 03:54] **Prüfung eines Verbotsverfahrens - Warken: Umgang mit AfD wird mit Ländern besprochen** — Kanzleramtschefin ​Warken hat Gespräche des Bundes mit den Ländern über den Umgang mit der AfD in Aussicht gestellt. Sie gehe davon aus, dass eine einvernehmliche Lösung gefunden werden könne, betonte Warken.
-- [23.12., 03:54] **Jemen - Huthis melden mindestens 17 Tote bei Angriff auf Lager bei Sanaa** — Im Jemen sind nach Angaben der Huthi-Rebellen bei einem Angriff auf ein Flüchtlingslager am Rande der Hauptstadt Sanaa mindestens 17 Menschen getötet worden.
-- [23.12., 03:54] **Mittlerer Osten - Jemen: EU verurteilt Belagerung der Stadt Taiz - eine Million Menschen eingeschlossen** — Die Europäische Union hat sich besorgt über die humanitäre Lage im Jemen geäußert.
-- [23.12., 03:54] **Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt** — Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.
-- [23.12., 03:54] **Argentinien - Gericht verhängt langjährige Haftstrafen gegen Behandlungsteam von Diego Maradona** — Im Prozess um die Verantwortung für den Tod des argentinischen Fußball-Idols Diego Maradona sind die drei Hauptangeklagten zu Haftstrafen verurteilt worden.
-- [23.12., 03:54] **Wetter - Bewölkt mit etwas Regen, 3 bis 9 Grad** — Das Wetter: Am Tag bewölkt, gebietsweise leichter Regen, nur selten sonnig. 3 bis 9 Grad. Morgen, an Heiligabend, verbreitet bedeckt, teils Schauer. Höchstwerte 5 bis 12 Grad.
+- [23.12., 06:01] **Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben** — Der Schauspieler und Oscar-prämierte Filmemacher Clint Eastwood ist im Alter von 96 Jahren gestorben.
+- [23.12., 06:01] **Deutschland - Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft** — Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet.
+- [23.12., 06:01] **Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran** — US-Präsident Trump und Israels neuer Ministerpräsident Eisenkot wollen derzeit nicht erneut gegen den Iran militärisch vorgehen.
+- [23.12., 06:01] **Ukrainekrieg - Russland greift mit Raketen Kiew an** — Eine Nacht vor der angekündigten Waffenruhe im Ukraine-Krieg hat das russische Militär die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen.
+- [23.12., 06:01] **Straßenverkehr - Tesla darf hochautomatisiertes Fahrassistenzsystem installieren** — In Deutschland dürfen bald Tesla-Autos mit einem hochautomatisierten Assistenzsystem fahren.
+- [23.12., 06:01] **USA - Präsident Trump ernennt Jarrod Agen zu neuem Kommunikationsdirektor** — US-Präsident Trump hat den Leiter des Nationalen Energierats, Jarrod Agen, zu seinem neuen Kommunikationsdirektor ernannt.
+- [23.12., 06:01] **Raumfahrt - SpaceX fängt bei "Starship"-Testflug beide Raketenstufen erfolgreich auf** — Dem US-Raumfahrtunternehmen "SpaceX" ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt.
+- [23.12., 06:01] **Verteidigung gegen Russland - Ukraine erwartet Flugabwehr-Munition aus den USA und erhält Geld von der EU** — Die Ukraine erwartet in Kürze von den USA eine neue Lieferung wichtiger Munition für die Flugabwehr. Das teilte der ⁠ukrainische Präsident Selenskyj nach einem Telefonat mit US-Präsident Trump mit. Zuletzt hatte die US-Regierung …
+- [23.12., 06:01] **Baltikum - Litauen schränkt Immobilienkauf für Russen und Belarussen weiter ein** — Litauen verbietet allen Russen und Belarussen den Erwerb von Immobilien in der Nähe von strategisch wichtigen Standorten und militärischer Einrichtungen.
+- [23.12., 06:01] **Italien - Abgeordnetenkammer stimmt Haushalt für 2027 zu** — In Italien hat die Abgeordnetenkammer dem umstrittenen Haushalt für 2027 zugestimmt.
+- [23.12., 06:01] **Explosion im Hafen von Beirut - Mehr als 50 ehemalige Amtsträger wegen Mordes angeklagt** — Rund sechs Jahre nach der Explosion im Hafen von Beirut mit mehr als 200 Toten werden rund 50 ehemalige Amtsträger wegen Mordes angeklagt.
+- [23.12., 06:01] **Karibik - US-Militär hält Manöver nahe Kuba ab** — Das US-Militär hält in der Karibik nahe Kuba See- und Landungsübungen ab.
+- [23.12., 06:01] **Verteidigung - 78 Prozent der befragten 18-Jährigen haben kein Interesse an Wehrdienst** — Rund 78 Prozent der 18-jährigen Deutschen zeigen laut einer Umfrage kein Interesse an einem Wehrdienst in der Bundeswehr.
+- [23.12., 06:01] **Sachsen - Landtag in Dresden beschließt Doppelhaushalt für 2027/2028 - CDU-Politiker verlässt Fraktion** — Der Landtag in Sachsen hat mit den Stimmen von CDU, SPD, Grünen und Linken einen Doppelhaushalt für die Jahre 2027 und 2028 beschlossen.
+- [23.12., 06:01] **USA - Senat: Demokraten laden Verteidigungsminister Hegseth für Januar vor** — Der US-Senat in Washington hat Verteidigungsminister Hegseth für den 12. Januar zu einer Anhörung zum Iran-Krieg geladen.
+- [23.12., 06:01] **UNO - Palästinensergebiete benötigen im kommenden Jahr zehn Prozent mehr Spenden** — Besetzte Palästinensergebiete wie der Gazastreifen benötigen nach Einschätzung der Vereinten Nationen im kommenden Jahr deutlich mehr finanzielle Unterstützung.
+- [23.12., 06:01] **Prüfung eines Verbotsverfahrens - Warken: Umgang mit AfD wird mit Ländern besprochen** — Kanzleramtschefin ​Warken hat Gespräche des Bundes mit den Ländern über den Umgang mit der AfD in Aussicht gestellt. Sie gehe davon aus, dass eine einvernehmliche Lösung gefunden werden könne, betonte Warken.
+- [23.12., 06:01] **Jemen - Huthis melden mindestens 17 Tote bei Angriff auf Lager bei Sanaa** — Im Jemen sind nach Angaben der Huthi-Rebellen bei einem Angriff auf ein Flüchtlingslager am Rande der Hauptstadt Sanaa mindestens 17 Menschen getötet worden.
+- [23.12., 06:01] **Mittlerer Osten - Jemen: EU verurteilt Belagerung der Stadt Taiz - eine Million Menschen eingeschlossen** — Die Europäische Union hat sich besorgt über die humanitäre Lage im Jemen geäußert.
+- [23.12., 06:01] **Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt** — Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.
+- [23.12., 06:01] **Argentinien - Gericht verhängt langjährige Haftstrafen gegen Behandlungsteam von Diego Maradona** — Im Prozess um die Verantwortung für den Tod des argentinischen Fußball-Idols Diego Maradona sind die drei Hauptangeklagten zu Haftstrafen verurteilt worden.
+- [23.12., 06:01] **Wetter - Bewölkt mit etwas Regen, 3 bis 9 Grad** — Das Wetter: Am Tag bewölkt, gebietsweise leichter Regen, nur selten sonnig. 3 bis 9 Grad. Morgen, an Heiligabend, verbreitet bedeckt, teils Schauer. Höchstwerte 5 bis 12 Grad.
 
 ## FAZ
 
-- [23.12., 05:33] **F.A.Z. Frühdenker: Wie politisch wird Steinmeiers letzte Weihnachtsansprache?** — Die Vereinten Nationen wollen noch vor den Feiertagen ihre wichtigste Personalie klären. Frank-Walter Steinmeier hält seine letzte Weihnachtsansprache als Bundespräsident. Und die abenteuerliche Geschichte vom Zauberlehrling Harry Potter …
-- [23.12., 05:30] **Sternekoch Nelson Müller: „Teile der Bevölkerung verlernen, klassisch zu kochen“** — Es gibt mehr edle Restaurants, im Supermarkt werden mehr Fertiggerichte angeboten – kein Widerspruch, sagt Sternekoch Nelson Müller. Ein Gespräch über die Lage in Gastronomie und Sterneküche sowie über das richtige Essen zu Weihnachten.
+- [23.12., 06:30] **100. Geburtstag: Ein Leben in Haltung** — 20 Jahre lang hat sich die Sozialdemokratin Grete von Loesch im Frankfurter Römer für Frauen und sozial Schwache eingesetzt. An diesem Mittwoch wird die ehemalige Stadtverordnete 100 Jahre alt.
+- [23.12., 06:29] **Hollywood-Legende tot: Schwarzenegger: Clint Eastwood war mein „Idol und Kumpel“** — Für den jungen Arnold Schwarzenegger war Clint Eastwood ein Idol. Später sei er sein Kumpel, Freund und Lehrer geworden, schreibt der „Terminator“-Star in einem emotionalen Tribut.
+- [23.12., 06:17] **Bundesverfassungsgericht: Kommunen scheitern mit Klagen gegen Pflegekosten** — Pflegende Angehörige wurden 2020 vom Bund entlastet. Sieben Kommunen zogen daraufhin wegen erheblicher Zusatzausgaben vor das Bundesverfassungsgericht – ohne Erfolg.
+- [23.12., 06:15] **Frankfurt: Mehr Behandlungsplätze in der Psychosomatik für Kinder** — Das Clementine Kinderhospital in Frankfurt will von 2029 an einen Neubau für die Psychosomatik errichten. Das Land Hessen übernimmt den Großteil der Kosten.
+- [23.12., 06:11] **Erstes Fest nach dem Tod: Wieso nicht Weihnachten, als würden die Eltern noch leben?** — Der Vater ist tot, das Elternhaus leer geräumt, und mit ihm scheint das Weihnachtsfest heimatlos geworden zu sein. Wie feiert man, wenn der vertraute Ort und die Hauptfigur zum ersten Mal fehlen?
+- [23.12., 06:10] **Liveblog Nahost: USA-Militär beschießt Schiff wegen Verstoßes gegen Blockade iranischer Häfen** — Israels Armee tötet 16-jährigen Palästinenser nach Sprengsatzwurf +++ Huthi: Mindestens 17 Tote durch Angriff auf Lager für bedürftige Familien +++ Bundesregierung: Netanjahu muss das Wahlergebnis akzeptieren +++ alle Entwicklungen im …
+- [23.12., 06:06] **Oscar-Preisträger: Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben** — Das Alter konnte ihn nicht bremsen. Noch mit über 90 Jahren drehte Clint Eastwood Filme. Nun ist der ikonische Westernheld, Drama-Regisseur und Oscar-Preisträger mit 96 Jahren gestorben.
+- [23.12., 05:52] **F.A.Z. Frühdenker: Wie politisch wird Steinmeiers letzte Weihnachtsansprache?** — Die Vereinten Nationen wollen vor den Feiertagen ihre wichtigste Personalie klären. Steinmeier hält seine letzte Weihnachtsansprache als Bundespräsident. Und die Geschichte von Harry Potter gibt es jetzt auch als TV-Serie. Der F.A.Z. …
+- [23.12., 05:30] **Sternekoch Müller: „Teile der Bevölkerung verlernen, klassisch zu kochen“** — Es gibt mehr edle Restaurants, im Supermarkt werden mehr Fertiggerichte angeboten – kein Widerspruch, sagt Sternekoch Nelson Müller. Ein Gespräch über die Lage in Gastronomie und Sterneküche sowie über das richtige Essen zu Weihnachten.
 - [23.12., 04:00] **Gauck über Merz: „Der Wille zu führen ist erkennbar, das Vermögen bislang nicht“** — Der frühere Bundespräsident sieht die erste AfD-Regierung „nicht als Katastrophe“. Beim Kanzler vermisst er die Führungsqualitäten von Gerhard Schröder.
 - [23.12., 03:46] **Solidarität: Hilfsorganisationen danken Deutschland für anhaltend hohe Spendenbereitschaft** — Die Solidarität der Deutschen sei bemerkenswert und in wirtschaftlich schwierigen Zeiten alles andere als selbstverständlich, loben die Vorsitzenden mehrerer großer Hilfswerke.
-- [23.12., 03:03] **Oscar-Preisträger: Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben** — Das Alter konnte ihn nicht bremsen. Noch mit über 90 Jahren drehte Clint Eastwood Filme. Nun ist der ikonische Westernheld, Drama-Regisseur und Oscar-Preisträger mit 96 Jahren gestorben.
-- [23.12., 01:37] **Eisenkot bei Trump: Der Beginn einer wunderbaren Freundschaft?** — Beim Treffen Trumps mit Eisenkot ging es um ein erstes Kennenlernen. Können beide schaffen, was mit Netanjahu nicht gelang: einen Ausweg aus dem Schlamassel finden?
+- [23.12., 01:37] **Eisenkot bei Trump: Der Beginn einer wunderbaren Freundschaft?** — Beim Treffen zwischen Donald Trump mit Gadi Eisenkot ging es um ein erstes Kennenlernen. Können beide schaffen, was mit Netanjahu nicht gelang?
 - [22.12., 23:11] **Liveblog Ukrainekrieg: Vor Waffenruhe: Russische Armee greift Kiew mit ballistischen Raketen an** — Weite Teile von Kiew ohne Strom +++ Russland schickt Merz angebliche Belege für „Neonazismus“ in der Ukraine +++ Selenskyj ernennt neue Botschafter in den USA und Großbritannien +++ alle Neuigkeiten im Liveblog
 - [22.12., 22:20] **Ski alpin: Emma Aicher stürmt in Courchevel noch auf Platz vier** — Mit einer starken Aufholjagd im zweiten Durchgang fährt Aicher beim Nacht-Slalom auf den vierten Platz. Lena Dürr fällt im Finale zurück, erreicht als Achte aber ihr bestes Saisonergebnis.
 - [22.12., 22:16] **Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein** — SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.
@@ -79,20 +84,17 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [22.12., 19:44] **„Trump Accounts“: Musk spendet Aktien für Trump-Konten** — Der reichste Mensch der Welt macht ein Versprechen wahr und verschenkt Aktien an amerikanische Kinder. Davon kann er sich einige Vorteile erhoffen.
 - [22.12., 19:39] **Spendenbereitschaft: Wer spendet in Deutschland wie viel?** — Kinder, Kranke und behinderte Menschen bekamen im laufenden Jahr weniger Spenden, andere Projekte dagegen mehr. Vom DIW kommt dazu die Frage, ob die steuerliche Absetzbarkeit für Wohlhabende reduziert werden sollte.
 - [22.12., 19:38] **USA unter Trump: Demokraten laden US-Verteidigungsminister zu Iran-Anhörung vor** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
-- [22.12., 19:28] **Walerij Saluschnyj: Selenskyjs Konkurrent will zurück nach Kiew** — Dem früheren Armeechef Saluschnyj werden politische Ambitionen in Kiew nachgesagt. Nun tritt er als Botschafter in London zurück.
-- [22.12., 19:27] **Boomer-Mode: Wie, Sie tragen echt noch Sneaker?** — Lange Zeit war der Sneaker der Schuh schlechthin, bequem und überall akzeptiert. Seine beste Eigenschaft ist jetzt sein Schicksal: Er wird beliebig. Wohin soll das führen?
-- [22.12., 19:22] **Umgang mit der AfD: Der Kanzler spricht ein Machtwort** — Der Kanzler sagt, eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots werde es nicht geben. Gibt es noch Spielraum für eine Einigung mit den Ministerpräsidenten?
-- [22.12., 19:21] **80 Jahre Peiker: Mikrofonhersteller Peiker strebt auf den Militärmarkt** — Carina Peiker führt das Familienunternehmen Peiker in vierter Generation. Ihr Urgroßvater hat es 1946 in Bad Homburg gegründet – mit einer Kristallzucht für Mikrofone. Bis heute geht es um Kommunikation.
-- [22.12., 19:09] **Merz Zu Remigration: Den Streit mit der AfD aufzunehmen, ist gelebter Verfassungsschutz** — Der Kanzler liegt mit dem Begriff „ethnische Säuberung“ daneben. Aber es ist richtig, die Folgen einer in Aussicht gestellten menschenfeindlichen Politik drastisch an die Wand zu malen.
-- [22.12., 18:56] **Singulus: Wie Musk einer deutschen Aktie zu einem Kursplus von 3300 Prozent verhalf** — Elon Musks SpaceX bestellt bei Singulus Solarzellen, gibt Kredite und könnte bald Aktionär werden. Wohl keine deutsche Aktie ist besser gelaufen.
 
 ## Spiegel
 
+- [23.12., 06:13] **Tesla: Hamburg will 100 Robotaxis auf die Straßen lassen** — Tesla könnte seinen Robotaxidienst bald in Europa anbieten: Der Konzern lotet nach SPIEGEL-Informationen einen Start in Hamburg aus. Die Hansestadt lockt weitere Betreiber und möchte München den Rang ablaufen.
+- [23.12., 06:13] **»Liebe braucht keine Ferien«: Ist dieser Film der beste Weihnachtsfilm aller Zeiten?** — Jedes Jahr werden zig Weihnachtsfilme produziert, aber kaum einer kann mit »Liebe braucht keine Ferien« mithalten. Die RomCom von 2006 ist auch bei Zuschauern beliebt, die damals noch nicht allein ins Kino durften.
+- [23.12., 06:02] **News: Sicherheitslücken bei Anthropic, Feuerpause in der Ukraine, Jobverlust in der Autoindustrie** — Eine Studie enthüllt eklatante Sicherheitslücken bei Anthropic. In der Ukraine beginnt eine Feuerpause. In der Autoindustrie sind über 40.000 Jobs verloren gegangen. Das ist die Lage am Mittwochmorgen.
 - [23.12., 05:30] **Geldanlage: Aktien, Anleihen, Bitcoin – was aus 10.000 Euro wurde** — 2026 war ein schlechtes Börsenjahr? Für deutsche Anleger nicht unbedingt, wenn sie auf die richtigen ETFs gesetzt haben.
 - [23.12., 05:30] **Kirchensteuer: Mit diesen Ausnahmen reduzieren Sie Ihre Steuerlast** — 1000 Euro Kirchensteuer und nur einmal im Jahr in den Weihnachtsgottesdienst? Solange Sie Mitglied sind, kommen Sie um Ihre Beiträge nicht herum. Es gibt aber Wege, die Steuerlast zu drücken.
 - [23.12., 04:57] **Clint Eastwood ist tot: Der glorreiche Halunke – Bilder einer Legende** — Als harter Cowboy und Cop wurde Clint Eastwood berühmt, als Regisseur mit vielschichtigen Filmen prägte er das Kino. Mit dem Tod des Hollywoodstars verliert die US-Filmwelt eine Ikone. Die Bilder seiner Karriere.
 - [23.12., 04:51] **Ein Kino ohne Clint Eastwood ist möglich – aber hat es noch einen Sinn?** — Clint Eastwood war einer der größten Schauspieler und Regisseure Hollywoods. Nun ist er im Alter von 96 Jahren gestorben. Erinnerungen an ein Treffen mit einem Mann, der seinesgleichen suchte.
-- [23.12., 03:12] **Clint Eastwood im Alter von 96 Jahren gestorben** — Der US-Regisseur und Schauspieler Clint Eastwood ist tot. Der mehrfache Oscarpreisträger starb am Dienstag im Alter von 96 Jahren, wie US-Medien unter Berufung auf eine Sprecherin der Familie berichten.
+- [23.12., 03:12] **Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben** — Der US-Regisseur und Schauspieler Clint Eastwood ist tot. Der mehrfache Oscarpreisträger starb am Dienstag im Alter von 96 Jahren, wie US-Medien unter Berufung auf eine Sprecherin der Familie berichten.
 - [23.12., 02:18] **Ballistische Raketen tauchen Kyjiw in Finsternis** — Etwa 15 Einschläge wurden am späten Abend in Kyjiw gemeldet, mehrere Stadtteile waren ohne Strom und Wasser. Kurz vor der ersten Waffenruhe startete auch die Ukraine Angriffe – Flughäfen in Moskau mussten ihren Betrieb einschränken.
 - [23.12., 00:34] **Erstmals beide Raketenstufen bei Starship-Test aufgefangen** — Elon Musk will den Mars erschließen. Jetzt absolvierte die Rakete Starship erneut einen Testflug – und zum ersten Mal konnten sowohl die Rakete als auch der Booster wieder aufgefangen werden.
 - [22.12., 23:11] **Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben** — Unter Berufung auf Sicherheitskreise berichtet die »New York Times«, dass Drohnen die Explosionskatastrophe in einer serbischen Sprengstofffabrik ausgelöst haben könnten. Dahinter soll ein russischer Geheimdienst stecken.
@@ -110,27 +112,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [22.12., 18:58] **Mühlhausen: 17-Jähriger in U-Haft nach Amoktat an Schule in Thüringen** — Ein Teenager stach an einer Schule in Thüringen auf Kinder ein, nun hat das Amtsgericht einen Haftbefehl erlassen. Eine zweite Beschuldigte ist aber auf freiem Fuß.
 - [22.12., 18:26] **Rechtsextremer Gewalttäter wird Büroleiter des Justizministers** — Felix Cassel fuhr einen Gegendemonstranten an, arbeitete für einen der radikalsten AfD-Bundestagsabgeordneten – und darf nun nach SPIEGEL-Informationen das Büro von Justizminister Bennet Brämer in Magdeburg leiten.
 - [22.12., 18:23] **Irische Olympionikin Alice Sharpe beklagt Diebstahl von Medaillen aus ihrem Auto** — »Es bricht mir das Herz«: Mit diesen Worten bittet die Radsportlerin Alice Sharpe in den sozialen Medien um Mithilfe. Ihr seien mehrere Medaillen aus ihrem Wagen gestohlen worden.
-- [22.12., 18:19] **BSI sieht Nachbesserungsbedarf bei »digitaler Brieftasche«** — Ab dem 2. Januar soll man sich per App sicher online ausweisen können. Kurz vor dem Start attestiert das BSI dem Projekt Schwächen. Für die Beteiligten dürften die Feiertage anstrengend werden.
-- [22.12., 17:53] **»The Legend of Zelda«-Kinofilm: Nintendo veröffentlicht ersten Trailer** — Seit Jahren warten »Zelda«-Fans auf die Verfilmung der Videospielreihe. Nun hebt Nintendo den Vorhang – und zeigt in einem ersten Trailer bekannte Orte und Gesichter aus Hyrule.
-- [22.12., 17:46] **Mathias Döpfner: Felix Banaszak verteidigt »Erbschleicher«-Kritik an Springer-Chef** — Der Grünenvorsitzende Felix Banaszak hat Springer-Chef Mathias Döpfner einen »Erbschleicher« genannt – und will trotz Anwaltspost dabei bleiben. Jetzt legt er sogar noch nach.
 
 ## Zeit
 
+- [23.12., 06:30] **Tierschicksale: Wal, Wolf und Kormoran: Die Tiere des Jahres im Norden**
+- [23.12., 06:30] **Leben in der Antarktis: «Unbeschreiblich»: Luca Giere überwintert in der Antarktis**
+- [23.12., 06:27] **Wetter: Schmuddelwetter statt Schnee: Milde Weihnachten im Norden**
+- [23.12., 06:19] **Tiere: Wildschwein, Panda, Sittiche - Berlins Tiere des Jahres**
+- [23.12., 06:19] **Wetter an Weihnachten: Es wird nass - nur kurz Schnee in höheren Lagen**
+- [23.12., 06:16] **Hollywood-Ikonen: Schwarzenegger: Clint Eastwood war mein «Idol und Kumpel»**
+- [23.12., 06:15] **Modesünde?: Joe Laschet stört sich an Outdoor-Jacken im Alltag**
+- [23.12., 06:14] **Todesfall: Hollywood-Ikone Clint Eastwood ist tot**
+- [23.12., 06:11] **Hollywood: Oscarpreisträger Clint Eastwood ist tot** — Jahrzehntelang prägte Clint Eastwood Hollywood vor und hinter der Kamera. Noch im hohen Alter machte der US-Amerikaner Filme. Nun ist er mit 96 Jahren gestorben.
+- [23.12., 06:00] **Morbus Wilson: Eine Frage der Gnade** — Ein kranker Mann, ein verweigertes Medikament, ein Paar im Dealergeschäft. Amtsrichter Thomas Melzer erzählt, wie Not zu Verbrechen wird.
+- [23.12., 06:00] **Siedlergewalt im Westjordanland: Wie ein Priester im Westjordanland trotz Angriffen Weihnachten feiert** — Nach einem Brandanschlag von Siedlern ist eine Kirche schwer beschädigt. Wie wird dort trotzdem Weihnachten gefeiert? Und: Ist die Erkältungswelle schlimmer als sonst?
+- [23.12., 05:54] **USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran** — Der US-Präsident sprach mit Israels Ministerpräsident über den Iran. Militärisches Vorgehen sei derzeit unnötig, sagte Trump. Ein Kriegsende war jedoch kein Thema.
 - [23.12., 05:35] **Macht in der Familie: Die familiären Machtfallen – und wie man ihnen entkommt** — Weihnachten, das Fest der Liebe – und der Machtspiele. Da fühlen sich selbst souveräne Menschen, als wären sie wieder 9. Wie man gegen Familiendynamiken resilient wird.
-- [23.12., 05:31] **Brand in Ellwangen: Senior stirbt bei Feuer in Haus**
-- [23.12., 05:30] **Tiere: Wildschwein, Panda, Sittiche - Berlins Tiere des Jahres**
-- [23.12., 05:20] **USA und Israel: Trump trifft Eisenkot: Kein konkreter Plan für Iran-Angriffe**
 - [23.12., 05:12] **Soziale Medien: Vier von fünf Erwachsenen unterstützen Social-Media-Verbot für Kinder** — Eine Mehrheit hält ein Verbot sozialer Medien für Kinder unter 13 Jahren für sinnvoll. Jeder Dritte findet einer Studie zufolge auch Einschränkungen für Teenager richtig.
-- [23.12., 05:00] **Ukraine-Krieg: Wadephul: Moskau täuscht Verhandlungsbereitschaft nur vor**
-- [23.12., 05:00] **Krank an den Feiertagen: Was tun bei Krankheits- oder Notfällen an den Feiertagen?**
-- [23.12., 05:00] **Über die Feiertage: Wann die Schlösser an Weihnachten und Neujahr geöffnet sind**
-- [23.12., 05:00] **Königliches Weihnachten: Wie und wo die Royals Weihnachten verbringen**
-- [23.12., 05:00] **Begehrte Zweiräder: Mehr als 2,5 Millionen Euro Schaden durch E-Bike-Klau in MV**
 - [23.12., 04:41] **Krieg gegen die Ukraine: Selenskyj kündigt Austausch weiterer 700 Kriegsgefangener an** — Nach einem Telefonat mit Donald Trump hat Wolodymyr Selenskyj zwei gute Nachrichten. Der IWF billigt weitere Milliardenhilfen für die Ukraine. Das Liveblog
-- [23.12., 03:11] **Hollywood: Oscarpreisträger Clint Eastwood ist tot** — Jahrzehntelang prägte Clint Eastwood Hollywood vor und hinter der Kamera. Noch im hohen Alter machte der US-Amerikaner Filme. Nun ist er mit 96 Jahren gestorben.
-- [23.12., 02:36] **USA und Israel: Trump und Eisenkot haben keinen »unmittelbaren Plan« für Iran** — In Florida sprach der US-Präsident mit Israels Ministerpräsident über die Lage im Nahen Osten. Militärisches Vorgehen gegen den Iran sei derzeit nicht nötig, sagte Trump.
-- [23.12., 00:48] **Deutsche Bahn: Wie zuverlässig ist die Deutsche Bahn derzeit auf Ihrer Strecke?** — Die Bahn saniert ihr Schienennetz – mit Folgen. Die ZEIT zeigt Ihnen aktuell berechnete Verspätungsdaten. So können Sie Ihre Reisezeit besser einschätzen.
-- [23.12., 00:26] **Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein** — Mit dem Einfangen beider Stufen einer Starship-Rakete verzeichnet SpaceX einen Meilenstein. Die Rakete landete planmäßig am Weltraumstützpunkt in Texas.
 
 ## NZZ
 
@@ -148,22 +147,27 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [23.12., 05:30] **«All in» – der Schweizer Boxer Angelo Peña sucht sein Glück in Amerika** — Der Berner dominikanischer Herkunft will in den USA Boxweltmeister werden. Was ihm dort geboten wird, fehlt in der Schweiz.
 - [23.12., 05:30] **«Warum nehmen Sie nicht einmal eine Frau?» – 1971 erteilen zwei Mädchen der BBC eine Lektion in Gleichberechtigung. Heute geht das Interview viral** — Zwei Schülerinnen verblüfften einst einen erfahrenen Journalisten. 55 Jahre später machen britische Medien die jungen Feministinnen von damals wieder ausfindig.
 - [23.12., 05:30] **Russland rehabilitiert seine Schlächter** — Unter Putin findet in Russland eine Neubewertung der sowjetischen Vergangenheit statt. Bei der Erinnerung an den Diktator Stalin oder den Geheimdienstchef Dserschinski stehen nicht ihre Verbrechen im Vordergrund, sondern ihr Beitrag zum …
-- [23.12., 05:30] **Ein Leben auf Tour, eine Familie im Krieg** — Nach Monaten in der Ferne kehrt der Tennisstar Marta Kostjuk in die Ukraine zurück, während der internationale Sport Russland wieder seine Türen öffnet.
+- [23.12., 05:30] **Marta Kostjuk: Ein Leben auf Tour, eine Familie im Krieg** — Nach Monaten in der Ferne kehrt der Tennisstar in die Ukraine zurück, während der internationale Sport Russland wieder seine Türen öffnet.
 - [23.12., 05:30] **Er glaubte, die Welt gehe bald unter, wurde hingerichtet und veränderte die Geschichte: Wer war Jesus von Nazareth?** — Hinterlassen hat er nichts. Fast alles, was man über ihn weiss, stammt von Menschen, die ihn verehrten. Doch in der Überlieferung zeigt sich der Wanderprediger aus Galiläa als Mensch, der unbequemer war als der Erlöser der Andachtsbilder.
 
 ## BBC World
 
+- [23.12., 04:54] **Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire** — In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
+- [23.12., 04:03] **'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic** — The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.
+- [23.12., 03:16] **No immediate plan for further military action in Iran, says Trump after Eisenkot meeting** — In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+- [23.12., 02:18] **India-Bangladesh tensions simmer as Hasina signals bid to return** — The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 - [23.12., 02:08] **Trump confirms deal to sell historic property near White House to his library foundation** — Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+- [23.12., 01:36] **An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?** — The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+- [23.12., 01:24] **Surrogacy ban in Georgia leaves couples racing to save their embryos** — As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+- [23.12., 01:23] **Somalia's national airline is back, but for how long can it stay airborne?** — Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.
+- [23.12., 00:17] **Inside Trump's $25m deal to buy American Red Cross building** — The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
 - [22.12., 23:17] **New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda** — Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-- [22.12., 22:32] **Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire** — The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 - [22.12., 21:13] **SpaceX makes historic double catch of Starship rocket** — The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
 - [22.12., 21:04] **What we know about Ukraine's new ballistic missile** — President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 - [22.12., 19:05] **Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill** — The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.
-- [22.12., 18:58] **Six members of Maradona's medical team guilty of contributing to his death** — Maradona died while recovering at home from brain surgery to remove a blood clot.
 - [22.12., 18:38] **Nigeria shuts border crossings after influx of Arabs expelled from Niger** — Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.
 - [22.12., 18:11] **Houthis and Yemen government trade blame after strike kills 17** — The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.
 - [22.12., 17:41] **Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss** — Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
-- [22.12., 15:38] **China and EU criticise US move to restrict AI chip exports** — Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.
 - [22.12., 13:57] **Serbia blast death toll rises to 20 as Russia continues to deny involvement** — Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
 - [22.12., 13:47] **Iran blames US for deadly drone strike in Iraq** — The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.
 - [22.12., 13:25] **Hydropower project threatens one of India's richest biodiversity hotspots** — A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
@@ -173,11 +177,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [22.12., 08:35] **Inside the fight to stop Ebola spreading in DR Congo** — Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
 - [22.12., 07:00] **'They want to traumatise a generation': Iranians tell of escalating torture and executions** — Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 - [22.12., 03:55] **US passes bill to ban prediction market bets on death and war** — Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
-- [22.12., 01:34] **'I outgrew Canada': Some Africans are moving back home - but it's not always easy** — While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.
-- [22.12., 00:02] **Why Canada is asking citizens to keep cash on hand** — New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.
-- [21.12., 23:13] **SpaceX successfully catches booster after Starship rocket launch** — The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
-- [21.12., 19:35] **Ukrainians in 'tormented city' see life upended by Russian strikes** — Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
-- [21.12., 18:38] **Beirut port blast judge issues new arrest warrants for former senior officials** — Thirty people, including a former prime minister, have already been summoned to appear before a judge.
 
 ## Guardian World
 
