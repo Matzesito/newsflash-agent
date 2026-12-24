@@ -1,14 +1,14 @@
 # Feed-Schnappschuss
 
-Erstellt: 24.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 24.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [24.12., 06:26] **Außenhandel: USA und China verlängern Pause im Zollstreit** — Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.
 - [24.12., 05:05] **Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt** — Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Vom 1. Januar an hat sie das Amt zwei Monate lang inne.
 - [24.12., 05:04] **tagesschau in 100 Sekunden**
-- [24.12., 01:57] **USA kündigen weitere Pause im Handelsstreit mit China an** — Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.
 - [24.12., 00:01] **"Gegenmittel zu Hass und Wut" - Steinmeier ermutigt zur Dankbarkeit** — Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - "ganz gleich, wer regiert".
 - [23.12., 23:53] **tagesthemen**
 - [23.12., 23:49] **Bilanz des Einzelhandels zum diesjährigen Weihnachtsgeschäft**
@@ -34,23 +34,23 @@ Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [24.12., 05:15] **Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement** — Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.
-- [24.12., 05:15] **Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten** — Zwischen Russland und der Ukraine ist die erste von drei Waffenruhen in Kraft getreten. Die zweitägige Feuerpause über Weihnachten wurde von den USA vermittelt.
-- [24.12., 05:15] **Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände** — Die nordrhein-westfälische Landesregierung führt nach Presseinformationen Gespräche mit Rüstungskonzernen über mögliche Ansiedlungen.
-- [24.12., 05:15] **Chefin der Wirtschaftsweisen - Schnitzer für schärfere Pflegereform: "Haus-Verkauf ist zumutbar"** — Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, fordert eine deutliche Verschärfung der Pflegereform.
-- [24.12., 05:15] **Außenhandel - USA und China verlängern offenbar Frist im Zollstreit** — Die USA und China haben sich in ihrem Zollkonflikt offenbar auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.
-- [24.12., 05:15] **Naturkatastrophe - Schlammlawine in Peru: Zahl der Toten steigt auf 54** — Nach der Schlammlawine in den peruanischen Anden ist die Zahl der Toten auf 54 gestiegen.
-- [24.12., 05:15] **Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt** — Die UNO-Vollversammlung hat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin bestätigt.
-- [24.12., 05:15] **Innenministerium - Polen begrüßt Lockerung deutscher Grenzkontrollen ab Januar** — Die polnische Regierung hat die Ankündigung des Bundesinnenministeriums begrüßt, Grenzkontrollen im neuen Jahr flexibler zu gestalten.
-- [24.12., 05:15] **Sachsen-Anhalt - CDU-Politiker Stahlknecht bekräftigt: offen für gemeinsame Anträge mit AfD** — Der Vorsitzende der CDU-Grundsatzkommission in Sachsen-Anhalt, Stahlknecht, hat seine Position bekräftigt, dass seine Partei Anträge der AfD im Landtag bei inhaltlicher Übereinstimmung mittragen sollte. Er frage sich, warum sich die CDU …
-- [24.12., 05:15] **Cyberattacke - Finanzdienstleister Paycenter von Hackerangriff betroffen** — Der auf Kunden mit wenig Geld sowie Asylbewerber spezialisierte Finanzdienstleister Paycenter ist Opfer eines Hackerangriffs geworden.
-- [24.12., 05:15] **Rüstung - Nach zerstörter Sprengstoff-Fabrik in Serbien: Polnisches Unternehmen Nitro-Chem kann TNT-Produktion nicht steigern** — Nach der Zerstörung einer Fabrik für militärischen Sprengstoff in Serbien bleibt die Versorgungslage für die europäische Rüstungsindustrie schwierig.
-- [24.12., 05:15] **Karibik - Spannungen zwischen USA und Kuba: UNO-Generalsekretär Guterres appelliert an beide Seiten, den Konflikt friedlich zu lösen** — Angesichts zunehmender Spannungen zwischen den USA und Kuba hat UNO-Generalsekretär Guterres beide Seiten dazu aufgerufen, den Konflikt friedlich zu lösen.
-- [24.12., 05:15] **Südamerika - Polizei in Brasilien ermittelt zu mutmaßlichen geplanten Angriffen auf Amtseinführung von Präsident Lula** — In Brasilien wird wegen mutmaßlich geplanter Angriffe auf die bevorstehende Amtseinführung von Präsident Lula ermittelt.
-- [24.12., 05:15] **Afghanistan - Konflikt mit Pakistan verschärft sich** — Der Konflikt zwischen Afghanistan und Pakistan verschärft sich wieder.
-- [24.12., 05:15] **Bericht - Russischer Staat erzielt weniger Öl- und Gaseinnahmen trotz gestiegener Energiepreise** — Der russische Staat hat in diesem Jahr offenbar trotz der gestiegenen Energiepreise weniger Einnahmen aus dem Öl- und Gasgeschäft erzielt.
-- [24.12., 05:15] **Nachrichtenprogramm - ARD-Sender Tagesschau24 eingestellt** — Um Mitternacht ist der ARD-Fernsehsender Tagesschau24 eingestellt worden.
-- [24.12., 05:15] **Wetter - An Heiligabend bedeckt mit Schauern, 4 bis 12 Grad** — Das Wetter: Heute, an Heiligabend, verbreitet bedeckt und regnerisch, in den Alpen Schneefall. Im Norden und Nordosten auch trockene Abschnitte. 4 bis 12 Grad, mit den niedrigsten Werten im östlichen Bergland. Morgen, am ersten …
+- [24.12., 06:11] **Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement** — Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.
+- [24.12., 06:11] **Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten** — Zwischen Russland und der Ukraine ist die erste von drei Waffenruhen in Kraft getreten. Die zweitägige Feuerpause über Weihnachten wurde von den USA vermittelt. Kiew und Moskau warnten einander vor Verstößen der Waffenruhe.
+- [24.12., 06:11] **Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände** — Die nordrhein-westfälische Landesregierung führt nach Presseinformationen Gespräche mit Rüstungskonzernen über mögliche Ansiedlungen.
+- [24.12., 06:11] **Chefin der Wirtschaftsweisen - Schnitzer für schärfere Pflegereform: "Haus-Verkauf ist zumutbar"** — Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, fordert eine deutliche Verschärfung der Pflegereform.
+- [24.12., 06:11] **Außenhandel - USA und China verlängern offenbar Frist im Zollstreit** — Die USA und China haben sich in ihrem Zollkonflikt offenbar auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.
+- [24.12., 06:11] **Naturkatastrophe - Schlammlawine in Peru: Zahl der Toten steigt auf 54** — Nach der Schlammlawine in den peruanischen Anden ist die Zahl der Toten auf 54 gestiegen.
+- [24.12., 06:11] **Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt** — Die UNO-Vollversammlung hat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin bestätigt.
+- [24.12., 06:11] **Innenministerium - Polen begrüßt Lockerung deutscher Grenzkontrollen ab Januar** — Die polnische Regierung hat die Ankündigung des Bundesinnenministeriums begrüßt, Grenzkontrollen im neuen Jahr flexibler zu gestalten.
+- [24.12., 06:11] **Sachsen-Anhalt - CDU-Politiker Stahlknecht bekräftigt: offen für gemeinsame Anträge mit AfD** — Der Vorsitzende der CDU-Grundsatzkommission in Sachsen-Anhalt, Stahlknecht, hat seine Position bekräftigt, dass seine Partei Anträge der AfD im Landtag bei inhaltlicher Übereinstimmung mittragen sollte. Er frage sich, warum sich die CDU …
+- [24.12., 06:11] **Cyberattacke - Finanzdienstleister Paycenter von Hackerangriff betroffen** — Der auf Kunden mit wenig Geld sowie Asylbewerber spezialisierte Finanzdienstleister Paycenter ist Opfer eines Hackerangriffs geworden.
+- [24.12., 06:11] **Rüstung - Nach zerstörter Sprengstoff-Fabrik in Serbien: Polnisches Unternehmen Nitro-Chem kann TNT-Produktion nicht steigern** — Nach der Zerstörung einer Fabrik für militärischen Sprengstoff in Serbien bleibt die Versorgungslage für die europäische Rüstungsindustrie schwierig.
+- [24.12., 06:11] **Karibik - Spannungen zwischen USA und Kuba: UNO-Generalsekretär Guterres appelliert an beide Seiten, den Konflikt friedlich zu lösen** — Angesichts zunehmender Spannungen zwischen den USA und Kuba hat UNO-Generalsekretär Guterres beide Seiten dazu aufgerufen, den Konflikt friedlich zu lösen.
+- [24.12., 06:11] **Südamerika - Polizei in Brasilien ermittelt zu mutmaßlichen geplanten Angriffen auf Amtseinführung von Präsident Lula** — In Brasilien wird wegen mutmaßlich geplanter Angriffe auf die bevorstehende Amtseinführung von Präsident Lula ermittelt.
+- [24.12., 06:11] **Afghanistan - Konflikt mit Pakistan verschärft sich** — Der Konflikt zwischen Afghanistan und Pakistan verschärft sich wieder.
+- [24.12., 06:11] **Bericht - Russischer Staat erzielt weniger Öl- und Gaseinnahmen trotz gestiegener Energiepreise** — Der russische Staat hat in diesem Jahr offenbar trotz der gestiegenen Energiepreise weniger Einnahmen aus dem Öl- und Gasgeschäft erzielt.
+- [24.12., 06:11] **Nachrichtenprogramm - ARD-Sender Tagesschau24 eingestellt** — Um Mitternacht ist der ARD-Fernsehsender Tagesschau24 eingestellt worden.
+- [24.12., 06:11] **Wetter - An Heiligabend bedeckt mit Schauern, 4 bis 12 Grad** — Das Wetter: Heute, an Heiligabend, verbreitet bedeckt und regnerisch, in den Alpen Schneefall. Im Norden und Nordosten auch trockene Abschnitte. 4 bis 12 Grad, mit den niedrigsten Werten im östlichen Bergland. Morgen, am ersten …
 
 ## FAZ
 
@@ -110,24 +110,25 @@ Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Zeit
 
-- [24.12., 05:31] **Anlegen für Kinder: Wie Sie für Ihre Kinder ein Vermögen aufbauen** — Wer ein Geldpolster für den Nachwuchs ansparen will, kommt an der Börse nicht vorbei. Und: an der Frühstartrente des Staats. Welche Strategien Eltern kennen sollten.
-- [24.12., 05:30] **Brücken bauen: Over troubled water** — Ja, es klingt naiv, wenn man in diesen aufgeheizten Zeiten nach etwas Verbindendem sucht. Wie soll das denn aussehen? Lehrreich ist auch ein Blick in die Psychotherapie.
-- [24.12., 05:30] **Geschichte: Fast 500 Jahre altes Gemälde als Publikumsmagnet in Bäckerei**
-- [24.12., 05:30] **Nach dem Fest: Diese Weihnachtsmärkte haben nach Weihnachten noch geöffnet**
-- [24.12., 05:30] **Deutlich mehr Fälle in MV: Kraftstoffdiebstahl: Zahl der Fälle mehr als verdoppelt**
-- [24.12., 05:28] **SUV-Boom in Deutschland: Mehr als eine Million neue SUV sind 2026 auf die Straßen gekommen** — Allein im November wurden laut Kraftfahrt-Bundesamt fast 100.000 mehr SUVs in Deutschland zugelassen als im Vormonat. Das liegt auch am Trend zur Elektromobilität.
-- [24.12., 05:21] **Fußball: «Nicht tatenlos zusehen»: Maschmeyer hilft Drittligist**
-- [24.12., 05:15] **Gewerkschaftsbund: DGB fordert mehr Wirtschaftsimpulse von Schwarz-Grün**
-- [24.12., 05:00] **Athener Riviera: Mini-Dubai am Meer? Athens Mega-Projekt kostet Milliarden**
-- [24.12., 05:00] **Legalisierung: 145 Cannabis-Anbauvereinigungen in NRW genehmigt**
-- [24.12., 05:00] **Ungewöhnliche Notrufe: Känguru entwischt, Pizza fliegt: kuriose Einsätze im Norden**
-- [24.12., 04:44] **Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit** — US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.
-- [24.12., 04:38] **Ukrainekrieg: Drohnenangriff trifft Büro vom Internationalen Roten Kreuz in Kyjiw** — Das Gebäude des IKRK in Kyjiw hat nach einem russischen Angriff Feuer gefangen. Die Ukraine nennt den Vorfall »zynisch«. Auch Frankreich und Kanada kritisieren Russland.
-- [24.12., 04:08] **Überschwemmung in Bolivien: Armee rettet Bergleute aus überfluteter Goldmine in Bolivien** — Soldaten in Bolivien haben 26 Bergleute lebend gerettet, die nach heftigen Regenfällen in einer Mine eingeschlossen waren. Ein weiterer Minenarbeiter ist tot.
-- [24.12., 02:53] **UN-Generalsekretärin: Catherine Pollard wird erste Frau an der Spitze der Vereinten Nationen** — Die UN-Vollversammlung hat Catherine Pollard für zwei Monate zur Übergangsleiterin ernannt. Wer UN-Generalsekretär António Guterres dauerhaft nachfolgt, bleibt offen.
+- [24.12., 06:18] **Gedicht von Mascha Kaléko: Nina Kunzendorf spricht »So um Dezember«** — »Weißt du noch?« Mascha Kalékos »So um Dezember« erzählt von Schnee, Marzipan und Tee mit Rum. Nina Kunzendorf hat es für uns vorgetragen.
+- [24.12., 06:15] **Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate**
+- [24.12., 06:15] **Krieg in der Ukraine: SpaceX hebt Tempobegrenzung von Starlink in der Ukraine teilweise auf** — SpaceX hat erstmals zugegeben, die Geschwindigkeit von Starlink in der Ukraine gedrosselt zu haben. Teilweise sei das nun aufgehoben, teilte das Unternehmen mit.
+- [24.12., 06:06] **Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA**
+- [24.12., 06:05] **US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick** — Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast
+- [24.12., 06:05] **Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit** — US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.
+- [24.12., 06:02] **Eishockey: DEL: Kölner Haie trennen sich von Trainer Berglund**
+- [24.12., 06:00] **Weihnachtsmarkt: Wenn die Feiertage entgleisen** — Geburtstag im Ferienhaus, Kokain, Musikbox – dann eskaliert die Party. Dazu ein Glühwein, der auf dem Weihnachtsmarkt in einer Schlägerei endet.
+- [24.12., 06:00] **Zwischen den Jahren: Punsch und Pyramide: Wo Märkte noch nach Weihnachten locken**
+- [24.12., 06:00] **Schulen: Kultusminister ist für Handyverbot in allen Klassenstufen**
+- [24.12., 06:00] **Erste Bilanz 2026: Mehr als 3.100 Angriffe auf Bahn-Beschäftigte**
+- [24.12., 06:00] **Hochzeiten: So viele Brandenburger Paare heirateten 2025 im Winter**
+- [24.12., 06:00] **Eheschließungen: Berlin: 17 Prozent der Paare heirateten 2025 im Winter**
+- [24.12., 06:00] **Nachrichtenpodcast: Wie wir auf das Jahr 2026 zurückblicken** — US-Geopolitik, folgenreiche Wahlergebnisse, künstliche Intelligenz: Das »Was jetzt?«-Team hat sich zu den großen Themen des Jahres zur Plätzchen-Runde getroffen.
+- [24.12., 05:32] **Brandanschlag in Taybeh: Fest der Gnade** — Anfang Dezember setzten israelische Siedler eine Kirche im Westjordanland in Brand. Wie feiern die Christen in Taybeh nun diese Weihnacht?
 
 ## NZZ
 
+- [24.12., 06:00] **PODCAST «NZZ WEEKEND» - «Jesus war kein Asket und auch nicht asexuell», sagt Eve-Marie Becker** — Wer war Jesus wirklich? Die Theologin Eve-Marie Becker hat in jahrelanger Arbeit herausgefunden, was man über den «Menschensohn» wissen kann. Hier erzählt sie, wie er aussah, was seine Faszination ausmachte – und ob er etwas mit Maria …
 - [24.12., 05:35] **KOMMENTAR - Mut braucht keine grossen Gesten: Die Ohnmacht angesichts der Weltlage ist berechtigt. Als Ausrede taugt sie nicht** — Kriege, Krisen und nichts, was man dagegen tun könnte: Hilflosigkeit ist zum Grundgefühl der Gegenwart geworden. Doch wir sind nicht zur Untätigkeit verdammt. Auch davon erzählt die Weihnachtsgeschichte.
 - [24.12., 05:30] **DER ANDERE BLICK - Ein Hoch auf die Zumutung der Verwandtschaft** — Das Bundesamt für Migration und Flüchtlinge gibt den Deutschen Ratschläge für die Unterhaltung beim Weihnachtsessen. Aber was wäre eigentlich so schlimm daran, wenn man sich am Familientisch über Politik ordentlich stritte?
 - [24.12., 05:30] **KOMMENTAR - Krieg in der Ukraine: ein Gemetzel mit Hunderttausenden Toten – über die Opferzahlen wird zu wenig geredet** — Die europäische Debatte über den Ukraine-Krieg konzentriert sich primär auf die russische Gefahr. Die menschlichen Opfer auf beiden Seiten treten dabei zu sehr in den Hintergrund.
@@ -143,14 +144,13 @@ Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [24.12., 05:30] **Abt Urban Federer über Polarisierung: «Wir Christen müssen die Würde des Einzelnen herausstreichen»** — Der bekannteste Mönch der Schweiz erklärt im Gespräch, warum Glühweinstände und Beichtstühle im Wallfahrtsort Einsiedeln zusammenpassen und worum es an Weihnachten tatsächlich geht.
 - [24.12., 05:30] **Happy End in Wienacht: Das Christkind schreibt wieder** — Im Ausserrhoder Weiler Wienacht-Tobel kommen jedes Jahr Tausende Briefe ans Christkind an – und werden beantwortet. Fast wäre das Brauchtum eingeschlafen. Doch das Team Christkind rettet den Weihnachtszauber.
 - [24.12., 05:30] **«Sie werden dich nicht erwischen», schreibt Tom. Für 11 000 Franken hilft er Ukrainern, aus dem Land zu fliehen** — Zehntausende Ukrainer setzen sich illegal ins Ausland ab, um dem Wehrdienst zu entgehen. Manche versuchen es auf eigene Faust. Andere bezahlen viel Geld an Schlepper. Beides ist gefährlich.
-- [24.12., 05:30] **Handwerk, Hightech und Gottvertrauen: wie Läderach aus der Glarner Provinz ein globales Schokoladen-Imperium aufbaut** — Ein Brüdertrio arbeitet an der nächsten Schweizer Weltmarke. Fast wöchentlich eröffnet es irgendwo auf der Welt eine neue Filiale. Wenn da bloss die Wunden der Vergangenheit nicht wären.
 
 ## BBC World
 
+- [24.12., 05:50] **US and China agree to extend trade truce by six months** — The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 - [24.12., 04:38] **Peru landslide death toll jumps as rescue efforts continue** — Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.
 - [24.12., 04:20] **South Korea's 'divorce of the century' closes as court confirms $700m settlement** — The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
 - [24.12., 02:46] **Severe weather sweeps across US on busiest travel day before Christmas** — Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
-- [24.12., 01:39] **US and China agree to extend trade truce by six months** — The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 - [24.12., 00:54] **Musk's SpaceX says it restricted Starlink in Ukraine over drone use** — In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 - [24.12., 00:00] **Fried chicken, strawberry cake and a date: Christmas, Japanese style** — Japan has its version of Christmas - with lights, cake and, often, a date
 - [24.12., 00:00] **Why Sheikh Hasina's vow to return is dividing Bangladesh** — What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
