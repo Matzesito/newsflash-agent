@@ -1,8 +1,8 @@
 # Feed-Schnappschuss
 
-Erstellt: 25.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 25.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 15 · BBC World: 24 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 22 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 15 · BBC World: 24 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
@@ -34,32 +34,33 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [25.12., 05:22] **Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten** — Trotz der zweitägigen Waffenruhe hat es in der Ukraine in der Nacht vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten, darunter Mykolajiw, Teile von Dnipropetrowsk, Charkiw und …
-- [25.12., 05:22] **Weihnachten - Millionen Christen feiern weltweit Heiligabend** — Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an. …
-- [25.12., 05:22] **Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten** — In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.
-- [25.12., 05:22] **Koalition - Hessens Ministerpräsident Rhein fordert bessere Kommunikation von Union und SPD** — Hessens Ministerpräsident Rhein sieht bei der Kommunikation der Bundesregierung Nachbesserungsbedarf.
-- [25.12., 05:22] **Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen** — Die Bundesagentur für Arbeit hält Zuwanderung in Sachsen-Anhalt und Thüringen weiter für unverzichtbar.
-- [25.12., 05:22] **Handelspolitik - KfW-Chefvolkswirt Schumacher fordert mehr Härte gegenüber China** — Der Chefvolkswirt der staatlichen Förderbank KfW, Schumacher, fordert ‌im Handelskonflikt ⁠mit China ⁠ein härteres Vorgehen Europas.
-- [25.12., 05:22] **Warnung an Havanna - Trump erhöht Druck auf Kuba** — ​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus.
-- [25.12., 05:22] **Handel - Kritik aus der EU an neuem US-Agrargesetz** — Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht.
-- [25.12., 05:22] **El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt** — Die Zahl der Toten nach dem Erdrutsch in den peruanischen Anden ist auf 64 gestiegen.
-- [25.12., 05:22] **Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland** — Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.
-- [25.12., 05:22] **Wirtschaft - Trump will Exportkontrollgesetz unterschreiben** — US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.
-- [25.12., 05:22] **Spanien - König Felipe warnt in Weihnachtsansprache vor "Konfrontation und Spaltung"** — Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.
-- [25.12., 05:22] **Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken** — In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.
-- [25.12., 05:22] **Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS** — Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.
-- [25.12., 05:22] **Alpen - Zweithöchste Lawinengefahr für Teile Bayerns, Österreichs und Südtirol ausgerufen** — In den Alpen gilt erhöhte Lawinengefahr.
-- [25.12., 05:22] **Familienstreit, Einsamkeit, psychische Krise - Weihnachten ist für viele eine sehr schwere Zeit: Hilfsangebote erwarten großen Zulauf** — Einsamkeit oder Probleme mit der Familie beschäftigen viele Menschen rund um Weihnachten.
-- [25.12., 05:22] **Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement** — Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.
-- [25.12., 05:22] **Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen** — Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA auch an Heiligabend.
-- [25.12., 05:22] **Afrika - Libyens Hauptstadt-Flughafen nach über einem Jahrzehnt wiedereröffnet** — ​Der internationale Flughafen der libyschen Hauptstadt Tripolis ist nach mehr als einem Jahrzehnt ‌wieder für kommerzielle Flüge ⁠geöffnet worden.
-- [25.12., 05:22] **Stadtteil Mazza - Drei Tote bei Sprengstoff-Explosion in syrischer Hauptstadt Damaskus** — In der syrischen Hauptstadt Damaskus sind bei der Explosion eines Autos drei Menschen getötet worden.
-- [25.12., 05:22] **Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa** — Bei Überschwemmungen in der Demokratischen Republik ⁠Kongo sind mindestens 115 Menschen ums Leben gekommen.
-- [25.12., 05:22] **Belgien - Ungewöhnlich deutliche Worte: König Philippe fordert in Weihnachtsansprache Ende der Krise** — Belgiens König Philippe hat in seiner Weihnachtsansprache ein rasches Ende der politischen Krise im Land gefordert.
-- [25.12., 05:22] **Wetter - Bedeckt, teilweise Regen, 7 bis 13 Grad** — Das Wetter: Meist bedeckt mit leichtem Regen, später vermehrt trocken. In den Alpen in höheren Lagen Schnee. Höchsttemperaturen von 7 Grad im Südosten bis 13 Grad am Niederrhein.
+- [25.12., 06:30] **Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten** — Trotz der zweitägigen Waffenruhe hat es in der Ukraine in der Nacht vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten, darunter Mykolajiw, Teile von Dnipropetrowsk, Charkiw und …
+- [25.12., 06:30] **Weihnachten - Millionen Christen feiern weltweit Heiligabend** — Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnerten sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. Papst Leo XIV. rief zu Nächstenliebe auf. In Bethlehem im Westjordanland kam eine …
+- [25.12., 06:30] **Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten** — In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.
+- [25.12., 06:30] **Koalition - Hessens Ministerpräsident Rhein fordert bessere Kommunikation von Union und SPD** — Hessens Ministerpräsident Rhein sieht bei der Kommunikation der Bundesregierung Nachbesserungsbedarf. Der CDU-Politiker sagte der Deutschen Presse-Agentur, es müsse anders werden im Umgang miteinander, das gelinge anderen Koalitionen ja …
+- [25.12., 06:30] **Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen** — Die Bundesagentur für Arbeit hält Zuwanderung in Sachsen-Anhalt und Thüringen weiter für unverzichtbar. Die beiden Länder hätten die deutschlandweit größten demografischen Herausforderungen zu bewältigen, sagte der Vorsitzende der …
+- [25.12., 06:30] **Handelspolitik - KfW-Chefvolkswirt Schumacher fordert mehr Härte gegenüber China** — Der Chefvolkswirt der staatlichen Förderbank KfW, Schumacher, fordert ‌im Handelskonflikt ⁠mit China ⁠ein härteres Vorgehen Europas.
+- [25.12., 06:30] **Warnung an Havanna - Trump erhöht Druck auf Kuba** — ​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump lediglich, man werde …
+- [25.12., 06:30] **Handel - Kritik aus der EU an neuem US-Agrargesetz** — Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht. Das kurz vor Weihnachten von Präsident Trump unterzeichnete Agrargesetz enthält eine Bestimmung, mit der die …
+- [25.12., 06:30] **El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt** — Die Zahl der Toten nach dem Erdrutsch in den peruanischen Anden ist auf 64 gestiegen.
+- [25.12., 06:30] **Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland** — Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.
+- [25.12., 06:30] **Wirtschaft - Trump will Exportkontrollgesetz unterschreiben** — US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.
+- [25.12., 06:30] **Spanien - König Felipe warnt in Weihnachtsansprache vor "Konfrontation und Spaltung"** — Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.
+- [25.12., 06:30] **Tabakbranche - Macher von Marlboro und Camel wollen Gauloises-Hersteller übernehmen** — In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.
+- [25.12., 06:30] **Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS** — Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.
+- [25.12., 06:30] **Alpen - Zweithöchste Lawinengefahr für Teile Bayerns, Österreichs und Südtirol ausgerufen** — In den Alpen gilt erhöhte Lawinengefahr.
+- [25.12., 06:30] **Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement** — Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.
+- [25.12., 06:30] **Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen** — Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA auch an Heiligabend.
+- [25.12., 06:30] **Afrika - Libyens Hauptstadt-Flughafen nach über einem Jahrzehnt wiedereröffnet** — ​Der internationale Flughafen der libyschen Hauptstadt Tripolis ist nach mehr als einem Jahrzehnt ‌wieder für kommerzielle Flüge ⁠geöffnet worden.
+- [25.12., 06:30] **Stadtteil Mazza - Drei Tote bei Sprengstoff-Explosion in syrischer Hauptstadt Damaskus** — In der syrischen Hauptstadt Damaskus sind bei der Explosion eines Autos drei Menschen getötet worden.
+- [25.12., 06:30] **Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa** — Bei Überschwemmungen in der Demokratischen Republik ⁠Kongo sind mindestens 115 Menschen ums Leben gekommen.
+- [25.12., 06:30] **Belgien - Ungewöhnlich deutliche Worte: König Philippe fordert in Weihnachtsansprache Ende der Krise** — Belgiens König Philippe hat in seiner Weihnachtsansprache ein rasches Ende der politischen Krise im Land gefordert.
+- [25.12., 06:30] **Wetter - Bedeckt, teilweise Regen, 7 bis 13 Grad** — Das Wetter: Meist bedeckt mit leichtem Regen, später vermehrt trocken. In den Alpen in höheren Lagen Schnee. Höchsttemperaturen von 7 Grad im Südosten bis 13 Grad am Niederrhein.
 
 ## FAZ
 
+- [25.12., 05:56] **Liveblog Ukrainekrieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine** — Russland wirft Ukraine einzelne Verstöße gegen die Waffenruhe vor +++ Ukraine und Russland übergeben einander Gefallene +++ SpaceX gesteht Drosselung des ukrainischen Satelliteninternets ein +++ alle Neuigkeiten im Liveblog
+- [25.12., 05:45] **K[nstliche IntelligenZ: Sogar bei Notfällen: KI knickt bei Widerworten schnell ein** — Bekommt KI Kontra, ändert sie gern mal ihre Meinung: Dieses Muster lässt sich vielfach belegen – sogar, wenn es um Notfälle geht. Das kann gefährlich werden.
 - [25.12., 03:13] **Peru: Zahl der Toten nach Schlammlawine steigt auf 64** — Auch zwei Tage nach dem Abgang der verheerenden Schlammlawine in den peruanischen Anden suchen Rettungskräfte weiter nach Opfern. Dutzende werden noch vermisst.
 - [25.12., 03:04] **USA unter Trump: NBC: Trumps will in „kommenden Wochen“ über Militäreinsatz in Kuba entscheiden** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [25.12., 02:25] **Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten** — Schwere Unwetter verhageln vielen US-Amerikanern den Auftakt des Weihnachtsfests, vor allem an der Ostküste. Teils muss die Feuerwehr Menschen vor dem Hochwasser retten – oder ihre Haustiere.
@@ -83,13 +84,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [24.12., 16:01] **Viel Regen und Wind: So wird das Wetter über die Weihnachtstage in Hessen** — Statt Winterwetter gibt es in Hessen an Weihnachten viele Wolken. Ab Samstag sieht es etwas besser aus.
 - [24.12., 16:00] **Hintergründe unklar: Berichte: Mindestens 30 Tote bei Überfall auf Dorf in Burkina Faso** — Überlebende berichten von einem Massaker. Ob die Täter aus der burkinischen Armee oder Dschihadisten waren, ist unklar.
 - [24.12., 15:33] **Niederlande: Gericht untersagt Meta weiteren Verkauf von KI-Brillen** — Die Verarbeitung heimlicher Aufnahmen für das KI-Training wurde ebenfalls verboten. Das Urteil kann wegweisend für den Datenschutz in Europa sein.
-- [24.12., 15:29] **Von Gans bis Glockenklang: Ohne diese Rituale ist für uns nicht Weihnachten** — Rund dreißig Prozent der Deutschen essen an Heiligabend Kartoffelsalat, andere schwören auf die Gans. Eine Verteidigung der Weihnachtsrituale, vom Gänseschmalz bis zur angesengten Pyramide.
-- [24.12., 15:24] **Gesellschaftsspiele: Der Spieleautor, dem die Ideen nie ausgehen** — Reiner Knizia hat mehr als 900 Spiele veröffentlicht, mehr als jeder andere. Woher kommt dieser ungehemmte Spieltrieb des promovierten Mathematikers?
 
 ## Spiegel
 
-- [25.12., 05:30] **Genuss: Warum der erste Bissen immer am intensivsten schmeckt** — Beim Essen ist der erste Moment oft am spannendsten. Danach schalten die Sinne zunehmend herunter. Doch mit nur wenigen Kniffen lässt sich das Vergnügen in die Länge ziehen.
+- [25.12., 06:34] **Fair Fashion: Warum Vreni Jäckle ihr Projekt »Fashion Changers« beendet** — Vreni Jäckles Plattform »Fashion Changers« stand für die Idee, dass Kleidung Spaß machen kann, ohne auf Kosten anderer zu gehen – jetzt beendet sie das Projekt. Ist Moral aus der Mode gekommen?
 - [25.12., 05:30] **Weihnachten: Was Sie aus übrig gebliebenen Süßigkeiten machen können** — Zehn Schokoweihnachtsmänner und diverse trockene Plätzchen übrig? Konditorin Theresa Knipschild verrät, wie Sie den Teilchen auf dem Adventsteller ein zweites Leben einhauchen.
+- [25.12., 05:30] **Genuss: Warum der erste Bissen immer am intensivsten schmeckt** — Beim Essen ist der erste Moment oft am spannendsten. Danach schalten die Sinne zunehmend herunter. Doch mit nur wenigen Kniffen lässt sich das Vergnügen in die Länge ziehen.
 - [24.12., 21:03] **Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa** — Heftige Regenfälle und Erdrutsche haben die kongolesische Hauptstadt Kinshasa verwüstet. Mindestens 115 Menschen kamen ums Leben, Tausende Haushalte sind betroffen. Die Behörden warnen vor der Gefahr eines Choleraausbruchs.
 - [24.12., 20:29] **Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?** — Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen.
 - [24.12., 20:26] **Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen** — Nummer zwei möchte Nummer fünf übernehmen, die Tabakindustrie könnte sich neu ordnen. Zuvor hatte der Gauloises-Konzern die Offerte mehrmals abgelehnt.
@@ -112,25 +112,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [24.12., 13:39] **Thomas Gottschalk: Moderator nennt 2026 »Jahr der Arzttermine und Physiotherapien«** — Vor rund einem Jahr gab Thomas Gottschalk seine Krebserkrankung öffentlich bekannt. Nun meldet sich der Moderator per Video bei seinen Fans. Trotz eines schwierigen Jahres blicke er mit Optimismus nach vorn.
 - [24.12., 13:33] **Israel: Gewerkschaften rufen nach Attacken auf Muslime, Christen und Drusen zum Streik auf** — Busfahrer und Klinikpersonal sind besonders betroffen: In Israel machen aktuell extrem rechte Jugendliche auf arabische Männer und Frauen Jagd. Die Ärztevereinigung und der Dachverband der Gewerkschaften zeigen sich entsetzt.
 - [24.12., 13:33] **AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder - Erlass an Behörden** — Behörden in Sachsen-Anhalt müssen ihre Verfahren unterbrechen, AfD-Anhängern den Waffenschein zu entziehen. Angesichts einschlägiger Gerichtsurteile bringt der Ministererlass den Rechtsextremen wohl hauptsächlich Zeit.
-- [24.12., 13:18] **Weihnachten: Warum Festessen so müde macht – und was dagegen hilft** — Kaum ist die Gans verputzt, quält die Schläfrigkeit: Eine Ernährungswissenschaftlerin gibt Tipps, wie man dem Fresskoma entgeht.
 
 ## Zeit
 
+- [25.12., 06:23] **Jahresrückblick: Trauer, Schock, Abschied: Emotionale Sport-Momente 2026**
+- [25.12., 06:12] **Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen**
+- [25.12., 06:00] **Friederike Kempter: »Das Wichtigste beim Käsebrot ist der Senf«** — Schauspielerin Friederike Kempter erzählt im Wochenendpodcast vom perfekten Freitag (mit Pizza). Dem perfekten Sonntag (im Kino). Und dem perfekten Käsebrot (mit Senf).
+- [25.12., 06:00] **Online-Betrug: Klick, Konto, Fanta** — Ein falscher Testjob, ein Bankkonto für Betrüger, 24 Dosen Fanta. Amtsrichter Thomas Melzer zeigt, wie schnell ein Klick vor Gericht landet.
+- [25.12., 06:00] **Soziales: Diakonie warnt vor einfachen Antworten auf komplexe Probleme**
+- [25.12., 06:00] **Künstlerische Freiheit: Ministerin: Wer Theater besucht, schützt Kunst vor Angriffen**
+- [25.12., 06:00] **Angriffe auf Stromversorgung: Bundesanwaltschaft ermittelt weiter gegen Stromsaboteur**
+- [25.12., 06:00] **Schwarz-rote Koalition: Reiche zu Reformen: «Erwartung noch einmal gestiegen»**
+- [25.12., 06:00] **Fotografie: Bilder des Tages**
+- [25.12., 05:58] **Raumfahrt: China will 2027 neue Mondlandefähre testen**
+- [25.12., 05:40] **Weihnachtswetter: Warndienste melden erhöhte Lawinengefahr in den Alpen** — Experten erwarten große Mengen Neuschnee oberhalb von 1.600 Metern in Bayern. Sie mahnen Wintersportler, auf den Pisten zu bleiben. Das Lawinenrisiko ist sehr hoch.
 - [25.12., 05:34] **Harry Potter: Ich war noch nie in Hogwarts** — Zum ersten Mal »Harry Potter« lesen – ist es dafür nicht längst zu spät? Wir haben es zum Start der neuen Serie ausprobiert.
 - [25.12., 05:30] **El Niño: In Südamerika spitzt sich die Lage durch Überschwemmungen zu** — Nach dem Erdrutsch in Peru steigt die Zahl der Toten auf 64. In Südamerika wird weiter mit extremen Niederschlägen gerechnet. Dramatisch bleibt die Lage in Paraguay.
-- [25.12., 05:30] **Sprachmodelle: Sogar bei Notfällen: KI knickt bei Widerworten schnell ein**
-- [25.12., 05:30] **Baustellen: Tjarks: Anwohner von Baustellen müssen mehr aushalten**
-- [25.12., 05:30] **Erste Bilanz für 2026: Patientenschützer alarmiert: Mehr als 80 Brände in Kliniken**
-- [25.12., 05:30] **Zu hohe Standards?: Landvolk-Präsident sorgt sich um wegbrechende Verarbeiter**
-- [25.12., 05:28] **Wetter: Sydney erlebt kühlste Weihnachten in zwei Jahrzehnten**
 - [25.12., 05:28] **Würfelblock: Die Fünfen sind gefallen** — Unsere Autorin sieht ihre Freundin nicht mehr häufig – aber wenn, dann würfeln sie. Ihr Würfelblock ist so schön, dass die Zettel sogar ihre Kühlschranktür verzieren.
 - [25.12., 05:28] **Würfelblock: Die Fünfen sind gefallen** — Unsere Autorin sieht ihre Freundin nicht mehr häufig – aber wenn, dann würfeln sie. Ihr Würfelblock ist so schön, dass die Zettel sogar ihre Kühlschranktür verzieren.
-- [25.12., 05:28] **Bouldern in Innsbruck: In dieser Kirche können Sie bouldern – während der Messe** — Die Gotteshäuser werden leerer, ein österreichischer Pfarrer funktionierte daher seine Kirche zu einer Kletterhalle um. Auch nichtreligiöse Leute finden das interessant.
-- [25.12., 05:26] **Mutter-Kind-Beziehung: Mama, wer bist DU eigentlich?** — Lange arbeitet man sich an der Mutter als Mutterfigur ab – doch wer ist die Frau dahinter? Wenn man es schafft, den Menschen zu erkennen, profitieren am Ende alle davon.
-- [25.12., 05:25] **Spendenbereitschaft: Die Vermögenden könnten noch mehr tun** — Es ist eine schöne Nachricht zum Jahresende: Die Menschen spenden deutlich mehr als früher – und das trotz Krise. Aber ausgerechnet viele Wohlhabende halten sich zurück.
-- [25.12., 05:25] **Krywyj Rih: Stolz, hart und so seltsam still** — Krywyj Rih war das Herz der ukrainischen Industrie, dann kam der Krieg. Was bleibt von einer Arbeiterstadt, wenn die Arbeit fehlt?
-- [25.12., 05:15] **Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?**
-- [25.12., 05:00] **Riesenaquarium: Aquarium über vier Etagen: «Ocean Berlin» soll 2027 eröffnen**
 
 ## NZZ
 
