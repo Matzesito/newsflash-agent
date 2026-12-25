@@ -3,6 +3,21 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2026-12-25
+
+- **Ukraine-Waffenruhe (Update):** Die erste 48-stündige Feuerpause hält weitgehend. Beide Seiten werfen sich aber begrenzte Verstöße vor, und in der Nacht gab es im Süden und Osten der Ukraine vereinzelt Luftalarm. Laut FAZ übergaben beide Länder einander Gefallene, mehrere EU-Regierungschefs fordern eine Verlängerung. (Tagesschau, DLF, FAZ, Spiegel, BBC)
+- **Extremwetter (Update):** Nach dem Erdrutsch in Peru ist die Zahl der Toten auf 64 gestiegen, Dutzende werden noch vermisst. In Paraguay gilt der Notstand. In Kinshasa (DR Kongo) starben nach schweren Regenfällen mindestens 115 Menschen, die Behörden warnen vor Cholera. An der US-Ostküste sorgen Stürme und Überschwemmungen für massive Störungen im Reiseverkehr. (Tagesschau, DLF, FAZ, Spiegel, Zeit, NZZ, BBC)
+- **USA/China, Chipstreit (Update):** Trump hat angekündigt, das vom Kongress beschlossene Gesetz zur Exportkontrolle für Hochleistungschips zu unterzeichnen, das auch die EU kritisiert. China droht erneut mit Gegenmaßnahmen. (DLF, Zeit)
+- **USA/Kuba (neu):** Trump schließt ein militärisches Eingreifen nicht ausdrücklich aus. Laut NBC will er in den "kommenden Wochen" darüber entscheiden, eine Entscheidung ist demnach noch nicht gefallen. (DLF, FAZ, BBC)
+- **Israel (neu):** Extrem rechte Jugendliche greifen arabische Menschen an, betroffen sind Muslime, Christen und Drusen. Gewerkschaften rufen deshalb zum Streik auf, Ärztevereinigung und Gewerkschaftsdachverband zeigen sich entsetzt. (Spiegel, Einzelquelle)
+- **Sachsen-Anhalt/AfD (Update):** Ein Ministererlass stoppt vorerst die Verfahren, mit denen Behörden AfD-Anhängern die Waffenerlaubnis entziehen. Nach Einschätzung des Spiegel verschafft er angesichts einschlägiger Gerichtsurteile hauptsächlich Zeit. (Spiegel, Einzelquelle)
+- **Datenschutz (neu):** Ein Amsterdamer Gericht hat Meta den Verkauf seiner KI-Brillen mit Kamera und Mikrofon in den Niederlanden untersagt. Meta will Berufung einlegen. Laut FAZ kann das Urteil wegweisend für Europa sein. (Tagesschau, FAZ, NZZ, BBC)
+- **Kurz notiert:** Bei einem Selbstmordanschlag auf eine Trauerfeier im Nordwesten Pakistans starben laut BBC mindestens 19 Menschen (Tagesschau, BBC). Belgiens König Philippe fordert nach dem Rücktritt des Premiers ein rasches Ende der politischen Krise (DLF, BBC). Der Marlboro-Konzern will die Gauloises-Mutter übernehmen, Volumen rund 36 Milliarden Euro (DLF, Spiegel). Hessens Ministerpräsident Rhein fordert eine bessere Kommunikation von Union und SPD (DLF, Einzelquelle). In Teilen der Alpen, auch in Bayern, herrscht erhöhte Lawinengefahr (DLF, Zeit).
+
+Was noch in Bewegung ist: Die Waffenruhe in der Ukraine, die Opferzahlen in Peru und Kinshasa sowie die Unterzeichnung des Chip-Gesetzes und Chinas Reaktion darauf.
+
+*Hinweis zur Methodik: Grundlage ist der tagesaktuelle Feed-Schnappschuss vom 25.12., 06:40 Uhr. Guardian World fiel aus (HTTP 403), 7 von 8 Quellen waren verfügbar. Ergänzende Web-Recherche nur zum Chip-Gesetz ([ITV, 22.12.](https://www.itv.com/news/2026-12-22/china-warns-of-possible-retaliation-against-us-chip-restrictions)) und zu Kuba ([Inquirer, 22.12.](https://inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html)). Mangels neuer Entwicklung weggelassen: Starlink-Drosselung, Zollpause USA/China, Richterbund-Kritik in Sachsen-Anhalt, UN-Personalie, Grenzkontrollen sowie Steinmeiers Weihnachtsansprache.*
+
 ## 2026-12-24
 
 - **Ukraine-Krieg (Update):** Die erste von drei 48-stündigen, US-vermittelten Waffenruhen ist in Kraft, Kiew und Moskau warnen sich gegenseitig vor Verstößen. Unmittelbar davor griff Russland massiv an; laut Tagesschau starben in Saporischschja mindestens neun und in Kiew fünf Menschen, getroffen wurde auch eine Einrichtung des Roten Kreuzes. (Tagesschau, Deutschlandfunk, Spiegel, BBC, FAZ)
