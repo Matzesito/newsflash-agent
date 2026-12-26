@@ -3,6 +3,20 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2026-12-26
+
+- **Ukraine (Update):** Die 48-stündige Weihnachts-Waffenruhe ist am Freitagabend ausgelaufen, kurz danach griff Russland Kiew wieder an, laut Bürgermeister Klitschko auch mit ballistischen Raketen. Nach seinen Angaben wurden mindestens 11 Menschen verletzt, im gesamten Ostteil der Stadt fiel die Wasserversorgung aus. (BBC, Spiegel, Tagesschau, DLF)
+- **Finnland/Russland (neu):** Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers am Mittwoch meldet Helsinki nun zusätzlich eine Luftraumverletzung durch ein russisches Militärflugzeug, die untersucht wird. Die Bundesregierung und andere Verbündete verurteilen den Raketenvorfall; Präsident Stubb nennt ihn äußerst ernst, sieht sein Land aber nicht militärisch bedroht. Laut FAZ bezweifeln Fachleute, dass es ein Versehen war. (Tagesschau, DLF, NZZ, FAZ, Spiegel)
+- **Unwetter (Update):** In Ecuador kamen bei Erdrutschen mindestens 17 Menschen ums Leben, in Peru ist die Zahl der bestätigten Toten von 64 auf 73 gestiegen. In den USA waren nach Stürmen rund 115.000 Haushalte ohne Strom, der nächste Sturm kündigt sich an. In Österreich sind nach bis zu einem Meter Neuschnee einige Orte von der Außenwelt abgeschnitten, die Lawinengefahr in den Alpen ist hoch. (BBC, DLF, FAZ, NZZ, Tagesschau, Spiegel)
+- **Israel (Update):** Ministerpräsident Eisenkot hat seinen Vorgänger, Oppositionsführer Netanjahu, getroffen und regelmäßige Gespräche angekündigt, um die innenpolitischen Spannungen zu entschärfen. Netanjahu hatte zuvor zu Demonstrationen gegen die neue Regierung aufgerufen, für heute Abend ist in Tel Aviv erneut eine Kundgebung angekündigt. (Spiegel, DLF)
+- **USA/Kuba (Update):** Vor Kuba wurde ein US-Kriegsschiff gesichtet, was die Sorge vor einem Militärschlag verstärkt. Die Spannungen waren zuvor durch Wirtschaftssanktionen und zunehmend scharfe Drohungen Trumps gewachsen. (FAZ, BBC)
+- **Deutsche Industrie (neu):** Die Industrieproduktion sinkt laut FAZ zum fünften Mal in Folge, Betriebe schließen. Die BDI-Chefin warnt: "Die Lage spitzt sich zu." (FAZ, Einzelquelle)
+- **Kurz notiert:** Der ukrainische UN-Botschafter Melnyk wirft der AfD vor, eine "fünfte Kolonne" Putins zu sein, und vermutet Geld aus Moskau; die Meldungen nennen dafür keinen Beleg (FAZ, Zeit). Nach der Explosion in einer serbischen Sprengstofffabrik, für die laut US-Medien russische Spione verantwortlich sein sollen, warnt Präsidentschaftskandidat Saicic vor Spekulationen (Spiegel, FAZ). In Nigeria starben bei einem Gedränge um angeblich kostenlosen Reis mindestens 19 Menschen (DLF, Einzelquelle). In Berlin stimmt Linken-Politikerin Eralp auf mögliche Sparprogramme und Steuererhöhungen ein (DLF, Einzelquelle). Chile hat eine Kupfermine eines britischen Konzerns wegen austretender giftiger Flüssigkeiten geschlossen (Tagesschau, Einzelquelle).
+
+Was noch in Bewegung ist: Das Ausmaß der neuen Angriffe auf Kiew, die Untersuchung der finnischen Luftraumverletzung und die für heute Abend angekündigte Kundgebung in Tel Aviv.
+
+*Hinweis zur Methodik: Grundlage ist der tagesaktuelle Feed-Schnappschuss vom 26.12., 06:40 Uhr. Guardian World fiel aus (HTTP 403), 7 von 8 Quellen waren verfügbar. Keine ergänzende Web-Recherche. Mangels neuer Entwicklung weggelassen: Chipstreit USA/China, Waffenerlaubnisse in Sachsen-Anhalt, Meta-KI-Brillen sowie die Kurzmeldungen zu Pakistan, Belgien, der Gauloises-Übernahme und Hessens Ministerpräsident Rhein.*
+
 ## 2026-12-25
 
 - **Ukraine-Waffenruhe (Update):** Die erste 48-stündige Feuerpause hält weitgehend. Beide Seiten werfen sich aber begrenzte Verstöße vor, und in der Nacht gab es im Süden und Osten der Ukraine vereinzelt Luftalarm. Laut FAZ übergaben beide Länder einander Gefallene, mehrere EU-Regierungschefs fordern eine Verlängerung. (Tagesschau, DLF, FAZ, Spiegel, BBC)
