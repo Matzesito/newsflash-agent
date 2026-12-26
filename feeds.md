@@ -1,12 +1,13 @@
 # Feed-Schnappschuss
 
-Erstellt: 26.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 26.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 20 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 17 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
 - [26.12., 05:02] **tagesschau in 100 Sekunden**
+- [26.12., 03:51] **Chile schließt Kupfermine wegen Umweltzerstörung** — Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.
 - [26.12., 03:51] **Finnland meldet Luftraumverletzung durch Russland** — Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.
 - [26.12., 03:50] **Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben** — Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.
 - [26.12., 00:53] **Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte** — Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.
@@ -25,7 +26,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [25.12., 19:41] **Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren** — Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.
 - [25.12., 19:23] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Am Samstag ist es tagsüber meist bedeckt oder neblig-trüb, dabei oft trocken. In der Mitte hier und da Sonne, im Süden häufige Sonne, im Nordwesten ist es windig.
 - [25.12., 19:09] **Finnischer Grenzschutz: "Es handelt sich um einen russischen Marschflugkörper"** — Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. …
-- [25.12., 18:23] **Zehn Verletzte nach Explosion in Wohnhaus in Sachsen** — Bei der Explosion eines Wohnhauses im sächsischen Bockau im Erzgebirgskreis sind in der Nacht zehn Menschen verletzt worden - einige von ihnen schwer. Eine Person kam mit schweren Brandverletzungen in eine Spezialklinik.
 - [25.12., 17:02] **Kirchen rufen zu mehr Mitgefühl auf** — Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.
 - [25.12., 16:18] **Britische Königsfamilie, Schwimmwettkampfs "Copa Nadal" Barcelona, Weihnachtsmarkt in Tokio**
 - [25.12., 16:06] **Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe**
@@ -57,10 +57,13 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## FAZ
 
+- [26.12., 06:33] **Deutschland Liveblog: Melnyk nennt AfD „fünfte Kolonne“ Putins in Deutschland** — Melnyk vermutet, dass die AfD auch finanziell aus Moskau unterstützt wird +++ DGB-Chefin warnt vor chinesischen Dumpingprodukten +++Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung +++ alle Entwicklungen im Liveblog
+- [26.12., 06:22] **IndustrieProduktion sinkt: BDI-Chefin: „Die Lage spitzt sich zu“** — Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?
+- [26.12., 06:13] **USA unter Trump: US-Kriegsschiff vor Kuba gesichtet – Sorge vor Militärschlag wächst** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [26.12., 02:53] **Berlin: Fußfessel schlägt Alarm – Polizei überprüft Gefährderin** — Polizisten in Berlin rücken nach dem Alarm einer Fußfessel aus und überprüfen eine Frau. Warum der Vorfall für die Gefährderin zunächst keine Konsequenzen hatte.
 - [26.12., 02:08] **Unwetter: Nach heftigen Stürmen – 115.000 US-Haushalte zu Weihnachten ohne Strom** — Die große Wetterfront ist durch, doch die Schäden bleiben: Auch am ersten Weihnachtstag müssen wegen der Unwetter zehntausende US-Amerikaner ohne Strom auskommen. Und der nächste Sturm bahnt sich an.
 - [26.12., 02:00] **Mkit 52 Jahren: Hilary Swank zum dritten Mal Mutter geworden** — Nachwuchs im Hause Swank: Der 52-jährige Hollywood-Star ist erneut Mutter geworden. Sie und das Baby seien „endlich zu Hause“, teilte die Schauspielerin mit.
-- [26.12., 01:52] **Liveblog Ukrainekrieg: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung** — Zwei Tage nach dem Abschuss eines russischen Marschflugkörpers +++Klitschko: Kiew nach Ende der Weihnachtswaffenruhe unter Raketenbeschuss +++ Offizielles Ende der zweitägigen Waffenruhe +++ alle Neuigkeiten im Liveblog
+- [26.12., 01:52] **Liveblog Ukrainekrieg: Klitschko: Kiew unter Raketenbeschuss** — Nach Ende der Weihnachtswaffenruhe +++ Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung+++ Explosion in Serbiens Sprengstofffabrik: Saičić lehnt Spekulationen über Schuldfrage ab +++ alle Neuigkeiten im Liveblog
 - [25.12., 23:26] **NBA: Starker Wembanyama: Spurs feiern Prestigeerfolg** — Basketball-Star Victor Wembanyama wollte nicht von „Revanche oder Rache“ sprechen: Die San Antonio Spurs gewinnen bei Titelverteidiger New York Knicks und damit ihr viertes Ligaspiel in Serie.
 - [25.12., 22:46] **Lichtverschmutzung: Für den Steinmarder wird es ungemütlich** — Ein paar Gewinner, viele Verlierer: Was macht es mit den Tieren und Pflanzen, wenn unsere Welt immer stärker beleuchtet wird? Das Bilderbuch „Licht“ kennt die Antwort.
 - [25.12., 22:16] **Österreich: Gesperrte Straßen und große Lawinengefahr nach heftigem Schneefall** — Der Winter hat in Teilen der Alpen große Neuschneemengen gebracht – teilweise fiel bis zu einem Meter. Einige Straßen mussten zumindest zeitweise gesperrt werden. Die Lawinengefahr ist groß.
@@ -79,14 +82,13 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [25.12., 16:10] **F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Löscht die KI uns aus?** — In der zweiten Best of-Folge 2026 senden wir eine Wiederholung einer Sendung über die KI. Birgt sie die Chance, bisher unlösbare Probleme zu lösen und uns weiterzubringen? Oder wird sie zur existenziellen Bedrohung für die gesamte …
 - [25.12., 15:45] **Gemeinnützigkeit: Die Bank, die ihre Kunden loswerden will** — Die Zweite Sparkasse in Wien nimmt Kunden auf, die anderswo kein Konto bekommen. Am liebsten ist es ihr, wenn sie wieder zu einer regulären Bank wechseln.
 - [25.12., 15:40] **Psychologie-Kolumne: Was Obdachlosen hilft** — Menschen ohne festen Wohnsitz haben häufig psychische Erkrankungen. Behandelt werden sie nur selten. Versagt hier das Gesundheitssystem?
-- [25.12., 15:27] **Weihnachtsbeleuchtung: Wie Blachère Städte in aller Welt zum Leuchten bringt** — Die Manufaktur Blachère Illumination aus der Provence lässt zu Weihnachten Tausende von Städten mit Millionen Lichtern und einer Partitur aus Farbe und Bewegung erstrahlen.
-- [25.12., 15:07] **Sachsen: Mindestens zehn Verletzte bei Explosion in Wohnhaus im Erzgebirge** — Zwei Männer sind schwer verletzt, auch Kinder sind unter den Verletzten. Die Polizei prüft, ob Feuerwerkskörper die Explosion und den Brand auslösten.
-- [25.12., 15:00] **Am Start: Nissan skyline: Hand ans Herz** — Der neue Nissan Skyline ist eine Liebeserklärung an eine automobile Spezies, die fast ausgestorben schien. Und er weckt Hoffnungen, die weit über eine Sportlimousine hinausreichen.
 
 ## Spiegel
 
+- [26.12., 06:29] **Antarktis: Jüngste Südpol-Soloexpedition – Einsamkeit und Extremerfahrungen** — Karen Kyllesø ist der jüngste Mensch, der jemals allein den Südpol erreichte. Mit welchen Tricks? Und warum hat die damals 21-Jährige daran gedacht, sich freiwillig ein Bein zu brechen?
+- [26.12., 06:26] **Anke Engelke in »Eine halbe Stunde ist viel Zeit«: Slapstick als Kunstform** — Sie ballert mit Sektkorken und kiekst Mozart-Arien: Zum Jahresende liefert Anke Engelke in »Eine halbe Stunde ist viel Zeit« eine halbe Stunde lang perfekten Irrsinn.
+- [26.12., 06:14] **Familie und Einzelkinder: Warum ich kein zweites Kind will** — Mein Mann und ich sind uns einig, dass wir an der Grenze unserer Ressourcen angekommen sind. Wird unserem Sohn ohne Geschwister etwas fehlen?
 - [26.12., 05:30] **Eltern nach der Trennung: Welches Betreuungsmodell passt zu Ihrer Familie?** — Wenn Eltern sich trennen, betrifft das die ganze Familie. Was Mütter und Väter wissen sollten – für kleine und größere Kinder.
-- [26.12., 05:30] **Familie und Einzelkinder: Warum ich kein zweites Kind will** — Mein Mann und ich sind uns einig, dass wir an der Grenze unserer Ressourcen angekommen sind. Wird unserem Sohn ohne Geschwister etwas fehlen?
 - [26.12., 00:05] **Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet** — Die von den USA vermittelte Waffenruhe hat den Menschen in der Ukraine nur vorübergehend Erleichterung gebracht. Rund eine Stunde nach dem offiziellen Ende der Feuerpause meldet Kyjiws Bürgermeister Klitschko Angriffe mit ballistischen …
 - [25.12., 23:40] **Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland** — Erneut sorgt ein russisches Flugobjekt für Unruhe in Finnland: Nach dem Abschuss eines mutmaßlichen Marschflugkörpers hat Helsinki nun eine mögliche Luftraumverletzung durch ein russisches Militärflugzeug bekannt gegeben.
 - [25.12., 22:11] **Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52** — Die zweifache Oscarpreisträgerin Hilary Swank hat ihr drittes Kind zur Welt gebracht. Die 52-Jährige ist bereits Mutter von Zwillingen.
@@ -108,29 +110,29 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [25.12., 17:25] **Ehrenamt: In diesen Jobs helfen Sie Menschen – mit attraktiven Benefits** — Etwas Gutes zu tun, muss nicht nur selbstlos sein. Drei Ehrenamtliche erzählen von steuerfreien Nebenverdiensten, Ausflügen ins Disneyland und bezahlten Strandurlauben.
 - [25.12., 17:19] **Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe** — Vor einem geschmückten Tannenbaum wirbt Altkanzler Gerhard Schröder in seiner Weihnachtsansprache für Diplomatie im Ukrainekrieg. Die Reaktionen auf die Rede fallen höchst unterschiedlich aus.
 - [25.12., 17:08] **»Mad Men«: Die beste Serie des 21. Jahrhunderts über strauchelnde Männeregos** — Matthew Weiners epische Erzählung über strauchelnde Männeregos ist die beste Serie des 21. Jahrhunderts. Keine andere zeigt die Tragik der menschlichen Existenz im Spätkapitalismus so virtuos wie »Mad Men«. Platz eins unseres Serienkanons.
-- [25.12., 16:33] **Fußball-Bundesliga: Die 50 besten Spieler der Saison im SPIEGEL-Ranking** — Die Bundesliga geht in eine kurze Winterpause. Zeit für eine Frage: Wer ist der formstärkste Spieler der Saison? Zumal die Bayern-Profis schwächeln wie lange nicht? Hier ist die Antwort.
-- [25.12., 16:33] **Fußball-Bundesliga: Wählen Sie Ihre Elf aus der SPIEGEL-Top-50** — Wer sind die besten Spieler der bisherigen Bundesligasaison? Der SPIEGEL hat eine Liste mit 50 Kandidaten erstellt. Nun sind Sie an der Reihe: Stellen Sie aus dieser Auswahl Ihr eigenes Topteam zusammen.
 
 ## Zeit
 
+- [26.12., 06:07] **Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe** — Aus der ukrainischen Hauptstadt werden nach Ende der Waffenruhe Explosionen gemeldet. UN-Botschafter Andrij Melnyk zufolge unterstützt die AfD Putins Ziele. Das Liveblog
+- [26.12., 06:00] **Bücherpodcast: Feministische Tradwives, Fitnessmänner und Nazis in der Familie** — Was waren die Sachbuchtrends 2026? Welche Themen und Thesen durfte man nicht verpassen? Ein »Was liest du gerade?«-Spezial
+- [26.12., 06:00] **Britische Monarchie: Deutsche auf dem britischen Thron: Sophie von Hannover** — Bloß kein Katholik! Nach 1688 sucht Großbritannien einen Monarchen und wird ausgerechnet in Norddeutschland fündig. Wie das Haus Hannover auf den britischen Thron kam.
+- [26.12., 06:00] **Winter in der Natur: Brauchen Thüringens Wildtiere Unterstützung im Winter?**
+- [26.12., 06:00] **Nachbarschaftsstreit: Der falsche Verdacht und das Gartenhaus auf Sand** — Ein Gartenhaus, das wegmuss, und eine Käuferin, die alles verliert. Dazu ein Nachbarschaftsstreit mit Dieselkanistern im Keller.
+- [26.12., 06:00] **Entwicklung: Wie eine Naturkatastrophe ungeborene Kinder prägen kann**
+- [26.12., 06:00] **Geburtenrückgang: Mindestens eine Brandenburger Schule schließt wohl 2027**
+- [26.12., 06:00] **Hilfe vor häuslicher Gewalt: So läuft die Umsetzung des Gewalthilfegesetzes in Berlin**
+- [26.12., 06:00] **Regionalsprachen: Plattdeutsch soll ab 2029 reguläres Schulfach werden**
+- [26.12., 05:55] **Verkehr: Auto kippt bei Unfall auf Bundesstraße um - fünf Verletzte**
+- [26.12., 05:53] **Geisteswissenschaften: Liebe Mama, lieber Papa, macht euch keine Sorgen!** — Damals hielten meine Eltern mein Philosophiestudium für eine riskante Entscheidung. Brotlose Kunst. Heute könnte ausgerechnet KI zeigen, wie richtig ich damit lag.
 - [26.12., 05:33] **Großbritannien: König Charles III. warnt vor Gefahr von Technologie für Menschlichkeit** — Neue Technologie könne Gutes, aber auch viel Schlechtes bewirken, mahnt König Charles III. In seiner Weihnachtsansprache ruft der Monarch zu Selbstlosigkeit auf.
 - [26.12., 05:30] **Autobahnbau: Finanzierung für A26-Ost steht**
 - [26.12., 05:28] **Angststörung: Die gute Nachricht: Es gibt ein Mittel gegen die Angst** — Die schlechte: Es wird zu selten genutzt. Dabei sind Angststörungen die häufigste psychische Krankheit. Nur verlangt diese Therapie Patienten und Behandlern viel ab.
 - [26.12., 05:22] **Puzzle-Weltmeisterin: »Jedes Puzzleteil gibt mir einen Dopaminstoß«** — Gut 26 Minuten für ein 500-Teile-Puzzle: Maja von Borstel ist Weltmeisterin im Speedpuzzeln. Aufhören fällt ihr dabei schwer, Rückenschmerzen nimmt sie in Kauf.
-- [26.12., 05:22] **Geldanlage in Krisenzeiten: Die nächste Krise kommt gewiss. So wappnen Sie Ihre Finanzen dafür** — Der Aktienmarkt könnte einbrechen, KI Jobs vernichten, ein Virus das Land lahmlegen. Reicht da der MSCI World? Fünf Ideen, um die Finanzen für unsichere Zeiten zu rüsten.
-- [26.12., 05:21] **Arktis: Wem gehört die Arktis?** — Die geopolitische Landkarte verändert sich in der Arktis dramatisch. Kann sich Europa gegen die Expansionspläne der Großmächte behaupten? Eine Reise durchs Polargebiet
-- [26.12., 05:04] **Verkehr: Ersthelfer retten schwer verletzten Fahrer aus Unfallauto**
-- [26.12., 05:00] **Kriminalität: Mehr Trickbetrug in MV und höherer Schaden**
-- [26.12., 05:00] **Wintermärkte: Welche Märkte noch länger offen bleiben**
-- [26.12., 05:00] **Regelmäßige Marktstudie: Auf gefragte E-Autos gibt es weniger Rabatt**
-- [26.12., 05:00] **Kalte Progression: Lies zu Steuerentlastung: Söder hat im Ansatz recht**
-- [26.12., 05:00] **Glücksspiel: 39 neue Lotto-Millionäre in diesem Jahr in NRW**
-- [26.12., 05:00] **Forschung: Krebsmedikament «Made in Thüringen»? - Das ist die Idee**
-- [26.12., 04:47] **Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe** — Kurz nach Ende der ersten Waffenruhe hat Russland die ukrainische Hauptstadt mit Raketen angegriffen. Ein Wohnblock wurde getroffen und die Wasserversorgung unterbrochen.
-- [26.12., 02:46] **USA: Unwetter und Schneefall stören US-Flugverkehr und Feiertagspläne** — Vor allem an der Ostküste der USA haben Stürme Stromausfälle verursacht. Mehr als tausend Flüge wurden gestrichen. Einer Kaltfront folgt ein neues Tiefdruckgebiet.
 
 ## NZZ
 
+- [26.12., 06:27] **Ein russischer Marschflugkörper mit Sprengstoff dringt in den finnischen Luftraum ein – das ist über den Vorfall bekannt** — Die finnische Luftwaffe hat am Mittwoch ein Flugobjekt abgeschossen. In der Nähe des Absturzortes befindet sich ein Munitionslager der finnischen Streitkräfte. Zwei Tage später kam es zu einem weiteren Vorfall: Ein russisches Flugzeug …
+- [26.12., 06:16] **LIVE-TICKER - Krieg in der Ukraine: Luftalarm und Angriff auf Kiew nach Ende der Weihnachts-Waffenruhe** — Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.
 - [26.12., 05:31] **Für Putin war es «die grösste geopolitische Katastrophe des 20. Jahrhunderts»** — Wie sich vor 35 Jahren die Sowjetunion und mit ihr die bisherige Nachkriegsordnung auflösten.
 - [26.12., 05:30] **GASTKOMMENTAR - «Jesus war Palästinenser» – wie Christi jüdische Identität umgedeutet wird, um Israel zu delegitimieren** — Weltweit wird die Weihnachtsgeschichte für Kampagnen vereinnahmt, die Israel dämonisieren. Am Beispiel Deutschlands zeigt sich besonders deutlich, wie religiöses Unwissen und überlieferter christlicher Antisemitismus dieser Umdeutung von …
 - [26.12., 05:30] **Eierengpass in der Schweiz: Bürokratie und hohe Nachfrage treiben Importe in die Höhe** — Der Eierkonsum steigt. Doch die heimische Produktion kann nicht Schritt halten. Platzmangel, Vorschriften und Einsprachen erschweren den Bau neuer Hühnerställe.
@@ -144,13 +146,11 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [26.12., 05:00] **«Das war beleidigend und verletzend.» «Ich weiss nicht, was Sie von mir verlangen.» – Eine ungefilterte Diskussion über Religion in der Zürcher Politik** — Der gläubige Politiker Markus Schaaf und sein freidenkender Widersacher Rafael Mörgeli über ein Thema, dem viele gerne ausweichen. Weil es schnell persönlich wird.
 - [26.12., 04:30] **König Charles hat recht: Das House of Lords ist schwer zu ersetzen** — Der britische Premierminister will das britische Oberhaus durch einen Senat ersetzen. Die Geschichte mahnt zur Vorsicht.
 - [26.12., 02:07] **Unwetter in den USA: Viele Haushalte zu Weihnachten ohne Strom** — Die grosse Wetterfront ist durch, doch die Schäden bleiben: Auch am ersten Weihnachtstag müssen wegen der Unwetter Zehntausende US-Amerikaner ohne Strom auskommen. Und der nächste Sturm bahnt sich an.
-- [25.12., 23:59] **LIVE-TICKER - Krieg in der Ukraine: Finnland meldet mutmassliche neue Luftraumverletzung durch russisches Flugzeug** — Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.
-- [25.12., 17:59] **Ein russischer Marschflugkörper mit Sprengstoff dringt in den finnischen Luftraum ein – das ist über den Vorfall bekannt** — Die finnische Luftwaffe hat am Mittwoch ein Flugobjekt abgeschossen. In der Nähe des Absturzortes befindet sich ein Munitionslager der finnischen Streitkräfte.
 - [25.12., 11:08] **Wellen in der Bretagne reissen Frau und Helfer am Heiligabend ins Meer** — Ein Spaziergang mit dem Hund endet an der Küste der Bretagne tödlich: Eine Frau wird von hohen Wellen ins Meer gerissen. Ein junger Mann, der helfen will, verliert ebenfalls das Leben.
 
 ## BBC World
 
-- [26.12., 05:14] **Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor** — At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
+- [26.12., 05:59] **Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor** — At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
 - [26.12., 04:50] **Rescuers search for survivors after deadly Ecuador landslides** — At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
 - [26.12., 03:46] **Cockroaches, memes and cricket: What got India talking in 2026** — Here are some of the memes, personalities and moments that defined the Indian internet this year.
 - [25.12., 22:15] **US storms leave thousands without power and travel disrupted on Christmas Day** — The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
@@ -167,9 +167,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 20 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [24.12., 21:54] **Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station** — Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
 - [24.12., 20:53] **'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians** — A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
 - [24.12., 20:16] **Demand for cash jumps in Canada after cyber-attack warning** — Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-- [24.12., 18:33] **'Absolutely dumping': Australians revel in rare Christmas snowfall** — Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
-- [24.12., 17:58] **Belgium's king uses Christmas message to call for end to political crisis** — King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
-- [24.12., 17:40] **Sale of Meta smart glasses banned in Netherlands** — Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 
 ## Guardian World
 
