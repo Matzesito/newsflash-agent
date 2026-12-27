@@ -1,24 +1,24 @@
 # Feed-Schnappschuss
 
-Erstellt: 27.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 27.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 15 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [27.12., 06:35] **Hochwasser bedroht Tausende Menschen in Paraguay**
+- [27.12., 06:34] **OSZE einigt sich nach Streit auf neuen Vorsitz: Norwegen übernimmt vorerst ab 2027**
+- [27.12., 06:33] **Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied**
+- [27.12., 06:25] **Erneute Proteste gegen neue Regierung in Israel**
+- [27.12., 05:47] **Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut** — Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.
 - [27.12., 05:03] **Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten** — Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Nun wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.
 - [27.12., 04:51] **El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen** — Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.
 - [27.12., 04:48] **tagesschau in 100 Sekunden**
 - [27.12., 02:54] **Erneut Proteste gegen Regierung in Israel** — Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.
 - [27.12., 02:45] **OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre** — Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.
-- [27.12., 00:53] **Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut** — Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.
 - [26.12., 23:38] **tagesschau**
-- [26.12., 23:22] **Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe**
 - [26.12., 20:56] **tagesschau 20:00 Uhr** — Extremwetterereignisse in Südamerika durch Phänomen El Niño, Bilanz des Wetterdienstes zum Jahresende, Rückführung einer Syrerin und ihrer vierjährigen Tochter nach wochenlangem Aufenthalt am Münchner Flughafen, Unmittelbar nach Ende der …
 - [26.12., 20:45] **Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria** — In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.
-- [26.12., 20:43] **Größter Ebola-Ausbruch in der Demokratischen Republik Kongo**
-- [26.12., 20:42] **Finnland meldet erneut Verletzung seines Luftraums durch Russland**
-- [26.12., 20:40] **Erneut gegenseitige Angriffe zwischen Russland und der Ukraine nach Waffenruhe**
 - [26.12., 20:39] **Bundespolizei schickt Frau mit Kind zurück nach Syrien**
 - [26.12., 20:38] **Bilanz des Deutschen Wetterdienstes: zweitwärmster Sommer seit Aufzeichnungsbeginn**
 - [26.12., 20:37] **Mehrere südamerikanische Länder leiden an den Folgen von El Niño**
@@ -34,24 +34,27 @@ Status: Tagesschau: 25 · Deutschlandfunk: 15 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [27.12., 05:23] **Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida, zuvor bereits Kriegsschiff vor Kuba gesichtet** — Vor Kuba mehren sich die Anzeichen für militärische Drohgebärden der USA. Nach übereinstimmenden Medienberichten und Daten des Flugtracking-Portals Flightradar24 verlegte die amerikanische Luftwaffe mindestens acht Tankflugzeuge nach …
-- [27.12., 05:23] **Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung** — In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die …
-- [27.12., 05:23] **Erscheinungsbild von Schwarz-Rot - Kretschmer: Koalitionsbruch im Bund wäre "Harakiri"** — Sachsens Ministerpräsident Kretschmer sorgt sich um einen Vertrauensverlust in die aktuelle Bundesregierung.
-- [27.12., 05:23] **Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch** — Der Spitzenverband der gesetzlichen Krankenkassen sieht in der von Bundesgesundheitsminister Linnemann angestrebten Sieben-Tage-Garantie für dringende fachärztliche Termine kein ausreichendes Instrument, um Wartezeiten nachhaltig zu …
-- [27.12., 05:23] **"Tatsächlich herrscht hier Chaos" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn** — Die Bundesnetzagentur zeigt sich unzufrieden mit dem Baustellen-Management der Deutschen Bahn.
-- [27.12., 05:23] **Wetterphänomen - El Niño: Stadt in Paraguay wird wegen Hochwassers evakuiert, Hitzewelle in Bolivien und Brasilien** — In Paraguay soll die Stadt Alberdi wegen drohenden Hochwassers evakuiert werden.
-- [27.12., 05:23] **Diplomatischer Durchbruch - OSZE einigt sich für vier Jahre auf Vorsitzstaaten** — Der Ständige Rat der Organisation für Sicherheit und Zusammenarbeit in Europa hat sich für die nächsten vier Jahre auf den Vorsitz geeinigt.
-- [27.12., 05:23] **Magdeburg - SPD-Generalsekretär warnt CDU in Sachsen-Anhalt vor Unterstützung von AfD-Landesregierung** — SPD-Generalsekretär Klüssendorf hat die CDU in Sachsen-Anhalt davor gewarnt, Vorhaben der AfD-Landesregierung zu unterstützen.
-- [27.12., 05:23] **Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne** — Nach den beiden Luftraumverletzungen in Finnland in den vergangenen Tagen meldet Polen als weiteres NATO-Land ein russisches Flugobjekt.
-- [27.12., 05:23] **Nahost - Elf Tote durch israelische Angriffe im Gazastreifen- hochrangiges Hisbollah-Mitglied im Libanon getötet** — Die israelische Armee hat bei Angriffen im Gazastreifen nach palästinensischen Angaben elf Menschen getötet, darunter ein Kind.
-- [27.12., 05:23] **Libanon - Hisbollah nimmt Proteste nach Pause über Weihnachten wieder auf** — Nach einer Unterbrechung über Weihnachten hat die pro-iranische Hisbollah-Miliz im Libanon ihre Proteste wieder aufgenommen.
-- [27.12., 05:23] **Balkanland - Serbien wählt neuen Präsidenten, Kandidat der Studentenliste Favorit** — In Serbien wird heute ein neuer Präsident gewählt.
-- [27.12., 05:23] **Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS** — Zwei Astronauten der Internationalen Raumstation ISS sollen heute die Reparaturarbeiten am Kühlsystem fortsetzen.
-- [27.12., 05:23] **Nigeria - Rund 40 Tote bei Gedränge um Essensspenden** — In Nigeria sind im Gedränge um Essensspenden an Weihnachten fast 40 Menschen ums Leben gekommen.
-- [27.12., 05:23] **Wetter - Bewölkt, gebietsweise Regen, in höheren Lagen Schnee, 5 bis 9 Grad** — Das Wetter: Stark bewölkt. In der ersten Tageshälfte verbreitet Regen, ab Mittag nur noch gebietsweise, im Südosten länger andauernd. Ab 800 Metern Schnee. Höchstwerte 5 bis 9 Grad. Morgen stark bewölkt und wechselhaft mit Schauern oder …
+- [27.12., 06:34] **Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida, zuvor bereits Kriegsschiff vor Kuba gesichtet** — Vor Kuba mehren sich die Anzeichen für militärische Drohgebärden der USA. Die Luftwaffe verlegte Tankflugzeuge nach Florida - nur 140 Kilometer von Kuba entfernt. Außerdem wurde ein US-Kriegsschiff vor dem Karibik-Staat gesichtet. Kubas …
+- [27.12., 06:34] **Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung** — In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die …
+- [27.12., 06:34] **Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen** — Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Radomir Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche …
+- [27.12., 06:34] **Erscheinungsbild von Schwarz-Rot - Kretschmer: Koalitionsbruch im Bund wäre "Harakiri"** — Sachsens Ministerpräsident Kretschmer sorgt sich um einen Vertrauensverlust in die aktuelle Bundesregierung. Ein größerer Teil der Bevölkerung traue es der schwarz-roten Koalition nicht mehr zu, das Notwendige zu tun, sagte der …
+- [27.12., 06:34] **Reformvorhaben - Kassen sehen Sieben-Tage-Garantie für Facharztbesuche kritisch** — Der Spitzenverband der gesetzlichen Krankenkassen sieht in der von Bundesgesundheitsminister Linnemann angestrebten Sieben-Tage-Garantie für dringende fachärztliche Termine kein ausreichendes Instrument, um Wartezeiten nachhaltig zu …
+- [27.12., 06:34] **"Tatsächlich herrscht hier Chaos" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn** — Die Bundesnetzagentur zeigt sich unzufrieden mit dem Baustellen-Management der Deutschen Bahn. Behördenchef Müller sagte der Rheinischen Post, zuletzt seien im Fernverkehr nur noch 17 Prozent der Baumaßnahmen angekündigt worden.
+- [27.12., 06:34] **Wetterphänomen - El Niño: Stadt in Paraguay wird wegen Hochwassers evakuiert, Hitzewelle in Bolivien und Brasilien** — In Paraguay soll die Stadt Alberdi wegen drohenden Hochwassers evakuiert werden.
+- [27.12., 06:34] **Diplomatischer Durchbruch - OSZE einigt sich für vier Jahre auf Vorsitzstaaten** — Der Ständige Rat der Organisation für Sicherheit und Zusammenarbeit in Europa hat sich für die nächsten vier Jahre auf den Vorsitz geeinigt.
+- [27.12., 06:34] **Magdeburg - SPD-Generalsekretär warnt CDU in Sachsen-Anhalt vor Unterstützung von AfD-Landesregierung** — SPD-Generalsekretär Klüssendorf hat die CDU in Sachsen-Anhalt davor gewarnt, Vorhaben der AfD-Landesregierung zu unterstützen.
+- [27.12., 06:34] **Silvesterfeuerwerk - Bundesärztekammer dringt auf Böllerverbote auf Landesebene** — Bundesärztekammer-Präsident Reinhardt dringt erneut darauf, den Bundesländern schon 2027 eigene Verbote von Silvesterböllern zu erlauben. Dafür fehlt bislang eine Öffnungsklausel im Sprengstoffrecht des Bundes. Wenn sich die Politik schon …
+- [27.12., 06:34] **Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne** — Nach den beiden Luftraumverletzungen in Finnland in den vergangenen Tagen meldet Polen als weiteres NATO-Land ein russisches Flugobjekt.
+- [27.12., 06:34] **Nahost - Elf Tote durch israelische Angriffe im Gazastreifen- hochrangiges Hisbollah-Mitglied im Libanon getötet** — Die israelische Armee hat bei Angriffen im Gazastreifen nach palästinensischen Angaben elf Menschen getötet, darunter ein Kind.
+- [27.12., 06:34] **Libanon - Hisbollah nimmt Proteste nach Pause über Weihnachten wieder auf** — Nach einer Unterbrechung über Weihnachten hat die pro-iranische Hisbollah-Miliz im Libanon ihre Proteste wieder aufgenommen.
+- [27.12., 06:34] **Konzerte und Sport - Justizministerin Hubig will den Weiterverkauf von Tickets begrenzen** — Bundesjustizministerin Hubig verlangt mehr Tempo, bei der Regulierung des Zweitmarktes für Konzert- und Sport-Tickets. Es gehe darum, Spekulation und Geschäftemacherei auf Kosten der Fans zu unterbinden, sagte die SPD-Politikerin der …
+- [27.12., 06:34] **Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS** — Zwei Astronauten der Internationalen Raumstation ISS sollen heute die Reparaturarbeiten am Kühlsystem fortsetzen.
+- [27.12., 06:34] **Nigeria - Rund 40 Tote bei Gedränge um Essensspenden** — In Nigeria sind im Gedränge um Essensspenden an Weihnachten fast 40 Menschen ums Leben gekommen.
+- [27.12., 06:34] **Wetter - Bewölkt, gebietsweise Regen, in höheren Lagen Schnee, 5 bis 9 Grad** — Das Wetter: Stark bewölkt. In der ersten Tageshälfte verbreitet Regen, ab Mittag nur noch gebietsweise, im Südosten länger andauernd. Ab 800 Metern Schnee. Höchstwerte 5 bis 9 Grad. Morgen stark bewölkt und wechselhaft mit Schauern oder …
 
 ## FAZ
 
+- [27.12., 06:13] **Feiertage: Brückentage clever nutzen und Urlaubszeit verlängern** — Die Feiertage im kommenden Jahr liegen wieder nicht besonders arbeitnehmerfreundlich. Wer möglichst viel freie Zeit für den Urlaub herausholen möchte, kann Brückentage aber clever nutzen.
 - [27.12., 03:19] **USA unter Trump: Spekulationen über US-Militäreinsatz in Kuba: Havanna schließt „Kapitulation“ aus** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [27.12., 01:43] **Wartezeiten: Sieben-Tage-Garantie für Facharzttermin reicht laut Kassen nicht** — Eine Sieben-Tage-Garantie klingt nach schnellen Facharztterminen. Doch laut GKV-Spitzenverband würden damit rund 95 Prozent der Fälle nicht erfasst. Statt einer pauschalen Garantie sei mehr Differenzierung nötig.
 - [27.12., 01:24] **Liveblog Nahost: Israel: Ranghohes Hizbullah-Mitglied in Libanon getötet** — Angriff südlich von Beirut +++ Tödliche Huthi-Angriffe auf Riad und eine Schule im Jemen +++ Kataib Hizbullah warnt Anwohner nahe US-Botschaft in Bagdad +++ alle Entwicklungen im Liveblog
@@ -76,10 +79,11 @@ Status: Tagesschau: 25 · Deutschlandfunk: 15 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [26.12., 16:24] **Influencerin: Patrice Aminati: „Ich habe nur noch wenige Asse im Ärmel“** — Neuer Rückschlag für die Influencerin und Mutter Patrice Aminati: Sie ist unheilbar an Krebs erkrankt; nun gab es eine neue Diagnose.
 - [26.12., 16:09] **Flüge gestrichen: Schwere Schneefälle in Japan** — Verkehrszeichen zugeschneit und Sturmwarnung ausgesprochen - im Norden Japans sorgten starke Schneefälle sogar für hunderte Flugausfälle.
 - [26.12., 16:08] **F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Die (Nicht-) Rettung des Wals Timmy** — In der dritten Best of-Folge 2026 senden wir eine Wiederholung einer Sendung über Wal Timmy. Unsere Wissens-Redakteurin Petra Ahne hielt das für „fabulierenden Aktionismus". Buchautor und Rezensent Paul Ingendaay wagte den Vergleich mit …
-- [26.12., 15:52] **künstliches Glitzern: Produktion von Labor-Diamanten in China boomt** — Statt im Erdmantel über Jahrmillionen werden in China Diamanten in riesigen Druckbehältern hergestellt. Sie kosten nur rund ein Zehntel von dem, was für Naturdiamanten verlangt wird.
 
 ## Spiegel
 
+- [27.12., 06:16] **Sie haben an den Feiertagen gemerkt: Sie wollen sich trennen. Aber ist jetzt der ideale Zeitpunkt dafür?** — Gerade über Weihnachten geraten Paare in die Krise. Warum ist das so? Und woran spürt man, dass man die Beziehung wirklich beenden will? Trennungsexpertin Carlotta Welding gibt Rat.
+- [27.12., 06:15] **»Tatort«-Vote: Wie gefiel Ihnen »Die guten Leute« mit Schenk und Ballauf?** — Ein Geselle liegt erschlagen in der Backstube, eine Tochter kämpft ums Erbe, ein Adoptivkind sucht nach der leiblichen Mutter. Dieser »Tatort« hätte noch einer Feinjustierung bedurft. Oder sind Sie anderer Meinung?
 - [27.12., 05:30] **Sex in der Partnerschaft: »Die Person, die weniger Sex will, ist mächtiger in der Beziehung«** — Wann sind wir zufrieden im Bett? Der Paartherapeut Ulrich Clement erklärt, warum Frauen heute selbstbewusster Nein sagen. Und was Paare tun können, wenn einer mehr Lust hat als der andere.
 - [27.12., 05:30] **Sexleben: Wie zufrieden sind Sie im Vergleich zu anderen?** — Finden Sie mit unserem interaktiven Tool heraus, ob Sie sexuell zufriedener sind als andere. Wir verraten es auch niemandem.
 - [26.12., 23:03] **Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv** — Die Demonstrationen gegen die neue israelische Regierung sind wieder eskaliert. Premier Eisenkot und sein Sicherheitsminister planen eine Dringlichkeitssitzung wegen der steigenden Zahl versuchter Lynchmorde.
@@ -103,29 +107,29 @@ Status: Tagesschau: 25 · Deutschlandfunk: 15 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [26.12., 16:09] **Premier League: Nicolas Jackson führt Aston Villa zum Sieg gegen Leeds United** — Nur Erling Haaland hat in dieser Premier-League-Saison mehr Tore erzielt als Nicolas Jackson. Auch am Weihnachtsspieltag trifft der Ex-Bayern-Stürmer. Danach profitiert sein Club Aston Villa von einem absurden Eigentor.
 - [26.12., 16:08] **Journalismus im Wandel: Zwei Reporterinnen darüber, was besser geworden ist - und was schlechter** — Als Barbara Supp beim SPIEGEL anfing, gab es in der Redaktion viel Geld, wenige Frauen und reichlich Selbstbewusstsein. Sylvie Gühmann erlebt ein anderes Haus. Zwei Reporterinnen darüber, was besser geworden ist. Und was schlechter.
 - [26.12., 15:40] **Israel: Mit wüsten Ausschreitungen seiner Anhänger versucht Netanyahu, die neue Regierung in Misskredit zu bringen** — Morddrohungen gegen Minister, Feuer auf den Straßen: Anhänger des abgewählten Premiers Netanyahu machen Front gegen Israels neue Regierung. Vieles erinnert an 1995 – an die Wochen, bevor Yitzhak Rabin ermordet wurde.
-- [26.12., 15:38] **Donald Trump und Grönland: Dänisches Staatsgebiet verteidigen, notfalls mit Waffen** — Als Donald Trump ankündigt, Grönland zu erobern, widersetzen sich die Einwohner – und mit ihnen die Regierung in Kopenhagen. Das kleine Königreich schickt Soldaten. Im Gepäck: Blutkonserven und eine klare Anweisung.
-- [26.12., 15:36] **»Borgen« im SPIEGEL-Serienkanon: Diese Serie macht Bock auf Demokratie** — Die Deformationen der Macht, die Freuden der Opposition: Wie keine andere Erzählung des Serienzeitalters leuchtete »Borgen« die Widersprüche des modernen Politikbetriebs aus. Platz zwei unseres Serienkanons.
 
 ## Zeit
 
+- [27.12., 06:19] **Brände: Wohnhaus und Scheune stehen in Flammen**
+- [27.12., 06:15] **Stromausfall in Berlin: Kai Wegner sieht kritische Infrastruktur besser geschützt** — Vor einem Jahr waren Teile Berlins nach einem Brandanschlag tagelang ohne Strom. Jetzt sei die kritische Infrastruktur sicherer, sagt Berlins Regierender Bürgermeister.
+- [27.12., 06:00] **Umfrage: Opaschowski: Gespaltene Stimmungslage zum Jahreswechsel**
+- [27.12., 06:00] **Bildung: «Sind super stolz auf mich» - Erste der Familie an der Uni**
+- [27.12., 06:00] **Tourismus im Norden: Meer und mehr: Das bietet der Norden zum Jahreswechsel**
+- [27.12., 06:00] **Zukunft der SPD: Woidke will SPD-Chef in Brandenburg bleiben**
+- [27.12., 05:55] **Serbien: Serbien wählt neuen Staatspräsidenten** — Nach der Parlamentswahl könnte mit der Präsidentenwahl der Machtwechsel in Serbien gefestigt werden. Der Kandidat der Studentenbewegung gilt as klarer Favorit.
 - [27.12., 05:30] **Fußball: Linke-Politiker will regelmäßig Bundesliga live im Free-TV**
 - [27.12., 05:30] **Abgeordnete sollen entscheiden: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor**
 - [27.12., 05:30] **Blick in die Fundbüros: Gefunden in Bus und Bahn: Was 2026 in Berlin vergessen wurde**
-- [27.12., 05:30] **Historischer Turm: Nach über 100 Jahren wieder Licht für Schinkelturm auf Rügen**
-- [27.12., 05:26] **Spannungen USA-Kuba: Kuba schließt Kapitulation vor den USA aus**
-- [27.12., 05:22] **Konjunktur: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein**
 - [27.12., 05:16] **Unser Personal Trainer: Die Planke mit Tennisball** — Normale Liegestütze oder Planks werden mit der Zeit langweilig. Diese Übung für die Stabilität nicht! Aber Vorsicht: Sie hat es in sich.
 - [27.12., 05:16] **Unser Personal Trainer: Die Planke mit Tennisball** — Normale Liegestütze oder Planks werden mit der Zeit langweilig. Diese Übung für die Stabilität nicht! Aber Vorsicht: Sie hat es in sich.
 - [27.12., 05:14] **Kirche in der Schweiz: Mehr Haus, weniger Gott** — Die Einnahmen der Kirchen sinken, das Geld für den Erhalt der schlecht besuchten Gotteshäuser ist knapp. Und jetzt? Die Schweizer entdecken Kirchen als Immobilienanlage.
 - [27.12., 05:14] **Schöffenwahl: Stefanie Hubig kündigt Unterstützung für Länder bei Schöffenwahl an** — Das Bundesjustizministerium will die Auswahl ehrenamtlicher Richter stärker begleiten. Neue gesetzliche Regeln unter anderem gegen extremistische Schöffen sind geplant.
 - [27.12., 05:14] **Schwimmen: Frau Reich will noch mal zur WM** — Mit 90 Jahren schwimmt Helga Reich noch immer um Weltrekorde. Durch diesen Sport hat sie spät in ihrem bewegten Leben eine ganz besondere Freiheit gefunden.
-- [27.12., 05:13] **Immobilienkauf als Paar: Das Haus ist fertig! Die Beziehung auch?** — Bauen? Eine verdammt teure Entscheidung. Neun Tipps, wie Paare diese Phase überstehen, ohne sich zu trennen. Und ja, dazu gehört: das Worst-Case-Szenario durchzuspielen.
-- [27.12., 05:13] **Mitarbeiter in einer Jugendherberge: »Ich kann keinen Cent zurücklegen«** — Hannes, 63, verdient monatlich 2.300 Euro. Da er mal selbstständig war, kann er nicht aus der privaten Krankenversicherung raus – das kostet ihn 649 Euro. Der Kontoauszug
-- [27.12., 05:12] **Staatsverschuldung in Frankreich: Müssen die Deutschen bald für Frankreich zahlen?** — In Paris hoffen Politiker, dass Europa dem Land hilft, seine Schulden loszuwerden. Der Ex-Chef der französischen Notenbank jedoch hält das für keine gute Idee.
-- [27.12., 05:05] **Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen**
 
 ## NZZ
 
+- [27.12., 06:21] **DIE NEUESTEN ENTWICKLUNGEN - Mögliche Militäroperation gegen Kuba: Marco Rubio hat erst Pläne vorbereitet, jetzt mahnt er zur Vorsicht** — US-Präsident Donald Trump erwägt einen Schlag gegen das kommunistische Regime. Ein Überblick über die Lage, und darüber, welche politischen Lager sich für oder gegen eine Intervention aussprechen.
+- [27.12., 05:55] **VIDEO - Der Brand in Crans-Montana: Was die Aufnahmen aus der Unglücksnacht zeigen** — In der Neujahrsnacht filmen Gäste in der Bar «Le Constellation» die Party. Wenig später halten ihre Handykameras fest, wie eine Katastrophe beginnt. Was zeigen diese Videos? Eine Videorekonstruktion.
 - [27.12., 05:30] **Elon Musk, Sam Altman und Dario Amodei sind die Genies des KI-Zeitalters. Doch Mark Zuckerberg schlägt sie alle** — Der Meta-Gründer braucht nicht das beste Modell, um das globale KI-Wettrennen zu gewinnen. Jolly reicht ihm.
 - [27.12., 05:30] **Donald Trump hat den direkten Draht zum Volk verloren. Geht mit ihm die Ära des Populismus zu Ende?** — Mit dem neuen Kongress ist die wirkmächtigste Erzählung des Populismus Geschichte. Doch in Europa hält sich die Ideologie. Noch.
 - [27.12., 05:30] **Harte Zeiten für Pessimisten: Die Aktienrally dürfte auch 2027 weitergehen** — Geht es nach den führenden Banken, werden Aktionäre auch 2027 reich beschenkt. Und sollte die Stimmung kippen, gibt es einen sicheren Hafen: die Schweiz.
@@ -140,14 +144,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 15 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [27.12., 05:30] **Zeigt die tiefe Geburtenrate erste Folgen?** — Dass immer weniger Kinder geboren werden, löst eine Kettenreaktion in der Infrastruktur aus. Zuerst schliessen Geburtsabteilungen, dann trifft es die ersten Kitas und Kindergärten, schliesslich bleiben immer mehr Schulzimmer leer. Und das …
 - [27.12., 05:30] **KOMMENTAR - Achtung, Weltuntergang: Wir sind plötzlich alle Prepper!** — Laut dem Doom-Marketing der KI-Könige steht die Apokalypse kurz bevor. Tatsächlich droht uns eine schmerzhafte Transformation. Doch es sind gute Zeiten für den Kampf gegen den Demografieschock, marode Sicherheitssysteme – und die …
 - [27.12., 05:30] **Kann die Schweiz noch reicher werden? «Es gibt keine fixe Obergrenze», sagt der Chefökonom des Bundes** — Der Wohlstand der Schweizerinnen und Schweizer ist in den letzten Jahrzehnten stark gewachsen. Damit es so weitergeht, muss das Land einiges richtig machen.
-- [27.12., 05:30] **Das Superwahljahr 2027 werde ein Stresstest für die EU, schreibt der Politologe Ivan Krastev. Wird sie das überleben?** — Die extreme Rechte und die extreme Linke sind nicht mehr nur Gäste der europäischen Politik. Sie sind zunehmend ihre Architekten, wie der bulgarische Europa-Experte Ivan Krastev schreibt. Mit ungeahnten Folgen.
-- [27.12., 05:30] **Es ist lange her, dass britische Premierminister richtig erfolgreich waren. Wird es Andy Burnham gelingen?** — Der Regierungschef Grossbritanniens hat mit seinem Zehnjahresplan ein progressives Nostalgieprogramm vorgelegt. Bis jetzt ist nicht klar, wie er das finanzieren möchte.
 
 ## BBC World
 
-- [27.12., 05:12] **People killed in crush at Cameroon stadium before Tiakola concert** — A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.
+- [27.12., 06:20] **People killed in crush at Cameroon stadium before Tiakola concert** — A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.
+- [27.12., 06:17] **Hezbollah's top military commander killed in Israeli air strike** — It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 - [27.12., 01:40] **Scores injured as Pro-Netanyahu protesters clash with Israeli police** — Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
-- [27.12., 01:38] **Hezbollah's top military commander targeted in air strike, Israel says** — It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 - [27.12., 01:03] **Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes** — How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
 - [27.12., 00:06] **Watch: Korean food is disappearing across the country - the BBC cooks some to find out why** — The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.
 - [27.12., 00:05] **Korean food is having a global moment - but is struggling at home** — The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
