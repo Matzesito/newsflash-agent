@@ -1,67 +1,72 @@
 # Feed-Schnappschuss
 
-Erstellt: 28.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 28.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 21 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 20 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
-- [28.12., 04:49] **tagesschau in 100 Sekunden**
+- [28.12., 06:37] **Dritter Außeneinsatz am Kühlsystem der ISS nötig laut NASA**
+- [28.12., 06:30] **Deutsche Wirtschaftsverbände blicken gemischt auf 2027**
+- [28.12., 06:29] **Schutzstatus für Syrer: Verunsicherung in der syrischen Community** — Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.
+- [28.12., 06:28] **Mehrfamilienhaus in Leverkusen teilweise eingestürzt** — Im Leverkusener Stadtteil Alkenrath ist ein Mehrfamilienhaus teilweise eingestürzt. Nach Informationen des WDR handelt es sich um ein vierstöckiges Gebäude. Vor dem Einsturz seien der Polizei Explosionsgeräusche gemeldet worden.
+- [28.12., 06:21] **tagesschau in 100 Sekunden**
+- [28.12., 06:02] **Ermittlungen bestätigen russischen Marschflugkörper in Finnland**
+- [28.12., 05:59] **Israel dementiert Beteiligung nach Explosionen in Beirut**
+- [28.12., 05:54] **Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch** — Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es …
+- [28.12., 05:47] **Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen**
+- [28.12., 05:44] **US-Präsident Trump will Gesetz zu Chip-Exporten nicht unterzeichnen** — Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren und hat dafür ein entsprechendes Gesetz verabschiedet. Präsident Trump kündigte nun an, dieses nicht zu unterzeichnen. Stoppen will er es aber auch nicht.
+- [28.12., 05:44] **Saicic gewinnt Präsidentschaftswahl in Serbien**
 - [28.12., 03:17] **Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs** — Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.
-- [28.12., 03:05] **Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien** — Im Oktober hatte die Studentenliste schon die Parlamentswahl in Serbien gewonnen, nun siegte ihr Kandidat Saičić bei der Präsidentschaftswahl. Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben nun auf einen Neuanfang. Von …
+- [28.12., 03:05] **Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien** — Im Oktober hatte die Studentenliste schon die Parlamentswahl in Serbien gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentschaftswahl. Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben nun auf einen Neuanfang. Von …
 - [28.12., 00:36] **Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl** — Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.
 - [27.12., 23:59] **tagesthemen**
-- [27.12., 23:36] **Der Winter nach der Flutkatastrophe in Nepal**
-- [27.12., 23:33] **Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung**
-- [27.12., 23:29] **Sorgen vor einer möglichen Invasion des US-Militärs in Kuba**
 - [27.12., 23:21] **Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl**
-- [27.12., 23:20] **Präsidentschaftswahl in Serbien: Radomir Saicic gewinnt mit deutlichem Vorsprung**
 - [27.12., 22:54] **tagesschau**
 - [27.12., 22:19] **Darts-WM: Schindler mit historischem Neundarter ins Achtelfinale** — Der erste deutsche Neundarter bei der Darts-WM ist perfekt: Martin Schindler hat im Londoner Alexandra Palace eine begeisternde Partie gespielt und ist ins Achtelfinale eingezogen.
 - [27.12., 21:12] **FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?** — Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?
 - [27.12., 20:46] **tagesschau 20:00 Uhr** — Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der …
-- [27.12., 20:35] **Astronauten im Außeneinsatz zur Reparatur der ISS**
-- [27.12., 20:30] **Spritpreisdeckel soll am 6. Januar in Kraft treten**
 - [27.12., 20:27] **tagesschau mit Gebärdensprache**
 - [27.12., 20:19] **Erneut Tote bei russischen Angriffen in der Ukraine** — Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.
 - [27.12., 19:56] **Kamerun: Mehr als 20 Tote bei Konzert in Kamerun** — Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.
 - [27.12., 19:14] **Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt** — Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.
 - [27.12., 19:13] **Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus** — Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. Das Haus ist einsturzgefährdet.
-- [27.12., 18:39] **Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten** — Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken.
-- [27.12., 17:30] **tagesschau**
-- [27.12., 17:28] **Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?** — Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht …
-- [27.12., 17:10] **Astronauten beginnen weiteren Außeneinsatz an der ISS** — Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.
 
 ## Deutschlandfunk
 
-- [28.12., 05:15] **Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest** — Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der …
-- [28.12., 05:15] **CDU - Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor** — Der Wahlforscher Matthias Jung hat Bundeskanzler Merz schwere Fehler bei der Regierungsführung und der politischen Ausrichtung der CDU vorgeworfen.
-- [28.12., 05:15] **Medieninterview - Nahles: Weniger Geflüchtete in Grundsicherung** — Die Zahl der geflüchteten Menschen, die in Deutschland Grundsicherung beziehen, ist gesunken.
-- [28.12., 05:15] **Arbeitsmarkt - Bildungsurlaub ab Januar auch in Sachsen: Wirtschaftsminister Panter nennt Regelung fair und zeitgemäß** — Sachsens Wirtschaftsminister Panter hat den gesetzlichen Anspruch auf Bildungsurlaub ab dem 1. Januar als ausgewogenen Schritt für Arbeitnehmer und Betriebe bezeichnet.
-- [28.12., 05:15] **Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien** — In Serbien steht der Präsidentschaftskandidat der Studentenliste, Saičić, vor einem deutlichen Wahlsieg. Laut offiziellen Teilergebnissen kann der 65-jährige Chemieprofessor mit rund 84 Prozent der Stimmen rechnen.
-- [28.12., 05:15] **Karibik - Sorge vor US-Militäreinsatz: Kanada rät von Reisen nach Kuba ab** — Vor dem Hintergrund wachsender Spekulationen über einen Militäreinsatz der USA gegen Kuba hat Kanada seine Bürger aufgefordert, nicht erforderliche Reisen auf die Insel in der Karibik zu vermeiden.
-- [28.12., 05:15] **Geplante Enteignungen - Vonovia-Chef Mucic lehnt Gespräche mit Die Linke vorerst ab** — Der Vorstandsvorsitzende des größten deutschen Immobilienkonzerns Vonovia, Mucic, hat weitere Gespräche mit der Partei Die Linke über die Wohnungspolitik in Berlin vorerst abgelehnt.
-- [28.12., 05:15] **CCC - Immer nur WhatsApp? Chaos Computer Club rät Elterngruppen zur Alternative** — Die Sprecherin des Chaos Computer Clubs, Eickstädt, hat vor der weiteren Machtkonzentration bei großen Technologiekonzernen gewarnt.
-- [28.12., 05:15] **Frauengesundheit - Endometriose-Modellregion Saarland: Zwischenbilanz fällt gemischt aus** — Rund ein Jahr nach dem Landtagsbeschluss zum Ausbau des Saarlands zur Endometriose-Modellregion fällt die Zwischenbilanz gemischt aus.
-- [28.12., 05:15] **Fahrrad-Verkehr - "Schrotträder" blockieren zu viele Stellplätze: Kommunen wollen einfachere Entsorgungsmöglichkeiten** — Der Deutsche Städtetag mahnt neue Regelungen für eine einfachere Entsorgung kaputter Fahrräder an.
-- [28.12., 05:15] **Klischees in Rentendebatte - Verbandspräsident verärgert über Politik: "Mit Anfang 60 kann man sehr wohl noch gut auf dem Dach stehen"** — Der Zentralverband des Deutschen Dachdeckerhandwerks wehrt sich dagegen, von der Politik ständig als Paradebeispiel für Berufe genannt zu werden, in denen man kaum bis zur Regelaltersgrenze durchhalten könne.
-- [28.12., 05:15] **Medienbericht - Katholische Kirche hat bundesweit zuletzt mindestens 52 Gotteshäuser aufgegeben** — 2025 sind deutschlandweit mindestens 52 römisch-katholische Kirchen profaniert worden.
-- [28.12., 05:15] **Mosambik - Gräueltaten an Christen: Mutmaßliche Dschihadisten enthaupten nach Überfall auf Gottesdienst mindestens 34 Menschen** — In Mosambik haben offenbar dschihadistische Terroristen Gräueltaten an Christen verübt.
-- [28.12., 05:15] **Strafanzeige in Belgien - Foltervorwürfe im Kongo: Militär verwehrt Ermittlern Zutritt zu mutmaßlichen Geheimgefängnissen** — In der Demokratischen Republik Kongo erschwert das Militär offenbar die Aufklärung schwerer Foltervorwürfe gegen staatliche Sicherheitskräfte.
-- [28.12., 05:15] **Nach internationaler Kritik - Malediven heben Verbot von Weihnachts- und Neujahrsfeiern wieder auf** — Die Malediven haben ein Verbot von Weihnachts- und Neujahrsfeiern wieder aufgehoben.
-- [28.12., 05:15] **Tokio - Japan richtet zwei zum Tode verurteilte Männer hin** — In Japan sind zwei zum Tode verurteilte Männer hingerichtet worden.
-- [28.12., 05:15] **Asien - Ausschreitungen vor geplanter Rückkehr Hasinas nach Bangladesch** — Die zum Tode verurteilte frühere Regierungschefin von Bangladesch, Hasina, will heute aus dem indischen Exil in ihre Heimat zurückkehren.
-- [28.12., 05:15] **Libanon - Schwere Explosionen im Süden von Beirut - erneute israelische Angriffe bestätigten sich bisher nicht** — Im Süden der libanesischen Hauptstadt Beirut hat es in der Nacht schwere Explosionen gegeben.
-- [28.12., 05:15] **Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an** — Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen …
-- [28.12., 05:15] **Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta** — Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.
-- [28.12., 05:15] **Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben** — US-Präsident Trump verweigert seine Unterschrift unter das Exportkontrollgesetz für Hochleistungs-Computerchips.
-- [28.12., 05:15] **"La Boisserie" - Anwesen von Charles de Gaulle zu historischem Denkmal erklärt** — Das ehemalige Wohnhaus des früheren französischen Präsidenten de Gaulle ist zum historischen Denkmal erklärt worden.
-- [28.12., 05:15] **Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS** — Zwei Astronauten der Internationalen Raumstation ISS haben einen weiteren Außeneinsatz begonnen.
-- [28.12., 05:15] **Skispringen - Vierschanzentournee startet in Oberstdorf - erstmals auch komplett für Frauen** — Im Skispringen beginnt heute im bayerischen Oberstdorf die 75. Vierschanzentournee.
-- [28.12., 05:15] **Wetter - In der Nacht von Nordwesten aufziehender Regen - Temperaturen 8 bis 0 Grad** — Das Wetter: Am Abend und in der Nacht im Nordwesten einsetzender Regen, bis zum Morgen die Donauregion erreichend. Über 800 Meter Schnee. Tiefstwerte 8 bis 0 Grad.
+- [28.12., 06:29] **Nordrhein-Westfalen - Haus in Leverkusen eingestürzt - Feuerwehr geht von elf Vermissten aus** — In Leverkusen ist ein Mehrfamilienhaus eingestürzt.
+- [28.12., 06:29] **Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien** — In Serbien steht der Präsidentschaftskandidat der Studentenliste, Saičić, vor einem deutlichen Wahlsieg. Laut offiziellen Teilergebnissen kann der 65-jährige Chemieprofessor mit rund 84 Prozent der Stimmen rechnen.
+- [28.12., 06:29] **Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest** — Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der …
+- [28.12., 06:29] **CDU - Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor** — Der Wahlforscher Matthias Jung hat Bundeskanzler Merz schwere Fehler bei der Regierungsführung und der politischen Ausrichtung der CDU vorgeworfen.
+- [28.12., 06:29] **Medieninterview - Nahles: Weniger Geflüchtete in Grundsicherung** — Die Zahl der geflüchteten Menschen, die in Deutschland Grundsicherung beziehen, ist gesunken.
+- [28.12., 06:29] **Arbeitsmarkt - Bildungsurlaub ab Januar auch in Sachsen: Wirtschaftsminister Panter nennt Regelung fair und zeitgemäß** — Sachsens Wirtschaftsminister Panter hat den gesetzlichen Anspruch auf Bildungsurlaub ab dem 1. Januar als ausgewogenen Schritt für Arbeitnehmer und Betriebe bezeichnet.
+- [28.12., 06:29] **Karibik - Sorge vor US-Militäreinsatz: Kanada rät von Reisen nach Kuba ab** — Die kanadische Regierung hat die Bürger des Landes aufgefordert, bis auf Weiteres von nicht erforderlichen Reisen nach Kuba abzusehen.
+- [28.12., 06:29] **Geplante Enteignungen - Vonovia-Chef Mucic lehnt Gespräche mit Die Linke vorerst ab** — Der Vorstandsvorsitzende des größten deutschen Immobilienkonzerns Vonovia, Mucic, hat weitere Gespräche mit der Partei Die Linke über die Wohnungspolitik in Berlin vorerst abgelehnt.
+- [28.12., 06:29] **CCC - Immer nur WhatsApp? Chaos Computer Club rät Elterngruppen zur Alternative** — Die Sprecherin des Chaos Computer Clubs, Eickstädt, hat vor der weiteren Machtkonzentration bei großen Technologiekonzernen gewarnt.
+- [28.12., 06:29] **Frauengesundheit - Endometriose-Modellregion Saarland: Zwischenbilanz fällt gemischt aus** — Rund ein Jahr nach dem Landtagsbeschluss zum Ausbau des Saarlands zur Endometriose-Modellregion fällt die Zwischenbilanz gemischt aus.
+- [28.12., 06:29] **Fahrrad-Verkehr - "Schrotträder" blockieren zu viele Stellplätze: Kommunen wollen einfachere Entsorgungsmöglichkeiten** — Der Deutsche Städtetag mahnt neue Regelungen für eine einfachere Entsorgung kaputter Fahrräder an.
+- [28.12., 06:29] **Klischees in Rentendebatte - Verbandspräsident verärgert über Politik: "Mit Anfang 60 kann man sehr wohl noch gut auf dem Dach stehen"** — Der Zentralverband des Deutschen Dachdeckerhandwerks wehrt sich dagegen, von der Politik ständig als Paradebeispiel für Berufe genannt zu werden, in denen man kaum bis zur Regelaltersgrenze durchhalten könne.
+- [28.12., 06:29] **Medienbericht - Katholische Kirche hat bundesweit zuletzt mindestens 52 Gotteshäuser aufgegeben** — 2025 sind deutschlandweit mindestens 52 römisch-katholische Kirchen profaniert worden. Das berichtete die Neue Osnabrücker Zeitung unter Berufung auf die Deutsche Bischofskonferenz.
+- [28.12., 06:29] **Mosambik - Gräueltaten an Christen: Mutmaßliche Dschihadisten enthaupten nach Überfall auf Gottesdienst mindestens 34 Menschen** — In Mosambik haben offenbar dschihadistische Terroristen Gräueltaten an Christen verübt.
+- [28.12., 06:29] **Strafanzeige in Belgien - Foltervorwürfe im Kongo: Militär verwehrt Ermittlern Zutritt zu mutmaßlichen Geheimgefängnissen** — In der Demokratischen Republik Kongo erschwert das Militär offenbar die Aufklärung schwerer Foltervorwürfe gegen staatliche Sicherheitskräfte.
+- [28.12., 06:29] **Nach internationaler Kritik - Malediven heben Verbot von Weihnachts- und Neujahrsfeiern wieder auf** — Die Malediven haben ein Verbot von Weihnachts- und Neujahrsfeiern wieder aufgehoben.
+- [28.12., 06:29] **Tokio - Japan richtet zwei zum Tode verurteilte Männer hin** — In Japan sind zwei zum Tode verurteilte Männer hingerichtet worden.
+- [28.12., 06:29] **Asien - Ausschreitungen vor geplanter Rückkehr Hasinas nach Bangladesch** — Die zum Tode verurteilte frühere Regierungschefin von Bangladesch, Hasina, will heute aus dem indischen Exil in ihre Heimat zurückkehren.
+- [28.12., 06:29] **Libanon - Schwere Explosionen im Süden von Beirut - erneute israelische Angriffe bestätigten sich bisher nicht** — Im Süden der libanesischen Hauptstadt Beirut hat es in der Nacht schwere Explosionen gegeben.
+- [28.12., 06:29] **Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an** — Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen …
+- [28.12., 06:29] **Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta** — Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.
+- [28.12., 06:29] **Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben** — US-Präsident Trump verweigert seine Unterschrift unter das Exportkontrollgesetz für Hochleistungs-Computerchips. Er revidiert damit seine Ankündigung von vergangener Woche.
+- [28.12., 06:29] **"La Boisserie" - Anwesen von Charles de Gaulle zu historischem Denkmal erklärt** — Das ehemalige Wohnhaus des früheren französischen Präsidenten de Gaulle ist zum historischen Denkmal erklärt worden. Das Kulturministerium in Paris teilte mit, es handele sich um einen symbolträchtigen Erinnerungsort, der untrennbar mit …
+- [28.12., 06:29] **Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS** — Zwei Astronauten der Internationalen Raumstation ISS haben einen weiteren Außeneinsatz begonnen. Sie versuchen, ein defektes Kühlsystem zu reparieren. Bereits an Heiligabend hatten sie mehrere Stunden damit verbracht.
+- [28.12., 06:29] **Skispringen - Vierschanzentournee startet in Oberstdorf - erstmals auch komplett für Frauen** — Im Skispringen beginnt heute im bayerischen Oberstdorf die 75. Vierschanzentournee.
 
 ## FAZ
 
+- [28.12., 06:22] **8:7 nach 1:7: Das verrückteste Fußballspiel des Jahres** — Ein frostiger Sonntag in der Kreisliga C Frankfurt: Beim BSC Schwarz-Weiß 1919 muss der Coach ins Tor – und bis zur Pause sieben Gegentreffer hinnehmen. Dann beginnt der „Tsubasa-Fußball“.
+- [28.12., 06:21] **Nach Weihnachten: Das gilt beim Umtausch von Geschenken** — Das Hemd zu weit, der Schlafanzug zu bunt: Nach Weihnachten beginnt das große Umtauschen. Welche Rechte haben Verbraucher?
+- [28.12., 06:11] **Louvre-Architektin: Ein neuer Raum für die Mona Lisa** — In Doha hat sie nach Ideen Gerhard Richters gebaut, in New York und London Museen erweitert. Jetzt wird Annabelle Selldorf auch den Pariser Louvre renovieren. Wie geht die deutsche Architektin ihre Projekte an?
+- [28.12., 06:07] **Rettungseinsatz läuft: Mehrfamilienhaus in Leverkusen eingestürzt** — Mitten in der Nacht stürzt in Leverkusen ein vierstöckiges Wohnhaus ein. Die Feuerwehr geht von elf Vermissten aus.
+- [28.12., 05:55] **Ex-Tradwife im Interview: „Ich glaube nicht, dass Männer zu Hause das Sagen haben sollten“** — Bernadine Bluntly wurde als Tradwife berühmt – dann trennte sie sich von ihrem Mann. Ein Gespräch über konservative Scheinwelten in den USA und häusliche Gewalt unter dem Deckmantel der Bibel.
 - [28.12., 04:59] **Gewaltverbrechen: Zwei zum Tode verurteilte Männer in Japan hingerichtet** — Zehn Jahre nach einem verheerenden Amoklauf wird in Japan der Täter am Galgen hingerichtet. Trotz Kritik hält das Land auch unter Ministerpräsidentin Takaichi an der Todesstrafe fest.
 - [28.12., 04:47] **Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert** — Die Waffenlieferungen in die Ukraine treiben die deutsche Rüstungsexport-Bilanz in die Höhe. Besonders heikel sind aber die Genehmigungen für ein anderes Land unter den zehn wichtigsten Empfängern.
 - [28.12., 03:45] **USA unter Trump: Trump will Gesetz zu Chip-Exporten weder unterzeichnen noch stoppen** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
@@ -74,7 +79,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [27.12., 21:45] **Serbien: Die Studenten gewinnen auch die Präsidentenwahl** — Der Chemieprofessor Radomir Saičić wird Nachfolger von Aleksandar Vučić als Staatspräsident Serbiens. Der Kandidat der Studentenbewegung erhielt gut 80 Prozent der Stimmen.
 - [27.12., 21:28] **laut Polizei: Über Finnland abgeschossenes Flugobjekt war russischer Marschflugkörper** — Nach dem Abschuss auf finnischem Gebiet bestätigt die Polizei, dass es sich bei dem Flugobjekt um einen russischen Marschflugkörper handelt. Nun soll versucht werden, zu klären, was sein anvisiertes Ziel war.
 - [27.12., 20:29] **Liveblog Ukrainekrieg: Moldau protestiert gegen russische Drohnen im eigenen Luftraum** — Moldaus Außenministerium: „Ernsthafte Bedrohung der Souveränität Moldaus“ +++ Russland soll verstärkt Chefs europäischer Rüstungskonzerne bedrohen +++ Russen und Ukrainer berichten von gegenseitigen Angriffen nach Ende der …
-- [27.12., 20:28] **Nach Truppenbewegungen: Havanna zeigt sich auf US-Angriff vorbereitet** — Im Rahmen der wachsenden Spannungen zwischen den USA und Kuba zeigt sich die kubanische Hauptstadt auf einen möglichen Angriff gerüstet. Auslöser sind umfangreiche Truppen- und Ma­terialverlegungen des US-Militärs.
+- [27.12., 20:28] **Spekulationen über US-einsatz: Havanna sieht sich vorbereitet – Trump warnt vor Kubas Raketen und Drohnen** — Im Rahmen der wachsenden Spannungen zwischen den USA und Kuba zeigt sich die kubanische Hauptstadt auf einen möglichen Angriff gerüstet. Der US-Präsident spricht davon, Kuba „befreien“ zu wollen.
 - [27.12., 19:46] **„Konstruktives Engagement“: OSZE einigt sich in letzter Minute auf Vorsitz** — Seit dem Ukrainekrieg zeigt sich die OSZE oft handlungsunfähig. Doch nun einigten sich die Staaten auf den Vorsitz der kommenden vier Jahre.
 - [27.12., 19:32] **Drei Tote: Schiff mit Flüchtlingen vor Kreta gesunken** — Bei dem Schiffsunglück vor Kreta konnten 45 Menschen gerettet werden, drei kamen ums Leben. Die Zahl der Geflüchteten, die zuletzt in Griechenland ankamen, steigt.
 - [27.12., 19:11] **Marschflugkörper: Wollte Russland die Luftverteidigung der NATO testen?** — Finnische Kampfflugzeuge holen einen russischen Marschflugkörper vom Himmel. Aber Drohnen und Raketen in Kombination könnten die NATO-Luftverteidigung überfordern.
@@ -82,14 +87,10 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [27.12., 18:30] **Frankfurter Mousonturm: „Wir sind das Mehrspartenhaus der Stadt“** — Ein weiteres Jahr muss der Mousonturm mit gestrichenen Bundesmitteln und einer angespannten Förderlage umgehen. Die Intendanten Anna Wagner und Marcus Droß sind im Interview dennoch optimistisch.
 - [27.12., 17:51] **Business-Ticker: Industrie baut auch im kommenden Jahr Jobs ab** — DIHK-Umfrage: Nur rund jeder achte Betrieb will Belegschaft aufstocken +++ Schweizer Textilmaschinenbauer Rieter streicht Jobs in Deutschland +++ Schraubenhersteller Würth steigert Umsatz +++ alle Neuigkeiten im Unternehmen-Liveblog
 - [27.12., 17:43] **Weihnachten: Warum der Papst vor den Gefahren der KI warnt** — Der Papst hat an den Weihnachtstagen zu einer Einhaltung des humanitären Völkerrechts in der Ukraine, im Sudan und im Gazastreifen aufgerufen. Die Adressaten nennt er nicht beim Namen.
-- [27.12., 17:27] **Rhein-Main-Liveblog: Mann soll sich in Darmstadt vor Mädchen entblößt haben** — Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.
-- [27.12., 17:22] **konflikt: Israelische Angriffe im Libanon trotz Waffenruhe** — Ministerpräsident Eisenkot kündigte weitere Militäreinsätze an. Präsident Aoun setzt nach eigenen Worten auf diplomatische Kanäle.
-- [27.12., 17:12] **Marburg-WG: So lebt Deutschlands ungewöhnlichste Studenten-WG** — Im Frühjahr sind vier Studenten in ein Häuschen der Uni Marburg eingezogen. Sie wohnen mietfrei und posten als Gegenleistung auf Social Media aus ihrem Alltag. Ist die Marburg-WG eine echte Wohngemeinschaft?
-- [27.12., 16:59] **Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“** — Elfriede Jelinek scheut die Öffentlichkeit, ihre Lieblingspublikationsform ist die eigene Homepage. Dort hat die 80 Jahre alte Nobelpreisträgerin ihren nach eigener Aussage letzten Text veröffentlicht. Was besagt er, was besagt das?
-- [27.12., 16:32] **Liveblog Nahost: Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttaten bei Protesten an** — 100 Festnahmen und Dutzende Verletzte bei Demonstration gegen die Regierung +++ Ranghohes Hizbullah-Mitglied in Libanon getötet +++ Tödliche Huthi-Angriffe auf Riad und eine Schule im Jemen +++ alle Entwicklungen im Liveblog
 
 ## Spiegel
 
+- [28.12., 06:07] **Was die USA auf Kuba erreichen wollen** — Erst Venezuela, dann Iran – und jetzt Kuba? Die USA erhöhen den Druck auf die Führung in Havanna. Dabei geht es offenbar nicht nur um einen Machtwechsel, sondern wohl auch um einen wichtigen Rohstoff und Immobilien.
 - [28.12., 05:30] **Selbstmanagement: Vier Fragen für einen gelasseneren Jahresstart im Job** — Produktiver arbeiten, besser organisiert sein, mehr schaffen: Zum Jahreswechsel wird der Job zum Optimierungsprojekt. Doch nicht alles muss effizienter werden.
 - [28.12., 04:28] **Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben** — Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China zerrütten, fürchtet Donald Trump. Ein chinesischer Angriff auf Taiwan sei »unvermeidlich«, erklärte er laut Medienberichten. Gestoppt hat er das Gesetz jedoch nicht.
 - [28.12., 02:25] **Oberstes Gericht bestätigt Verwaltungshaft für palästinensischen Aktivisten** — Der Palästinenser Mahdi Tunsi soll sechs Monate im Gefängnis bleiben. Laut Oberstem Gericht stellt der 26-jährige Student eine Gefahr für die Sicherheit Israels dar. Menschenrechtsorganisationen halten seine Inhaftierung für unrechtmäßig.
@@ -114,31 +115,36 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [27.12., 17:00] **Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird** — Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?
 - [27.12., 16:49] **»Tatort«-Finale heute aus Wien: »Dann sind wir Helden« im Schnellcheck** — Ihr Frust war unsere Lust: Adele Neuhauser und Harald Krassnitzer cruisen ein letztes Mal durch die Wiener Nacht – und mit ihnen die Hoffnung. Ein »Tatort«-Abgang mit Stil und Würde.
 - [27.12., 16:44] **Karin Hanczewski: Ex-»Tatort«-Kommissarin fürchtet, dass Rollenbilder im TV wieder enger werden** — Vor fünf Jahren outete sie sich mit 184 anderen Schauspielerinnen und Schauspielern. Trotz positiver Erfahrungen sieht Karin Hanczewski die Gefahr eines Backlashs bei Geschlechterdarstellungen.
-- [27.12., 16:40] **Ukraine-Krieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland** — Die Ukraine hat erneut eine im eigenen Land entwickelte ballistische Rakete vom Typ FP-7 eingesetzt – diesmal angeblich im russischen Hinterland.
 
 ## Zeit
 
-- [28.12., 05:31] **Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks**
-- [28.12., 05:30] **Östlicher Landesteil: Neuer Vorpommern-Kümmerer: Amt kam «überraschend»**
-- [28.12., 05:30] **Rock'n'Roll-Legende: Peter Kraus: Mit Hüftschwung und Sohn Mike auf Tournee**
-- [28.12., 05:30] **Weniger Böller?: Naturschützer rufen zum Verzicht auf privates Feuerwerk auf**
-- [28.12., 05:30] **Bundeseinheitliche Regeln?: Ministerin erwartet neues Düngerecht erst im Jahr 2028**
-- [28.12., 05:30] **Umfrage: Vorsätze für 2027: Weniger Stress und mehr Zeit für Familie**
-- [28.12., 05:30] **Sechs Tote: «Die Tat hängt über Stade»: Sechs Monate nach Gewalttat**
-- [28.12., 05:25] **Vierschanzentournee: «Gemeinsamer Meilenstein»: Frauen auf großer Skisprung-Bühne**
+- [28.12., 06:38] **Sozialstaat: Weniger Geflüchtete beziehungen Leistungen aus der Grundsicherung** — Die Zahl der Geflüchteten, die Grundsicherung beziehen, ist unter eine Million gesunken. Dadurch sind die Ausgaben für die Leistung erstmals seit 2019 nicht gestiegen.
+- [28.12., 06:37] **Unfall: Drei Menschen bei Unfall in Hamburg-Horn verletzt**
+- [28.12., 06:35] **Kriminalität: Messerangriff auf der Adenauerallee - Drei Täter flüchtig**
+- [28.12., 06:34] **Mehrfamilienhaus: Feuerwehr geht nach Hauseinsturz von elf Vermissten aus**
+- [28.12., 06:32] **Wetterbericht: Regen, Schnee und Sturm: So startet die neue Ferienwoche**
+- [28.12., 06:28] **Großbrand: Hallenkomplex brennt: Anwohner sollen Gebiet meiden**
+- [28.12., 06:22] **Notfälle: Hauseinsturz: Feuerwehr geht von elf Vermissten aus**
+- [28.12., 06:20] **Wetter: Zwischen den Jahren wird es windig und nass**
+- [28.12., 06:19] **Feuer: Bekleidungsgeschäft bei Koblenz brennt vollständig aus**
+- [28.12., 06:00] **Sahra Wagenknecht: Sahra Wagenknechts seltsame Verwandlung** — Sie wollte den Aufstieg der AfD stoppen, jetzt paktiert sie mit den Rechtsradikalen. Sahra Wagenknechts Weg ist rätselhaft. Aber man kann ihn erklären.
 - [28.12., 05:24] **Waffenlieferungen: Bundesregierung genehmigt Rüstungsexporte in Rekordhöhe** — Deutschland hat 2026 die Ausfuhr von Waffen im Wert von über 20 Milliarden Euro erlaubt – auch an Israel. Außenminister Johann Wadephul spricht von einer Kooperation.
 - [28.12., 05:20] **Axel Honneth: »Ich habe derzeit keine Angst, dass der Faschismus vor der Tür steht«** — Der Philosoph Axel Honneth verlässt die USA. Zum Abschied blickt er auf eine Regierung im Rachewahn – und erstaunlich optimistisch in die Zukunft in Deutschland.
 - [28.12., 05:09] **Hygiene im Haushalt: »Am gefährlichsten ist der Spüllappen«** — In Handtüchern, Kissen und Lappen vermehren sich Bakterien schnell – ohne dass man es sieht. Eine Hygieneinspektorin erzählt, worauf sie beim Hausputz besonders achtet.
 - [28.12., 05:07] **Kuba: Warum will Trump Kontrolle über ein Land, in dem fast alles fehlt?** — In Venezuela ging es auch ums Öl. Welche wirtschaftlichen Interessen könnten die USA in Kuba verfolgen? Antworten auf die wichtigsten Fragen
 - [28.12., 04:13] **USA und Kuba: Donald Trump bezeichnet kubanische Drohnenvorräte als Bedrohung** — »Wir haben eine Chance, Kuba zu befreien«, sagt US-Präsident Donald Trump mit Blick auf eine mögliche Militärintervention. Kanada ruft zur Wahrung des Völkerrechts auf.
-- [28.12., 01:59] **Gesundheitssystem: Krankenkassen zweifeln an Wirksamkeit der Krankenhausreform** — Nach Ansicht der Krankenkassen wird die Krankenhausreform ihre Ziele verfehlen. Wegen bestehender Ausnahmeregelungen werde sich »genau nichts« ändern.
-- [28.12., 01:56] **Rentenreform: Chef der Rentenkommission warnt vor Scheitern der Reformpläne** — Frank-Jürgen Weise hält die sich hinziehende Diskussion über die Rentenreform für kontraproduktiv. Es drohe ein historisches Versagen, sagt der Kommissionschef.
 
 ## NZZ
 
+- [28.12., 06:33] **MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden** — Die neuesten Meldungen aus der Wirtschaft.
+- [28.12., 06:31] **Wohnhaus in Leverkusen eingestürzt – Evakuierungen laufen, elf Vermisste** — Mitten in der Nacht stürzt in Leverkusen ein Mehrfamilienhaus ein. Angaben über mögliche Opfer gibt es noch nicht.
+- [28.12., 06:31] **GASTBEITRAG - Die verlässliche Zusammenarbeit EU - Schweiz 2026 stimmt optimistisch für das neue Jahr** — Die Beziehungen zwischen der Schweiz und der EU stehen auf einem soliden Fundament. Sie zeigen die enge Verflechtung unserer Industrien und das gemeinsame Interesse an wettbewerbsfähigen europäischen Wertschöpfungsketten.
+- [28.12., 06:29] **DIE NEUESTEN ENTWICKLUNGEN - Mögliche Militäroperation gegen Kuba: Trump warnt vor Kubas Waffenarsenal** — US-Präsident Donald Trump erwägt einen Schlag gegen das kommunistische Regime. Ein Überblick über die Lage, und darüber, welche politischen Lager sich für oder gegen eine Intervention aussprechen.
+- [28.12., 06:21] **LIVE-TICKER - Die USA nach den Midterms: Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen** — Die neuesten Meldungen aus der zweiten Amtszeit von Präsident Donald Trump.
+- [28.12., 06:18] **LIVE-TICKER - Krieg in der Ukraine: Russland greift Brücken und Umspannwerke an +++ Neue Rakete trifft laut Selenski Ziel in Russland** — Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.
 - [28.12., 05:31] **Sheikh Hasina mobilisiert Bangladesh: Grenzübertritt oder Bluff?** — Die ehemalige Premierministerin von Bangladesh will am Montag aus dem indischen Exil in ihr Heimatland zurückkehren. Die Ankündigung sorgt für Proteste ihrer Anhänger und Gegner. Kommt sie diesmal wirklich?
 - [28.12., 05:30] **Ein politischer Neuling und Chemieprofessor wird Präsident in Serbien: Wer ist Radomir Saicic?** — Er muss sein diplomatisches Handwerk noch verbessern. Und sein grösstes Versprechen ist eigentlich selbstverständlich: Saicic will sich buchstabengetreu an die Verfassung des Landes halten.
-- [28.12., 05:30] **INTERVIEW - «Siegen macht dumm. Das war in der Weltgeschichte schon immer so» – Philipp Blom erklärt, wie es zu den Krisen der Gegenwart kommen konnte** — Der Historiker und Bestsellerautor spricht mit der NZZ über den Wahnsinn unserer Zeit, die Parallelen zu den Schlafwandlern vor dem Ersten Weltkrieg – und darüber, worauf man trotzdem hoffen sollte.
+- [28.12., 05:30] **INTERVIEW - «Siegen macht dumm. Das war in der Weltgeschichte schon immer so» – Philipp Blom erklärt, wie es zu den Krisen der Gegenwart kommen konnte** — Der Historiker und Bestsellerautor spricht über den Wahnsinn unserer Zeit, die Parallelen zu den Schlafwandlern vor dem Ersten Weltkrieg – und darüber, worauf man trotzdem hoffen sollte.
 - [28.12., 05:30] **Ein Toter alle 34 Minuten: Nur in der Ukraine sterben mehr Menschen durch Waffengewalt als in Nigeria** — Banditen, Piraten, Jihadisten, Separatisten: Afrikas bevölkerungsreichstes Land wird von einer Vielzahl von Konflikten zerrissen. Die Gewalt trifft auch die im Januar anstehenden Wahlen.
 - [28.12., 05:30] **INTERAKTIV - Lohnt es sich für Sie, in die Schweiz auszuwandern?** — Die Schweiz lockt mit hohen Gehältern und tiefen Steuern. Doch der reine Brutto-netto-Vergleich trügt – gerade mit Kindern. Der NZZ-Rechner zeigt, was Angestellten am Monatsende wirklich bleibt.
 - [28.12., 05:30] **Preise ändern sich heute schneller denn je. Das zwingt Notenbanken zum Umdenken** — Die Schweizerische Nationalbank hat den Leitzins diesen Monat bei null belassen. Eine neue Forschungsarbeit zeigt jedoch, dass die Zentralbanken rascher auf eine Ausbreitung der Inflation reagieren sollten.
@@ -146,20 +152,14 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.12., 05:30] **Trump, E-Autos und Energiepreise: Was uns 2026 positiv überrascht hat** — Ein Rückblick auf das Gute des Jahres
 - [28.12., 05:30] **In Kabul boomt der Bau. Doch der Stadt geht das Wasser aus** — Seit der Machtübernahme der Taliban im Jahr 2021 ist die Hauptstadt Afghanistans deutlich gewachsen. Einige sagen, die neuen Herrscher hätten für Ordnung gesorgt. Stimmt das? Unterwegs in Kabul, zwischen Neubau und versiegenden Brunnen.
 - [28.12., 05:30] **Diese Persönlichkeiten sind 2026 verstorben** — Sie waren Wegbereiter in Politik und Kultur, haben in Wissenschaft und Sport neue Massstäbe gesetzt und uns mit ihren Filmen, Büchern und Liedern verzaubert. Dieses Jahr haben sie uns verlassen.
-- [28.12., 05:30] **INTERVIEW - «Herr Roschacher, sind Sie der beste Alpenmaler der Welt?» – «Ich denke schon»** — Zwanzig Jahre nach seinem erzwungenen Rücktritt als Bundesanwalt ist Valentin Roschacher ein glücklicher Mann und ein erfolgreicher Künstler. Mit der NZZ spricht er über die Schönheit der Berge, Fehler bei Segantini – und sein Zerwürfnis …
-- [28.12., 05:30] **BILDSTRECKE - Bilder, die das Jahr 2026 geprägt haben** — Kriege, politische Umbrüche und sportliche Erfolge: Diese Ereignisse haben die Welt bewegt.
-- [28.12., 05:28] **Die gescheiterte Brückenbauerin: wie sich die Schweiz in Nordkorea verkalkulierte** — Bundesrat Ignazio Cassis bot Pjongjang die Guten Dienste der Schweiz an. Doch diese waren nicht gefragt.
-- [28.12., 05:05] **«Zur Fernwärme gezwungen»: Ein Lokalpolitiker verliert im Stadtparlament eine Abstimmung – jetzt klagt er gegen die Stadt Zürich** — Die Stadt habe seine Rechte verletzt, weil sie den Preisüberwacher unberücksichtigt gelassen habe, sagt der GLP-Mann. Der Streit um die Fernwärme nimmt seltsame Formen an.
-- [28.12., 05:03] **MELDUNGEN WIRTSCHAFT - Trump will Chipgesetz weder unterzeichnen noch stoppen** — Die neuesten Meldungen aus der Wirtschaft.
-- [28.12., 04:30] **DER ANDERE BLICK - Es ist unfair, von einer neuen deutschen Frage zu reden** — Populisten in Frankreich, Polen und anderen Ländern schlachten die deutsche Aufrüstung aus, um auf Stimmenfang zu gehen. Damit gefährden sie ihre eigene Sicherheit.
 
 ## BBC World
 
+- [28.12., 05:52] **Trump says he will not sign bill that puts tight limits on AI chip exports** — Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 - [28.12., 04:37] **Singapore becomes first country to charge Megaspeed in Nvidia chip scandal** — The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
 - [28.12., 04:10] **Serbia's student-led movement declares victory in presidential election** — Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 - [28.12., 02:13] **Organisers detained after 21 die at Tiakola concert crush in Cameroon** — Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.
 - [28.12., 00:05] **Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles** — Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-- [27.12., 23:57] **Trump says he will not sign bill that puts tight limits on AI chip exports** — Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
 - [27.12., 23:37] **Record Himalayan snow and rain raises threat of avalanches and landslides** — At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 - [27.12., 20:07] **Astronauts complete six-hour spacewalk to fix faulty pump on ISS** — Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
 - [27.12., 18:51] **Funeral held for Hezbollah commander killed in Israeli strike** — It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
@@ -175,7 +175,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [27.12., 00:06] **Watch: Korean food is disappearing across the country - the BBC cooks some to find out why** — The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.
 - [27.12., 00:05] **Korean food is having a global moment - but is struggling at home** — The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
 - [26.12., 20:03] **Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC** — The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-- [26.12., 18:10] **Why are tensions high between the US and Cuba right now?** — A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 
 ## Guardian World
 
