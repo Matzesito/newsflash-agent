@@ -3,6 +3,20 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2026-12-29
+
+- **US-Angriff auf Kuba (Update):** In der Nacht zum Montag haben die USA Ziele in Havanna bombardiert, laut NZZ eine Militäranlage und eine Marinewerft. Trump spricht von einem "vollen Erfolg" gegen ein bedrohliches Drohnenarsenal und kündigt Gespräche an. Fachleute bezweifeln laut FAZ und BBC die Bedrohung, und Präsident Díaz-Canel lehnt Gespräche unter Zwang ab. (Tagesschau, FAZ, NZZ, BBC)
+- **Reaktionen auf den Angriff (neu):** UN-Generalsekretär Guterres verurteilt die Luftschläge als Völkerrechtsverstoß, die Bundesregierung sieht einen möglichen Verstoß, und die große Mehrheit der EU-Staaten fordert Deeskalation. Venezuelas Oppositionsführerin Machado unterstützt dagegen das Vorgehen. Der UN-Sicherheitsrat berät heute auf Antrag Russlands und Chinas, im US-Kongress verlangen die Demokraten Aufklärung und wollen Trumps Kriegsbefugnisse begrenzen. (Tagesschau, Deutschlandfunk, Spiegel, BBC)
+- **Russland, Ukraine und Finnland (Update):** Putin hat im Telefonat mit Finnlands Präsident Stubb eingeräumt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist, er spricht von einer technischen Störung und äußert Bedauern. Selenskyj warnt, Russland plane trotz des bevorstehenden Waffenstillstands Großangriffe auf die ukrainische Infrastruktur. (Tagesschau, Deutschlandfunk, BBC, FAZ)
+- **Leverkusen (Update):** Nach der Explosion und dem Einsturz eines Wohnhauses wurden zwei Tote geborgen, vier Menschen sind verletzt. Sechs Personen werden noch vermisst (gestern: elf), die Rettungskräfte hoffen weiter auf Überlebende. Die Polizei prüft Fremdverschulden ebenso wie einen technischen Defekt. (Tagesschau, Deutschlandfunk, Zeit, NZZ)
+- **Israel (Update):** Nach den gewaltsam eskalierten Protesten gegen die Regierung Eisenkot soll sich eine Kommission mit den Ausschreitungen befassen. Ex-Ministerpräsident Netanjahu ruft dennoch zu weiteren Protesten auf, während der Inlandsgeheimdienst warnt, Iran versuche die Lage auszunutzen. (Tagesschau, Deutschlandfunk, Spiegel)
+- **Gesundheits-Sparpaket (neu):** Der Chef der Kassenärztlichen Bundesvereinigung, Gassen, erwartet wegen der Milliarden-Einsparungen ein knapperes Terminangebot für Patienten. Bestimmten Facharztgruppen drohten Umsatzverluste von 20 Prozent. (Deutschlandfunk, Zeit)
+- **Kurz notiert:** Sachsens Ministerpräsident Kretschmer will wieder Gas und Öl aus Russland beziehen (Deutschlandfunk, Spiegel). Das Lufthansa-Kabinenpersonal hat ein Tarifpaket scheitern lassen (FAZ). Der Wehrbeauftragte mahnt, die Bundeswehr müsse schneller wachsen (Zeit). Laut Rückversicherer Aon verursachten die zehn teuersten Klimakatastrophen 2026 Schäden von mehr als 136 Milliarden Dollar (Deutschlandfunk, Spiegel).
+
+Was noch in Bewegung ist: Die Sondersitzung des UN-Sicherheitsrats, mögliche weitere Schritte der USA gegen Kuba und die Suche nach den Vermissten in Leverkusen können die Lage im Tagesverlauf ändern.
+
+*Hinweis zur Methodik: Grundlage ist der Feed-Schnappschuss vom 29.12., 06:40 Uhr, ohne ergänzende Websuche. Guardian World fiel aus (HTTP 403), 7 von 8 Quellen waren verfügbar.*
+
 ## 2026-12-28
 
 - **Serbien (Update):** Radomir Saicic, der 65-jährige Chemieprofessor und Kandidat der Studentischen Liste, hat die Präsidentenwahl klar gewonnen und wird Nachfolger von Vučić. Nach vorläufigen Zahlen erhielt er mehr als 80 Prozent der Stimmen (Deutschlandfunk: rund 84 Prozent), eine Stichwahl ist damit nicht nötig. Die Studentenliste hatte im Oktober bereits die Parlamentswahl gewonnen. (Tagesschau, Deutschlandfunk, FAZ, Spiegel, NZZ, BBC)
