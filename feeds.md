@@ -1,15 +1,15 @@
 # Feed-Schnappschuss
 
-Erstellt: 29.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 29.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 18 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 15 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 17 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 17 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [29.12., 06:35] **Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende** — Nach der Explosion in Leverkusen gehen die Rettungskräfte inzwischen noch von sechs Vermissten aus. Die Suche nach ihnen dauert an. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Informationen im Liveblog.
 - [29.12., 04:52] **tagesschau in 100 Sekunden**
 - [29.12., 04:18] **Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++** — Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.
 - [29.12., 04:12] **Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe** — Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.
-- [29.12., 03:27] **Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende** — In Leverkusen geht nach dem Einsturz eines Mehrfamilienhauses die Suche nach den Vermissten weiter. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. …
 - [29.12., 02:52] **Kein leichtes Jahr für die britische Königsfamilie** — Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria …
 - [29.12., 02:33] **Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus** — In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.
 - [29.12., 00:58] **tagesthemen**
@@ -34,32 +34,40 @@ Status: Tagesschau: 25 · Deutschlandfunk: 18 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [29.12., 05:26] **Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag** — Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Kuba. Beantragt wurde die Sitzung von Russland und China, …
-- [29.12., 05:26] **Nach US-Angriff auf Kuba - EU-Länder fordern Deeskalation** — Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. ⁠
-- [29.12., 05:26] **USA - Innenpolitische Kritik an Trump für Kuba-Angriffe** — US-Präsident Trump sieht sich für die Luftangriffe auf Kuba innenpolitischer Kritik ausgesetzt.
-- [29.12., 05:26] **Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot** — Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.
-- [29.12., 05:26] **Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf** — Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.
-- [29.12., 05:26] **Daten von Rückversicherer AON - Studie: Schäden von über 136 Milliarden US-Dollar durch klimabedingte Katastrophen** — Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.
-- [29.12., 05:26] **Rettungseinsatz - Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und sucht weiter nach Überlebenden** — Nach dem Einsturz eines Hauses in Leverkusen prüft die Polizei, ob es Hinweise auf Fremdverschulden oder einen technischen Defekt gibt.
-- [29.12., 05:26] **Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein** — Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedauere die Verletzung …
-- [29.12., 05:26] **Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen** — Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.
-- [29.12., 05:26] **JahreswechselFeuerwerk für Silvester darf verkauft werden** — Ab heute dürfen in Deutschland Raketen und Böller für den Jahreswechsel verkauft werden.
-- [29.12., 05:26] **Justiz - Verwaltungsgericht München: Mutter und Tochter trotz UNO-Appells rechtmäßig nach Syrien zurückgeführt** — Das Verwaltungsgericht München hat noch einmal zu der vor zwei Tagen erfolgten Rückführung einer Syrerin und ihrer Tochter Stellung bezogen.
-- [29.12., 05:26] **Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent "Muse" ab** — Verbraucherschützer kritisieren den KI-Agenten "Muse" des Meta-Konzerns.
-- [29.12., 05:26] **Mutmaßlicher Angriff im Jemen - Mehr als zehn Tote in Hafenstadt Mokka** — Bei einem mutmaßlichen saudi-arabischen Angriff auf die jemenitische ‌Hafenstadt ⁠Mokka sind nach ⁠Angaben der Huthi-Rebellen mehr als zehn Menschen getötet worden.
-- [29.12., 05:26] **Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung** — Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.
-- [29.12., 05:26] **Vierschanzentournee der Frauen - Kvandal gewinnt Skispringen von Oberstorf - Deutsche Freitag wird Fünfte** — Bei der Vierschanzentournee sind in diesem Jahr erstmals auch Frauen angetreten.
-- [29.12., 05:26] **Forschungsdatenbank - Moskitos an ihrem Sound erkennen** — Das Summen von Mücken ist je nach Art durchaus unterschiedlich. Forscher wollen sich das zunutze machen.
-- [29.12., 05:26] **USA - Mindestens drei Tote bei schweren Unwettern** — Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.
-- [29.12., 05:26] **Wetter - Meist bewölkt, 6 bis 11 Grad** — Das Wetter: Am Tage meist bewölkt, im Norden und Nordosten Schauer, im Süden Auflockerungen. 6 bis 11 Grad. Morgen stark bewölkt, von Nordwesten her Regen, im Süden zeitweise Sonne. 6 bis 12 Grad.
+- [29.12., 06:05] **Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag** — Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Kuba. Beantragt wurde die Sitzung von Russland und China, …
+- [29.12., 06:05] **Nach US-Angriff auf Kuba - EU-Länder fordern Deeskalation** — Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. ⁠
+- [29.12., 06:05] **USA - Innenpolitische Kritik an Trump für Kuba-Angriffe** — US-Präsident Trump sieht sich für die Luftangriffe auf Kuba innenpolitischer Kritik ausgesetzt.
+- [29.12., 06:05] **Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot** — Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.
+- [29.12., 06:05] **Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf** — Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.
+- [29.12., 06:05] **Rückversicherer AON - Studie: Schäden von über 136 Milliarden US-Dollar durch klimabedingte Katastrophen** — Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.
+- [29.12., 06:05] **Rettungseinsatz - Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und sucht weiter nach Überlebenden** — Nach dem Einsturz eines Hauses in Leverkusen prüft die Polizei, ob es Hinweise auf Fremdverschulden oder einen technischen Defekt gibt.
+- [29.12., 06:05] **Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein** — Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedauere die Verletzung …
+- [29.12., 06:05] **Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen** — Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.
+- [29.12., 06:05] **Jahreswechsel - Feuerwerk für Silvester darf verkauft werden** — Ab heute dürfen in Deutschland Raketen und Böller für den Jahreswechsel verkauft werden.
+- [29.12., 06:05] **Justiz - Verwaltungsgericht München: Mutter und Tochter trotz UNO-Appells rechtmäßig nach Syrien zurückgeführt** — Das Verwaltungsgericht München hat noch einmal zu der vor zwei Tagen erfolgten Rückführung einer Syrerin und ihrer Tochter Stellung bezogen.
+- [29.12., 06:05] **Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent "Muse" ab** — Verbraucherschützer kritisieren den KI-Agenten "Muse" des Meta-Konzerns.
+- [29.12., 06:05] **Mutmaßlicher Angriff im Jemen - Mehr als zehn Tote in Hafenstadt Mokka** — Bei einem mutmaßlichen saudi-arabischen Angriff auf die jemenitische ‌Hafenstadt ⁠Mokka sind nach ⁠Angaben der Huthi-Rebellen mehr als zehn Menschen getötet worden.
+- [29.12., 06:05] **USA - Mindestens drei Tote bei schweren Unwettern** — Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.
+- [29.12., 06:05] **Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung** — Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.
+- [29.12., 06:05] **Vierschanzentournee der Frauen - Kvandal gewinnt Skispringen von Oberstdorf - Deutsche Freitag wird Fünfte** — Bei der Vierschanzentournee sind in diesem Jahr erstmals auch Frauen angetreten.
+- [29.12., 06:05] **Wetter - Meist bewölkt, 6 bis 11 Grad** — Das Wetter: Am Tage meist bewölkt, im Norden und Nordosten Schauer, im Süden Auflockerungen. 6 bis 11 Grad. Morgen stark bewölkt, von Nordwesten her Regen, im Süden zeitweise Sonne. 6 bis 12 Grad.
 
 ## FAZ
 
 - [31.12., 08:00] **Anfänge des Zündelns: Seit wir am Feuer sitzen** — Kaum eine Erfindung war folgenreicher als das gezielte Entfachen von Flammen. Neuen Funden zufolge waren Angehörige unserer Gattung schon früh dazu imstande.
+- [29.12., 06:34] **Rhein-Main-Liveblog: Sechs Verletzte bei Unfall auf B44 in Groß-Gerau** — Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.
+- [29.12., 06:30] **Landtag in Zahlen: 380 Mal Heiterkeit an 27 Sitzungstagen** — Achtzig Jahre nach der Gründung des Landes Hessen verzeichnet der Landtag einen Besucherrekord. Zur Jahresbilanz zählen aber auch die Spiele der Fußballmannschaft des Parlaments.
+- [29.12., 06:25] **Das Leid der Welt: Der Fotograf, der durch die Hölle geht** — Wo immer Menschen sich wechselseitig erschlagen, erschießen oder auf bestialische Weise massakrieren, greift Gilles Peress zur Kamera. Jetzt wird der Fotograf achtzig Jahre alt.
+- [29.12., 06:23] **Jugend in sachsen-Anhalt: Warum ich als „Bimbo“ geschmäht wurde** — Der Geruch von morgen: Ich bin in Aschersleben geboren, einer kleinen Stadt in Sachsen-Anhalt. Wenn ich heute daran denke, fallen mir Dinge ein, die wieder aktuell zu werden scheinen.
+- [29.12., 06:17] **Immobilien: „Wir sind Freundinnen. Können wir uns ein Baugrundstück teilen?“** — Zwei Frauen sind seit 30 Jahren befreundet. Jetzt wollen sie gemeinsam ein Grundstück kaufen und darauf zwei kleine Häuser bauen. Doch es gibt ein paar Hürden.
+- [29.12., 06:14] **Nahrungsergänzung: „Vor manchen Dosierungen muss man Angst haben“** — Nahrungsergänzungsmittel boomen. Der Nährstoffexperte Martin Smollich erklärt im Gespräch, worauf man achten sollte, von welchen Präparaten er seinen Patienten abrät – und was für fast jeden sinnvoll ist.
+- [29.12., 06:13] **Business-Ticker: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern** — Macht Sam Altman aus seiner Ranch eine Prepper-Burg? +++ Nahles: „2027 ⁠wird für den Arbeitsmarkt ein maues Jahr“ +++ alle Neuigkeiten im Unternehmen-Liveblog
+- [29.12., 06:03] **Wirtschaftliches Wachstum: Offenbach steigt im Städteranking auf** — Offenbach steuert wirtschaftlich auf einem Wachstumskurs. Das zeigen mehrere Untersuchungen und jetzt auch ein Ranking. Darin belegt die hessische Großstadt Spitzenplätze.
+- [29.12., 05:53] **Beliebteste Vornamen: „Das sind jetzt wirklich Aufsteiger-Namen“** — Bei den beliebtesten Vornamen in Deutschland gibt es auch 2026 wenig Bewegung. Emilia, Sophia, Noah und Matteo landen wieder an der Spitze. Dahinter regt sich etwas.
 - [29.12., 04:58] **Deutschland Liveblog: SPD-Politiker will geheime Kanzlerwahl abschaffen** — Wiese: Bürger sollten wissen, wie ihre Abgeordneten abstimmen +++ Miersch will abermals für den SPD-Fraktionsvorsitz antreten +++ Sachsen-Anhalts Finanzminister will bei Vereinen sparen +++ alle Entwicklungen im Liveblog
 - [29.12., 04:35] **USA unter Trump: EU-Länder fordern Deeskalation nach US-Angriff auf Kuba** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [29.12., 04:00] **„ein freies kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?** — Laut Donald Trump ging es bei dem Angriff auf Havanna um ein gefährliches Drohnenarsenal. Fachleute stellen die Bedrohung in Frage. Aber das Wort Regimewechsel will der US-Präsident nicht in den Mund nehmen.
-- [29.12., 03:59] **Unglück in Leverkusen: Nach Hauseinsturz: Retter suchen weiter nach Verschütteten** — Nach dem Einsturz eines vierstöckigen Wohnhauses in Leverkusen sucht die Feuerwehr weiter nach zehn Vermissten. Zwei Menschen wurden tot aus den Trümmern geborgen. Die Ursache des Unglücks ist weiter unklar.
+- [29.12., 03:59] **Unglück in Leverkusen: Nach Hauseinsturz: Retter suchen weiter nach Verschütteten** — Nach dem Einsturz eines vierstöckigen Wohnhauses in Leverkusen suchen die Einsatzkräfte weiter nach Vermissten. Sechs Menschen werden noch in den Trümmern vermutet. Die Ursache des Unglücks ist weiter unklar.
 - [28.12., 23:16] **NEuer Rekord: „Harry Potter“-Serie hat weltweit knapp 47 Millionen Zuschauer** — Die Serie des US-Streamingdienst HBO Max übertrifft damit den bisherigen Rekord. Die nächsten Folgen erscheinen nun jeden Sonntag.
 - [28.12., 22:52] **Darts WM: Humphries locker im Achtelfinale** — Der Weltmeister von 2024 kommt ohne einen Satzverlust in die nächste Runde. Im Achtelfinale wartet nun der Niederländer Jermaine Wattimena.
 - [28.12., 21:55] **Volksoper Wien: Ein Fest an Witz und Sprachgewandtheit** — Die Operette „Der Opernball“ von Richard Heuberger ist eine brillante Alternative zur „Fledermaus“ und zur „Lustigen Witwe“. Wer sich derzeit auf hohem Niveau amüsieren will, kann das in der Volksoper Wien.
@@ -71,18 +79,11 @@ Status: Tagesschau: 25 · Deutschlandfunk: 18 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.12., 20:49] **Liveblog Ukrainekrieg: Selenskyj: Russland plant Großangriffe auf ukrainische Infrastruktur** — Trotz bevorstehendem Waffenstillstand +++ Putin und Stubb sprechen über Rakete in finnischem Luftraum +++ Gefangenenaustausch vor Jahresende geplant +++ alle Neuigkeiten im Liveblog
 - [28.12., 20:37] **Nike unter Druck: Erbitterter Kampf um Amerikas Basketballnachwuchs** — Kevin Durant investiert in eine Nachwuchsliga, die Nike Konkurrenz macht. Der Konzern kündigt dem Basketballstar den lukrativen Sponsorenvertrag. Finanziell steht der Schuhgigant auf wackeligen Füßen.
 - [28.12., 20:33] **Nordirland: Rückt die Einheit Irlands näher?** — Donald Trump wünscht sich ein vereinigtes Irland. Das setzt Dublin unter Druck und London in eine Abwehrhaltung.
-- [28.12., 20:08] **Unpünktliche Bahn: Das Chaos beenden** — Viele Baustellen sorgen für Zugausfälle und Verspätungen. Doch das ist längst nicht das einzige Problem.
-- [28.12., 20:06] **Kinderkalender 2027: Lyrische Weltreise im Kinderzimmer** — Er ist ein Kleinod, seit 15 Jahren: Der literarische Kinderkalender der Internationalen Jugendbibliothek München. Gemacht wird er in Frankfurt: Max Bartholl steckt hinter den bunten Seiten.
-- [28.12., 20:01] **Angriff auf Kuba: Trump erhöht den Druck im Kessel von Havanna** — Dass Amerika mit den Schlägen in Havanna eine akute Bedrohung abwehren musste, ist nicht ersichtlich. Aber das Regime ist angeschlagener denn je.
-- [28.12., 20:01] **Gespräche mit Havanna: Rubios Chance, sich seinen Lebenstraum zu erfüllen** — US-Außenminister Marco Rubio, Kind kubanischer Einwanderer, setzt sich seit jeher für einen Regimewechsel in Kuba ein. In der jüngsten Operation spielt er offenbar eine Schlüsselrolle.
-- [28.12., 19:33] **Umgang mit Russland: Eishockey-WM zwischen Puck und Politik** — Eishockey-WM-Gastgeber Deutschland steht beim Turnier im Mai 2027 vor mehreren Herausforderungen: Das Team von André Rankel soll sportlich überzeugen, die WM Geld abwerfen – und Russland fernbleiben.
-- [28.12., 19:21] **Tipps für Tierbesitzer: So kommen Haustiere gut durch die Silvesternacht** — Der laute und bunte Jahreswechsel bedeutet für viele Vierbeiner Stress. Was kann dagegen helfen? Die Ruhe zu bewahren – und eine besonders große Portion Abendessen.
-- [28.12., 19:18] **Textildiscounter in der Krise: Warum die Billigstrategie von KiK an ihre Grenzen stößt** — KiK kämpft mit stagnierenden Umsätzen, höheren Kosten und neuen Konkurrenten. 2026 schrumpft das Filialnetz erstmals.
-- [28.12., 18:46] **Präsidentenwahl: Serbiens neuer Präsident und der „kollektive Westen“** — Der künftige serbische Präsident Radomir Saičić will sich an die Verfassung halten – und grenzt sich so von Vučić ab. Einige seiner Aussagen irritieren jedoch.
-- [28.12., 18:29] **Angriff auf Havanna: Der Niedergang der kubanischen Wirtschaft** — Mit dem Angriff auf Kuba treffen die Vereinigten Staaten ein Land, das ohnehin schon am Boden liegt. Trumps Sanktionen sind dafür mitverantwortlich.
 
 ## Spiegel
 
+- [29.12., 06:19] **Joachim Fest: Biografie von Franz Walter – Ist dies das Sachbuch des Jahres?**
+- [29.12., 05:47] **News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen** — Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-Minute-Erledigungen. Das ist die Lage am …
 - [29.12., 05:30] **Sportverletzungen: Was gegen einen Muskelfaserriss hilft, wie man vorbeugt** — Eine unglückliche Drehung, ein Sprint oder falscher Absprung. Und dann dieser jähe Schmerz. Eine Orthopädin erklärt, was bei Muskelverletzungen hilft, wie man richtig vorbeugt und zum Sport zurückfindet.
 - [29.12., 04:09] **Leverkusen: Katze aus Trümmern des eingestürzten Hauses gerettet** — Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Rettungskräfte noch nach mehreren Vermissten. In der Nacht fanden sie eine offenbar unverletzte Katze.
 - [29.12., 03:46] **Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht** — In Havanna protestieren Tausende gegen den US-Angriff. Außenminister Marco Rubio wird vom Kongress vorgeladen. Venezuelas Oppositionsführerin Machado unterstützt das Vorgehen der USA. Alle Entwicklungen in der Liveanalyse.
@@ -106,29 +107,28 @@ Status: Tagesschau: 25 · Deutschlandfunk: 18 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [28.12., 18:13] **KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind** — Künstliche Intelligenz soll die Wirtschaft revolutionieren. Doch in den Unternehmen breitet sich Enttäuschung aus. Die neue Technologie hält oft nicht, was sie verspricht. Manchmal macht sie alles nur noch schlimmer.
 - [28.12., 18:12] **Neujahrsvorsätze 2027: Deutsche wollen kommendes Jahr Stress abbauen** — Mehr Zeit mit der Familie, mehr Sport, weniger Handy: Die Menschen in Deutschland haben sich für das neue Jahr viel vorgenommen. Vor allem Frauen wünschen sich mehr Ruhe.
 - [28.12., 18:11] **News des Tages: Angriff der USA auf Kuba, Hauseinsturz in Leverkusen, WWF-Artenliste zu Gewinnern und Verlierern 2026** — Mit dem Schlag gegen Kuba will Trump von eigener Schwäche ablenken. In Leverkusen suchen Retter in den Trümmern eines Hauses nach Überlebenden. Und: Numbat und Kākāpō machen Tierschützern Hoffnung. Das ist die Lage am Montagabend.
-- [28.12., 17:45] **Bad Saarow: Ermittler prüfen nach Schüssen in Therme Verbindung zu Organisierter Kriminalität** — Am ersten Weihnachtsfeiertag fielen in einer Therme in Bad Saarow südöstlich von Berlin Schüsse. Der verletzte 25-Jährige soll vernommen werden. Doch noch stehen die Ermittler vor vielen Fragen.
-- [28.12., 17:40] **Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein** — Kurz vor Weihnachten schießt Finnland einen russischen Marschflugkörper in seinem Luftraum ab. In einem Telefonat mit Alexander Stubb räumt Putin die Luftraumverletzung ein und spricht von einem »technischen Fehler«.
 
 ## Zeit
 
-- [29.12., 05:38] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kuba-Angriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zu Beratung über den Angriff auf Kuba zusammen. Das Liveblog
-- [29.12., 05:38] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kuba-Angriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zu Beratung über den Angriff auf Kuba zusammen. Das Liveblog
-- [29.12., 05:38] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kuba-Angriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zu Beratung über den Angriff auf Kuba zusammen. Das Liveblog
-- [29.12., 05:31] **Unfälle: Sechs Verletzte bei Zusammenstoß auf B44 in Groß-Gerau**
-- [29.12., 05:30] **Gesellschaft: Lotto Sachsen-Anhalt fördert 22 kleine Sportvereine**
-- [29.12., 05:30] **Vornamen-Ranking: Vornamen-Dauerbrenner: Sophia und Noah bleiben an der Spitze**
-- [29.12., 05:30] **Asylbewerberlage in NRW: Zahl der Asylanträge um fast 40 Prozent geschrumpft**
-- [29.12., 05:25] **Härtefallregelung beim Familiennachzug: Fast alle Ersuche auf Familiennachzug in Härtefällen abgelehnt** — Seit Sommer 2025 wurden in Deutschland nur gut 80 Härtefallvisa für Angehörige von Flüchtlingen mit Schutzstatus genehmigt. Dabei hatten Tausende um Nachzug ersucht.
-- [29.12., 05:13] **US-Angriff auf Kuba: USA nach Militärschlag gegen Kuba unter Druck**
+- [29.12., 06:30] **Kuriosität: Darüber schmunzelte Deutschland 2026**
+- [29.12., 06:30] **Wetter: Stürmischer Jahreswechsel in Niedersachsen – so wird Neujahr**
+- [29.12., 06:30] **Migration: Bald wieder mehr Familiennachzug? Union hat Bedenken**
+- [29.12., 06:30] **Verteidigung: Wehrbeauftragter warnt: Bundeswehr muss schneller wachsen**
+- [29.12., 06:29] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kubaangriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zur Beratung über den Angriff auf Kuba zusammen. Das Liveblog
+- [29.12., 06:29] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kubaangriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zur Beratung über den Angriff auf Kuba zusammen. Das Liveblog
+- [29.12., 06:29] **USA und Kuba: US-Demokraten laden Marco Rubio wegen Kubaangriff vor Senatsausschuss** — US-Außenminister Rubio soll nach dem Willen der Demokraten vor dem Senat aussagen. UN-Sicherheitsrat kommt zur Beratung über den Angriff auf Kuba zusammen. Das Liveblog
+- [29.12., 06:26] **Wetter: Jahresabschluss mit Orkanböen und Schnee im Bergland**
+- [29.12., 06:17] **Hoffnung auf Überlebende: Leverkusen: Nun noch sechs Vermisste - Ursache weiter unklar**
+- [29.12., 06:12] **Sparpaket im Gesundheitswesen: Kassenärzte erwarten teils verringertes Terminangebot** — Andreas Gassen erwartet für bestimmte Fachärzte Umsatzverluste von 20 Prozent. Der KBV-Chef macht dies für eine künftige »Verknappung« für Patienten verantwortlich.
+- [29.12., 06:12] **Jahreswechsel: Psychiater Lütz rät von guten Vorsätzen ab**
+- [29.12., 06:00] **Ost-Ministerpräsidenten: Woidke macht Ost-Treffen von Kurs der AfD-Regierung abhängig**
+- [29.12., 05:41] **Unwetter in den USA: Drei Tote bei schweren Unwettern im Osten der USA** — Heftiger Schneefall und extremer Niederschlag führen in den USA zu Staus und Stromausfällen. Mindestens drei Personen wurden von umfallenden Bäumen erschlagen.
+- [29.12., 05:25] **Härtefallregelung beim Familiennachzug: Fast alle Ersuchen um Familiennachzug in Härtefällen abgelehnt** — Seit Sommer 2025 wurden in Deutschland nur gut 80 Härtefallvisa für Angehörige von Flüchtlingen mit Schutzstatus genehmigt. Dabei hatten Tausende um Nachzug ersucht.
 - [29.12., 05:10] **Schafe: Sie hebt den Kopf, als sie meine Schritte hört. Wir gucken uns an.** — Ich dachte, Schafe sind eher langweilig. Und doof. Dann lernte ich Tussi kennen, alt, klapprig, eigenwillig. Über die große Nähe, die Menschen zu Tieren empfinden können.
-- [29.12., 05:09] **Unzufriedenheit im Job: Ist der Job das Problem – oder ich?** — Unzufrieden am Arbeitsplatz sind viele. Doch ein Wechsel macht es nicht zwangsläufig besser. Man sollte herausfinden, was wirklich die Ursachen sind. Und das rechtzeitig.
-- [29.12., 05:07] **Unfälle: Auto prallt auf B 207 gegen Baum – Fahrer leicht verletzt**
-- [29.12., 05:06] **Amerikanischer Imperialismus: Das Imperium schlägt um sich** — Die USA versuchen gar nicht erst, ihre Attacke auf Kuba mit der Verbreitung von Demokratie zu rechtfertigen. Es geht um Macht und Dominanz – und eine neue Strategie.
-- [29.12., 05:02] **Babynamen: Noah verdrängt Felix: Neuer Spitzenreiter bei Bayerns Buben**
-- [29.12., 05:01] **Jahreswechsel: Wo Böllern an der Ostsee erlaubt ist – und wo nicht**
 
 ## NZZ
 
+- [29.12., 06:09] **Mehrfamilienhaus in Leverkusen eingestürzt: Zwei Tote aus den Trümmern geborgen, noch sechs Personen vermisst** — In der westdeutschen Stadt ist am frühen Montag ein Mehrfamilienhaus eingestürzt. Zwei Personen wurden inzwischen tot aus den Trümmern geborgen. Über 200 Rettungskräfte suchen weiter nach Überlebenden und Opfern. Es ist ein Wettlauf gegen …
 - [29.12., 05:30] **In Havanna herrscht nach dem amerikanischen Blitzangriff Stille** — War da was? Havanna wacht nach der nächtlichen Attacke gemächlich auf wie jeden Tag und schwankt zwischen Hoffnung und Skepsis.
 - [29.12., 05:30] **Nach dem Schlag in Havanna: Wie weit können die USA gegen Kuba gehen?** — F-35-Kampfjets haben eine Militäranlage und eine Marinewerft in der kubanischen Hauptstadt zerstört. Dem Pentagon stehen nun vier militärische Optionen offen – von der Eindämmung aus der Distanz über eine Blockade bis zur Invasion.
 - [29.12., 05:30] **Renault rüstet den Megane E-Tech auf – und senkt den Preis** — Mehr Reichweite, schnelleres Laden und Google Gemini im Cockpit: Der überarbeitete Megane E-Tech startet in der Schweiz ab 36 990 Franken.
@@ -144,23 +144,24 @@ Status: Tagesschau: 25 · Deutschlandfunk: 18 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [29.12., 05:30] **Ein deutsches Startup will Chinas Monopol brechen. Lohnt sich das Recycling von seltenen Erden für die Schweiz?** — Eine Firma aus Pforzheim gewinnt Dauermagnete aus Elektroschrott zurück. Um das Geschäft auszubauen, gilt es jedoch logistische und finanzielle Hürden zu überwinden.
 - [29.12., 05:30] **Vor zwanzig Jahren wurde Saddam Hussein hingerichtet – der IKRK-Delegierte Jörg Gasser erinnert sich an die Begegnungen mit dem irakischen Diktator** — Jörg Gasser erzählt vom gefährlichen Irak-Einsatz und von früheren Treffen mit dem Hizbullah-Chef Hassan Nasrallah. Zugleich zieht der spätere Staatssekretär und CEO der Bankiervereinigung Bilanz über die heutige Bedeutung des IKRK.
 - [29.12., 05:30] **Ein Leben für den Konzern: Diese drei Menschen halten ihrer Firma seit Jahrzehnten die Treue. Lohnt sich das?** — Ein Jobwechsel gilt als Karriereturbo. Doch die Wissenschaft relativiert diesen Mythos – und drei treue Seelen erzählen, warum Loyalität wertvoller sein kann als jeder Lohnsprung.
-- [29.12., 05:25] **GASTKOMMENTAR - Noch ist Deutschland nicht verloren** — Friedrich Merz hat die CDU in die Sackgasse geführt. Manuela Schwesig haftet persönliche Vulnerabilität an. Ulrich Siegmund hat die Chance, der neorechte Posterboy zu werden. Beobachtungen zum deutschen Politikbetrieb.
 
 ## BBC World
 
-- [29.12., 03:58] **Why has the US struck Cuba and what do we know so far?** — Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+- [29.12., 06:18] **Why has the US struck Cuba and what do we know so far?** — Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+- [29.12., 06:11] **UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict** — UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.
+- [29.12., 03:49] **Trump said Cuba's drones and weapons were a threat - what do analysts believe?** — Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+- [29.12., 02:41] **Democrats push war powers measure after Trump's strikes on Cuba** — Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
+- [29.12., 02:01] **Bombs and severed ties: What's next after US strikes on Cuba?** — The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
 - [29.12., 01:08] **How Canada is turning its cultural hits into a soft power play** — From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
 - [29.12., 01:02] **Hasina's foiled homecoming tests India's gamble on Bangladesh** — Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+- [28.12., 21:03] **Putin admits Russian cruise missile entered Finnish airspace** — The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+- [28.12., 20:00] **How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly** — David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.
 - [28.12., 15:47] **Cuban drone pictures shared by US 'underwhelming' - analyst** — The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.
 - [28.12., 15:19] **Why has the US launched an attack on Cuba?** — BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.
 - [28.12., 13:07] **'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions** — Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.
-- [28.12., 10:35] **Frank Gardner: Cuba strike 'hasn't come out of nowhere'** — In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
-- [28.12., 09:29] **Trump says he will not sign bill that puts tight limits on AI chip exports** — Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 - [28.12., 08:15] **Japan executes man who stabbed 19 people to death in a care home** — Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.
-- [28.12., 04:37] **Singapore becomes first country to charge Megaspeed in Nvidia chip scandal** — The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
 - [28.12., 04:10] **Serbia's student-led movement declares victory in presidential election** — Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 - [28.12., 02:13] **Organisers detained after 21 die at Tiakola concert crush in Cameroon** — Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.
-- [28.12., 00:05] **Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles** — Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
 - [27.12., 23:37] **Record Himalayan snow and rain raises threat of avalanches and landslides** — At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 - [27.12., 18:51] **Funeral held for Hezbollah commander killed in Israeli strike** — It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
