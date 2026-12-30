@@ -3,6 +3,19 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2026-12-30
+
+- **Kuba (Update):** Im UN-Sicherheitsrat stieß der US-Angriff auf Kritik, auch von Verbündeten. Die USA verteidigten ihn mit der angeblichen Bedrohung durch ein kubanisches Waffenarsenal. Trump bestätigt nun Gespräche von Außenminister Rubio mit Havanna, und Rubio erklärt, man wolle Kuba nicht übernehmen. Kuba hat offenbar mehrere Oppositionelle festgenommen, 18 US-Senatoren fordern, weitere Angriffe nur mit Zustimmung des Kongresses zu führen, und Nordkorea verurteilt den Schlag und kündigt weitere nukleare Aufrüstung an. (Tagesschau, Deutschlandfunk, Spiegel, Zeit, BBC)
+- **Ukraine-Krieg (Update):** Vor der geplanten zweitägigen Feuerpause zum Jahreswechsel hat Russland erneut Kiew angegriffen, mindestens ein Mensch wurde getötet. Selenskyj hatte vor einem Großangriff gewarnt. Unter US-Vermittlung sollen laut russischer Seite heute und morgen je 700 Kriegsgefangene ausgetauscht werden. (Tagesschau, Deutschlandfunk, FAZ)
+- **Leverkusen (Update):** Nach dem Einsturz des Mehrfamilienhauses wurden sieben Tote geborgen, eine Person wird noch vermisst. Die Staatsanwaltschaft ermittelt gegen einen 56-jährigen Bewohner, der eine Explosion herbeigeführt haben könnte. Es besteht der Verdacht einer Beziehungstat. (Tagesschau, Deutschlandfunk, FAZ, NZZ)
+- **Spritpreise (neu):** Der Tankstellenverband erwartet zum 1. Januar einen Preissprung bei Benzin und Diesel, je nach Angabe um 20 bis 30 Cent pro Liter. Wirtschaftsministerin Reiche dämpft zugleich die Erwartungen an den ab Anfang Januar greifenden Spritpreisdeckel: Er sei kein Instrument, um Preise zu senken. (Tagesschau, Deutschlandfunk, FAZ, Spiegel)
+- **Gesundheitsreform (Update):** Der GKV-Spitzenverband lehnt mögliche Strafzahlungen ab, mit denen Patienten bei Facharztterminen stärker gesteuert werden sollen. Die Verbraucherzentralen kritisieren höhere Zuzahlungen für Arzneimittel und Krankenhausaufenthalte. (Deutschlandfunk)
+- **Kurz notiert:** Das Bundesverfassungsgericht entscheidet voraussichtlich heute über Klagen gegen beschleunigte Asylverfahren an Flughäfen. Die Altersarmut erreicht mit mehr als 773.000 Seniorinnen und Senioren in der Sozialhilfe einen Höchststand. Die EU gibt nach Reformen in Ungarn eingefrorene Milliarden frei. Der Euro ist so schwach wie seit zwei Jahren nicht mehr. Laut Google wurde bei einem Hackerangriff Code für fortgeschrittene KI gestohlen. (Deutschlandfunk, Tagesschau, NZZ, BBC)
+
+Was noch in Bewegung ist: die Gespräche zwischen Washington und Havanna, die angekündigte Feuerpause samt Gefangenenaustausch in der Ukraine und die Suche nach der vermissten Person in Leverkusen.
+
+*Hinweis zur Methodik: Grundlage ist der Feed-Schnappschuss vom 30.12., 06:40 Uhr, ohne ergänzende Websuche. Guardian World fiel aus (HTTP 403), 7 von 8 Quellen waren verfügbar.*
+
 ## 2026-12-29
 
 - **US-Angriff auf Kuba (Update):** In der Nacht zum Montag haben die USA Ziele in Havanna bombardiert, laut NZZ eine Militäranlage und eine Marinewerft. Trump spricht von einem "vollen Erfolg" gegen ein bedrohliches Drohnenarsenal und kündigt Gespräche an. Fachleute bezweifeln laut FAZ und BBC die Bedrohung, und Präsident Díaz-Canel lehnt Gespräche unter Zwang ab. (Tagesschau, FAZ, NZZ, BBC)
