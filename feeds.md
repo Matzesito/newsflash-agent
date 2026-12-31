@@ -1,6 +1,6 @@
 # Feed-Schnappschuss
 
-Erstellt: 31.12., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 31.12., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
 Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
@@ -34,35 +34,38 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Deutschlandfunk
 
-- [31.12., 04:38] **Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: "Koalition wird Reformkurs fortsetzen"** — Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten …
-- [31.12., 04:38] **Kostenfalle - Laumann (CDU) für Wohngeld auch in Pflegeheimen** — Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.
-- [31.12., 04:38] **Elektromobilität - Verkehrsminister Bilger: "Gut jeder 4. Neuwagen war 2026 ein E-Auto"** — Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.
-- [31.12., 04:38] **Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der "Spritpreisdeckel"** — Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.
-- [31.12., 04:38] **Berufswelt - DGB-Chefin Fahimi: "Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln"** — Die Vorsitzende des Deutschen Gewerkschaftsbundes, Fahimi, fordert alle Unternehmen auf, klare Richtlinien zum Einsatz Künstlicher Intelligenz am Arbeitsplatz aufzustellen.
-- [31.12., 04:38] **Nach US-Angriff - Kuba: "Kein formeller Dialog mit Washington"** — Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.
-- [31.12., 04:38] **Israel - Präsident Herzog bezeichnet Angriffe auf Bürger der arabischen Minderheit als abstoßend** — Israels Präsident Herzog hat Gewalt gegen die arabische Minderheit im Land als abstoßend verurteilt.
-- [31.12., 04:38] **Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran** — In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.
-- [31.12., 04:38] **Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht** — Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.
-- [31.12., 04:38] **Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran** — In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.
-- [31.12., 04:38] **Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper** — Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.
-- [31.12., 04:38] **Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin** — Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Benzin und Diesel.
-- [31.12., 04:38] **KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien** — In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.
-- [31.12., 04:38] **Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten** — Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.
-- [31.12., 04:38] **Erneuerbare Energien - Solarbranche zieht Rekordbilanz für 2026 bei Stromerzeugung** — Die Solarbranche in Deutschland meldet für dieses Jahr Rekordwerte.
-- [31.12., 04:38] **Nahost - Israelische Armee greift Bus im Libanon an** — Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.
-- [31.12., 04:38] **Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden** — Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.
-- [31.12., 04:38] **Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich** — ‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.
-- [31.12., 04:38] **Wettbewerb - VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen** — China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.
-- [31.12., 04:38] **USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz** — Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.
-- [31.12., 04:38] **USA - Schauplatz des rassistischen Tulsa-Massakers zum Nationaldenkmal erklärt** — In den USA ist der Schauplatz des rassistischen Massakers in der Stadt Tulsa im Jahr 1921 zum nationalen Monument erklärt worden.
-- [31.12., 04:38] **Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen** — Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer …
-- [31.12., 04:38] **Sechs Provinzen - Ecuador verhängt im Kampf gegen Drogenkriminalität nächtliche Ausgangssperren** — In Ecuador werden zur Bekämpfung der Drogenkriminalität in Teilen des Landes nächtliche Ausgangssperren verhängt.
-- [31.12., 04:38] **Demographische Entwicklung - 8,34 Milliarden Menschen auf der Erde zum Jahreswechsel** — Zum Jahreswechsel werden rund 8,34 Milliarden Menschen auf der Erde leben.
-- [31.12., 04:38] **Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba** — Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt. Ein Regierungssprecher sagte in Berlin, auf Grundlage des bisher Präsentierten komme die Bundesregierung nicht zum Schluss, dass der …
+- [31.12., 06:15] **Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: "Koalition wird Reformkurs fortsetzen"** — Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten …
+- [31.12., 06:15] **Kostenfalle - Laumann (CDU) für Wohngeld auch in Pflegeheimen** — Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.
+- [31.12., 06:15] **Elektromobilität - Verkehrsminister Bilger: "Gut jeder 4. Neuwagen war 2026 ein E-Auto"** — Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.
+- [31.12., 06:15] **Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der "Spritpreisdeckel"** — Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.
+- [31.12., 06:15] **Regierungskoalition - SPD drängt erneut auf Reform der Erbschaftsteuer** — Die SPD hat sich erneut für eine Reform der Erbschaftssteuer ausgesprochen.
+- [31.12., 06:15] **Berufswelt - DGB-Chefin Fahimi: "Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln"** — Die Vorsitzende des Deutschen Gewerkschaftsbundes, Fahimi, fordert alle Unternehmen auf, klare Richtlinien zum Einsatz Künstlicher Intelligenz am Arbeitsplatz aufzustellen.
+- [31.12., 06:15] **Nach US-Angriff - Kuba: "Kein formeller Dialog mit Washington"** — Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.
+- [31.12., 06:15] **Israel - Präsident Herzog bezeichnet Angriffe auf Bürger der arabischen Minderheit als abstoßend** — Israels Präsident Herzog hat Gewalt gegen die arabische Minderheit im Land als abstoßend verurteilt.
+- [31.12., 06:15] **Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran** — In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.
+- [31.12., 06:15] **Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht** — Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.
+- [31.12., 06:15] **Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran** — In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.
+- [31.12., 06:15] **Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper** — Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.
+- [31.12., 06:15] **Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin** — Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Benzin und Diesel.
+- [31.12., 06:15] **KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien** — In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.
+- [31.12., 06:15] **Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten** — Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.
+- [31.12., 06:15] **Erneuerbare Energien - Solarbranche zieht Rekordbilanz für 2026 bei Stromerzeugung** — Die Solarbranche in Deutschland meldet für dieses Jahr Rekordwerte.
+- [31.12., 06:15] **Nahost - Israelische Armee greift Bus im Libanon an** — Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.
+- [31.12., 06:15] **Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden** — Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.
+- [31.12., 06:15] **Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich** — ‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.
+- [31.12., 06:15] **Wettbewerb - VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen** — China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.
+- [31.12., 06:15] **USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz** — Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.
+- [31.12., 06:15] **USA - Schauplatz des rassistischen Tulsa-Massakers zum Nationaldenkmal erklärt** — In den USA ist der Schauplatz des rassistischen Massakers in der Stadt Tulsa im Jahr 1921 zum nationalen Monument erklärt worden.
+- [31.12., 06:15] **Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen** — Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer …
+- [31.12., 06:15] **Sechs Provinzen - Ecuador verhängt im Kampf gegen Drogenkriminalität nächtliche Ausgangssperren** — In Ecuador werden zur Bekämpfung der Drogenkriminalität in Teilen des Landes nächtliche Ausgangssperren verhängt.
+- [31.12., 06:15] **Demographische Entwicklung - 8,34 Milliarden Menschen auf der Erde zum Jahreswechsel** — Zum Jahreswechsel werden rund 8,34 Milliarden Menschen auf der Erde leben.
 
 ## FAZ
 
-- [31.12., 04:26] **Liveblog Nahost: Trump erwägt laut US-Medien neue Angriffe gegen den Iran** — Wenige Tage nach dem US-Angriff auf Kuba +++ Staatsmedien: Israelische Soldaten in Ortschaft in Südsyrien vorgerückt +++ alle Entwicklungen im Liveblog
+- [31.12., 06:30] **Jahresbericht: Weniger Spendenbereitschaft im Zoo** — 2025 haben weniger Menschen den Frankfurter Zoo besucht als im Jahr zuvor: Auch die Bereitschaft zu freiwilliger Unterstützung ist im zweitältesten Tierparks Deutschlands zurückgegangen.
+- [31.12., 05:55] **USA unter Trump: Kuba: Es gibt keinen formellen Dialog mit Washington** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
+- [31.12., 05:45] **Honigfalle: Berichte: Anwältin soll für China US-Diplomaten umgarnt haben** — Eine chinesische Anwältin soll ihren Job bei einer renommierten US-Kanzlei zur Spionage genutzt haben. Das US-Justizministerium ermittelt Medienberichten zufolge.
+- [31.12., 04:26] **Liveblog Nahost: Trump erwägt laut US-Medien neue Angriffe gegen Iran** — Wenige Tage nach dem US-Angriff auf Kuba +++ Staatsmedien: Israelische Soldaten in Ortschaft in Südsyrien vorgerückt +++ alle Entwicklungen im Liveblog
 - [31.12., 04:16] **Deutschland Liveblog: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen** — Elektromobilität in Deutschland weiter auf Wachstumskurs +++ Aktivisten halten Elif Eralps Büro besetzt +++ alle Entwicklungen im Liveblog
 - [31.12., 03:34] **Sprengstoffwerk: Zahl der Toten nach Explosion in Serbien auf 21 gestiegen** — Die Ursache für die Explosionskatastrophe ist weiter unklar. Nun ist ein weiteres Opfer im Krankenhaus gestorben.
 - [31.12., 02:19] **Königliche Ehre: „Wallace & Gromit“-Schöpfer Nick Park wird zum Ritter geschlagen** — Königliches Lob: Der vierfache Oscarpreisträger wird für Kultur, Animationsfilm und wohltätiges Engagement geehrt.
@@ -73,7 +76,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [30.12., 23:15] **Unter 50.000: KI-Sorgen und Fed-Protokoll belasten Dow Jones** — An der ⁠Wall Street hat der Dow Jones am Mittwoch nachgegeben. ‌Der US-Standardwerteindex verliert ein Prozent auf 49.962 Punkte. Für Unsicherheit sorgt auch ein Bericht, wonach SpaceX-Ingenieure heimlich KI-Modelle von ⁠Anthropic genutzt …
 - [30.12., 22:38] **Liveblog Ukrainekrieg: Russland und Ukraine lassen zum Jahreswechsel die Waffen schweigen** — Zweite von drei verhandelten Waffenruhen +++ Trump spricht mit Putin – und hat das „starke Gefühl“, dass der Frieden will +++ Bergleute in Krywyj Rih befreit +++ alle Neuigkeiten im Liveblog
 - [30.12., 22:34] **Kleidermüll in Chile: Wo die Mode zum Himmel stinkt** — Die ausrangierten Kleider Europas sind im Norden Chiles ein gutes Geschäft. Doch ein großer Teil landet auf Müllhalden in der Atacamawüste.
-- [30.12., 21:45] **USA unter Trump: Wer ist der Enkel Castros, mit dem Rubio gesprochen haben soll?** — Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ
 - [30.12., 21:18] **Jahreswechsel: Worauf sich die Polizei in der Silvesternacht einstellt** — Es gebe viele Aufrufe, in der Silvesternacht für Chaos zu sorgen, warnt die Gewerkschaft der Polizei. Womit rechnen die Sicherheitskräfte in den Städten und Regionen?
 - [30.12., 21:18] **Silvester in Berlin: „Es gilt, die gesamte Stadt zu sichern“** — Die Polizei rechnet in der Hauptstadt mit herausfordernden Einsätzen, sieht sich aber gut vorbereitet. Viel illegale Pyrotechnik wurde schon beschlagnahmt.
 - [30.12., 20:43] **Streit um Thronfolge: Protestzug für eine Prinzessin** — Viele Japaner wünschen sich die Tochter des Kaisers Naruhito als seine Nachfolgerin. Doch die konservativen Eliten haben andere Pläne.
@@ -85,11 +87,12 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [30.12., 19:47] **Endzeit als Erlösung: Die Zeit geht einfach weiter** — Warum glauben so viele, das Ende stehe bevor? So eine kleine Dosis Apokalypse ist genau das Richtige für eine kurze Rache-Phantasie, in der man es der Welt mal heimzahlt.
 - [30.12., 19:43] **Business-Ticker: Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen** — Arbeitgeber-Chef Dulger warnt vor Schwesig +++ China will mit Kaufprämien den Absatz von E-Autos ankurbeln +++ SpaceX beantragt die Genehmigung für ein Mond-Satellitennetz +++ alle Neuigkeiten im Unternehmen-Liveblog
 - [30.12., 19:32] **Ordnung der Wirtschaft: Die Risiken der Künstlichen Intelligenz einfangen** — Wie lässt sich Künstliche Intelligenz kontrollieren? Ein Jurist, ein Informatiker und ein Ökonom prüfen die Optionen.
-- [30.12., 19:18] **Six Kings Slam: Zverev beendet Tennis-Jahr mit weiterer Niederlage** — Auch beim Showturnier Six Kings Slam scheitert Alexander Zverev an Carlos Alcaraz. Es war die letzte Chance des Deutschen im Jahr 2026 auf den ersten Sieg gegen einen der drei größten Gegner.
-- [30.12., 19:04] **„Eurotrash“: Der passende Film zum Jahresende** — Loswerden, was sich nicht loswerden lässt: Frauke Finsterwalder schickt Mutter und Sohn mit schmutzigem Geld im Taxi durch die Schweiz. Nun kommt Christian Krachts Roman „Eurotrash“ ins Kino.
 
 ## Spiegel
 
+- [31.12., 06:21] **Mode-Trends: Warum Windelhose und Kittelschürze die Gemüter spalteten**
+- [31.12., 06:15] **US-Angriff auf Havanna: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist** — Für Marco Rubio ist ein freies Kuba ein Lebenstraum. Als Außenminister ist er der Architekt der Druckkampagne gegen Kuba.
+- [31.12., 06:11] **Trump erwägt offenbar neue Angriffe gegen Iran** — Der US-Präsident ist offenbar verärgert: Iran greift immer wieder Schiffe in der Straße von Hormus an – und die Gespräche mit Teheran kommen nicht voran. Laut Medienberichten denkt Donald Trump nun über neue Militärschläge nach.
 - [31.12., 05:30] **Lebenszufriedenheit: Sind Sie glücklicher als andere Deutsche?** — Forscher haben die Lebenszufriedenheit der Deutschen vermessen. Finden Sie hier heraus, wie Sie selbst dabei abschneiden und was Sie von glücklichen Menschen lernen können.
 - [31.12., 05:30] **Optimismus: Strategien, wie wir glücklicher und gesünder werden** — Sogar das Immunsystem von hoffnungsfrohen Menschen ist aktiver. Die Optimismusexpertin der Harvard-Universität verrät Strategien, wie wir glücklicher – und gesünder werden.
 - [31.12., 04:21] **Laut Kubas Regierung gibt es keinen formellen Dialog mit Washington** — Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna sprach Donald Trump von »äußerst guten Gesprächen« mit Kuba. Die Regierung in Havanna hat eine andere Sicht.
@@ -112,35 +115,35 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [30.12., 20:09] **Fabian Köster berichtet von Morddrohungen »nur nach Interviews mit AfD-Politikern«** — ZDF-»heute-show«-Reporter Fabian Köster führt Politiker aller Parteien aufs Glatteis, aber nur manchmal erhält er extreme Reaktionen. Über die politische Lage im Land fällte der Comedian in einem Interview ein klares Urteil.
 - [30.12., 19:55] **Kuba: Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen die Machthaber** — Bacardí steht für Palmen und Leichtigkeit. Doch die Rumdynastie kämpft seit Jahrzehnten gegen das Regime in Havanna, auch mithilfe eines umstrittenen US-Gesetzes. Nun scheint sie ihrem Ziel so nah wie nie.
 - [30.12., 19:34] **Indien: Schneestürme im Norden fordern 28 Tote – Urlauber evakuiert** — Tagelange Schneefälle haben im Norden Indiens eine dramatische Lage ausgelöst. Lawinen und Erdrutsche forderten dort mindestens 28 Todesopfer. Mehr als 1000 Urlauber mussten in Sicherheit gebracht werden.
-- [30.12., 19:31] **Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten** — Am Stadtrand von Teheran ist vor einigen Tagen ein Auto explodiert. Darin saßen offenbar zwei regimetreue Wissenschaftler. Einer war wohl maßgeblich verantwortlich für die Entwicklung von C-Waffen.
-- [30.12., 19:12] **Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus** — »Wir werden weitermachen, wir werden ein freies Kuba haben«: Bei seinem Dinner mit Staatschefs aus ganz Lateinamerika hat Donald Trump einen neuen Grund für den Angriff auf das Regime in Havanna geliefert.
-- [30.12., 19:07] **Libanon: Israel greift Hisbollah einen Tag vor Ende der Blauhelm-Mission Unifil an** — An Silvester endet nach fast einem halben Jahrhundert der Einsatz der Uno-Friedenstruppe Unifil im Libanon. Die Lage im Land ist angespannt. Nun hat Israel einen Bus angegriffen. Seine Ladung: offenbar Waffen.
 
 ## Zeit
 
+- [31.12., 06:34] **Der US-Überblick am Morgen : Trump soll Iranangriff erwägen, Techfirmen scheitern vor Gericht** — Trump soll erwägen, den Iran erneut anzugreifen. Meta, Google und TikTok scheitern in Kalifornien vor Gericht. Sie wollten ein Jugendschutzgesetz stoppen. Die Nacht
+- [31.12., 06:26] **Abseits der Loipe: Biathlet Horn eröffnet Hotel – für Weltcup schon ausgebucht**
+- [31.12., 06:17] **Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle** — Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.
+- [31.12., 06:15] **Erstickungsgefahr: Notfalltipps für Japans tückische Neujahrsklöße**
+- [31.12., 06:11] **Jeffrey Epstein: Kommission erhebt Vorwürfe gegen Ermittlungsbehörden im Epstein-Fall** — Eine Untersuchungskommission in New Mexico sieht Versäumnisse bei den Ermittlungsbehörden im Fall Epstein. Sie attestiert auch gesellschaftliches Versagen.
+- [31.12., 06:04] **Six Kings Slam: Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz**
+- [31.12., 06:00] **Maga: Steht die Maga-Bewegung vor dem Ende?** — Was wird aus Maga ohne Trump? Ein Thema der Bonusfolge des US‑Podcasts. Und wir beantworten Fragen zur Lage der US‑Unis und dazu, ob sich die Hosts auch mal streiten.
+- [31.12., 06:00] **Verbraucherzentrale: Strom, Heizung, Einkauf - Kosten bleiben ein Dauerthema**
+- [31.12., 06:00] **Neujahrsansprache: Rhein: «Unsere Gemeinschaft macht unser Land stark»**
+- [31.12., 06:00] **Neujahrsansprache: Ministerpräsidentin Rehlinger wirbt um Zuversicht**
+- [31.12., 06:00] **Ehemalige BSW-Abgeordnete: WfB-Gruppe sieht sich nicht als Anhängsel der Koalition**
+- [31.12., 06:00] **Produktion soll weiter wachsen: Feralpi-Bilanz: Riesaer Werk spart rund zehn Prozent Energie**
+- [31.12., 05:48] **Olympische Winterspiele: Winterwundermailand** — Bei den diesjährigen Spielen in Italien folgten auf große Triumphe große Dramen, dann wieder große Triumphe. Auch politische.
+- [31.12., 05:44] **Litauisches Roggenschwarzbrot: Gib uns unser Drei-Tage-Brot** — Dieses dunkle Sauerteigbrot schmeckt auch allen, die eigentlich helles Brot lieber mögen. Man muss den Teig rechtzeitig ansetzen, aber dann vor allem warten.
 - [31.12., 05:34] **Deutsche Bahn: Wie Sie Ihre BahnBonus-Punkte so was von effizient einsetzen** — Schon über den Bluetooth-Lautsprecher aus dem Prämienprogramm der Deutschen Bahn nachgedacht? Besser nicht! Es gibt deutlich klügere Wege, die Bonuspunkte zu nutzen.
-- [31.12., 05:33] **Vorhaben der Bundesregierung: Reformjahr – dieses Mal wirklich?** — 2027 stehen große Veränderung an, etwa bei Rente, Steuern, Gesundheit und Pflege. Was genau geplant ist, wo es hakt und was am Ende wirklich kommt.
-- [31.12., 05:30] **Tierpark Hagenbeck: Ältester Orang-Utan - Bella liebt Schlafen und Grießbrei**
-- [31.12., 05:30] **Fischereikrise: Ende von Beihilfen - Aufgabe weiterer Ostseefischer erwartet**
-- [31.12., 05:30] **Niedersachsen und Bremen: Wenn Straftäter fliehen - spektakuläre Fälle**
-- [31.12., 05:30] **Wirtschaftsförderung: Förderung für zwölf Stadtteile am Hamburger Hafen**
-- [31.12., 05:14] **Verkehrsunfall: Mit 1,90 Promille in den Gegenverkehr gefahren**
-- [31.12., 05:10] **Brände: Feuer in ehemaligem Sportlerheim in Neudietendorf gelöscht**
-- [31.12., 05:02] **Ricardo Martinelli: Panamas Ex-Präsident wegen Geldwäsche zu zehn Jahren Haft verurteilt** — Ricardo Martinelli hat laut dem Urteil Bestechungsgelder von dem brasilianischen Bauunternehmen Odebrecht angenommen. Der Ex-Staatschef lebt derzeit in Kolumbien im Exil.
-- [31.12., 05:00] **Gen-Z-Demos: Minister Schuster will härtere Strafen für Demo-Randalierer**
-- [31.12., 05:00] **Bier, Wein und Co.: Kann der «Dry January» weg? Wie sich Alkoholkonsum wandelt**
-- [31.12., 04:25] **Irankrieg: Donald Trump erwägt offenbar neue Angriffe gegen den Iran** — Die USA ziehen laut US-Medien eine Wiederaufnahme der Militärschläge gegen den Iran in Betracht. Ziel sei es, neue Verhandlungen zu erzwingen.
-- [31.12., 02:30] **Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21** — Nach der Explosionskatastrophe in Serbien ist ein weiteres Opfer gestorben. Sachverständige zählen fast 200 vollständig zerstörte Häuser.
-- [31.12., 00:54] **Heimkosten für Pflegebedürftige: NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner** — Der CDU-Politiker Karl-Josef Laumann will Bewohner von Pflegeheimen mit Steuergeldern entlasten. Einen SPD-Vorschlag hält er für unbezahlbar.
-- [31.12., 00:10] **Rente: Frührentner müssen mit höheren Abschlägen rechnen** — Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.
 
 ## NZZ
 
+- [31.12., 06:09] **LIVE-TICKER - US-Militärschlag in Havanna: Verbleib von kubanischem Regierungskritiker unklar** — Das amerikanische Militär hat am Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Die neuesten Entwicklungen im Liveticker.
+- [31.12., 06:02] **LIVE-TICKER - Krieg in der Ukraine: Erneute Feuerpause hat begonnen +++ Nordkorea sichert Russland weitere Unterstützung zu** — Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.
+- [31.12., 06:00] **LIVE-TICKER - Iran-Krieg: Trump-Regierung soll über mögliche weitere Angriffe in Iran beraten** — Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.
 - [31.12., 05:35] **KOMMENTAR - Eine liberale Vision für die Mitte** — Deutschland und die Schweiz leiden an Wachstumsschwäche, Reformstillstand und Politikverdrossenheit. Das hat viel mit der Verzagtheit der politischen und gesellschaftlichen Mitte zu tun. Ihr fehlt eine kraftvolle Zukunftserzählung. Der …
 - [31.12., 05:30] **Ein Russe dirigiert das Wiener Neujahrskonzert. Das war schon lange bekannt, doch zum Streit kommt es erst jetzt** — Ein ukrainischer Sender boykottiert das Konzert, der Botschafter fordert eine Schweigeminute. Es ist nicht die erste Debatte um den berühmtesten klassischen Musikanlass der Welt.
 - [31.12., 05:30] **Trump sieht Kuba als neuen Iran: Aber wollte Havanna wirklich amerikanische Schiffe beschiessen?** — Kubas Drohnen hätten Tanker auf dem Weg nach Europa bedroht, erklärt Washington. Fachleute bezweifeln das. Aber jetzt könnten die USA die Kommunisten auf eine Idee gebracht haben.
 - [31.12., 05:30] **OSZE-Vorsitz: Die Schweiz hat eine totgesagte Organisation neu belebt** — Der erhoffte Fortschritt in der Ukraine stellte sich in den letzten zwölf Monaten nicht ein. Dennoch war das OSZE-Präsidium der Schweiz überraschend erfolgreich.
-- [31.12., 05:30] **Seinem Grossvater sagte er, er werde Kuba befreien. Dafür opferte Marco Rubio fast alles. Sogar geflohene Kubaner** — Eine Familiengeschichte, die die Welt verändern könnte.
+- [31.12., 05:30] **Seinem Grossvater sagte er, er werde Kuba befreien. Dafür opferte Marco Rubio fast alles. Sogar geflohene Kubaner** — Der amerikanische Aussenminister hat den Kampf gegen das Regime der Castros zu seinem Programm gemacht. Seine Familiengeschichte könnte die Welt verändern.
 - [31.12., 05:30] **Die illegalen Überquerungen des Ärmelkanals gehen stark zurück** — Grossbritannien verzeichnet den tiefsten Stand der irregulären Bootsmigration aus Frankreich seit fünf Jahren. Die Entspannung hat mit Syrien zu tun, aber auch mit den strikteren Kontrollen an den EU-Aussengrenzen.
 - [31.12., 05:30] **Philosoph des aufrechten Gangs: Hermann Lübbe zum hundertsten Geburtstag** — Gedankliche Schärfe, persönliches Charisma und der klare Blick auf die Phänomene unserer Zeit: Das machte den in Zürich lehrenden Deutschen zu einer absolut singulären Erscheinung.
 - [31.12., 05:30] **Der Kreml mobilisiert selbst Väterchen Frost für den Krieg** — In der Neujahrsnacht bringt «Ded Moros» Kindern in Russland die Geschenke. Er ist die Märchenfigur schlechthin, auf die sich alle im Land einigen können. Der Kreml vereinnahmt sie nicht zum ersten Mal.
@@ -149,12 +152,10 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [31.12., 05:30] **Himmelhoch jauchzend, zu Tode betrübt: Das war das Jahr 2026 in zehn Aktien** — KI-Euphorie und die grössten Börsengänge der Geschichte bestimmten das abgelaufene Aktienjahr. Gleichzeitig brachten politische Schocks und eine ständige Unsicherheit ehemalige Börsenlieblinge zum Absturz.
 - [31.12., 05:30] **Die Zahl der Raucher sinkt. Tabakkonzerne müssen sich etwas einfallen lassen – sonst verschwinden sie** — Weltweit werden immer weniger Zigaretten geraucht. Deshalb dürfte der britische Branchenriese Imperial Brands die Unabhängigkeit verlieren.
 - [31.12., 05:30] **DATENANALYSE - Die deutsche Regierung versprach Entlastung – welche Minister liefern und welche nicht** — Wer erspart Bürgern und Unternehmen Zeit und Geld, wer bürdet ihnen neue Pflichten auf? Das Kabinett Merz im Bürokratie-Check.
-- [31.12., 05:30] **Die sportliche Bucket-List für 2027: der Stadion-Nostalgie frönen oder doch die Hyrox-Cruise buchen?** — Das Jahr 2027 bietet mehr als die Ski-WM in Crans-Montana oder die Fussball-WM in Brasilien. Die NZZ-Sportredaktion hat zwanzig Punkte zusammengetragen – zum Mitmachen oder Geniessen.
-- [31.12., 05:30] **«Dann habe ich nur noch gesoffen» – wie ein trockener Alkoholiker Silvester zum ersten Mal ohne Champagner verbringt** — Marcel Kessler hat vor einem halben Jahr aufgehört zu trinken. Über die Festtage steigt die Gefahr für einen Rückfall. Ein Gespräch über Sucht und das Nüchternbleiben.
-- [31.12., 05:30] **Londons neues Stadtmuseum feiert die Vielfalt. Die Machtgeschichte hingegen fehlt** — Das Museum of London ist in eine alte Markthalle gezogen und heisst jetzt London Museum. Der Bau ist grossartig, die Ausstellung nur gross.
 
 ## BBC World
 
+- [31.12., 06:26] **Trump signs legislation to ban Chinese cars from US market** — The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 - [31.12., 05:03] **Al Jazeera cameraman killed in drone strike on hotel in Sudan** — Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
 - [31.12., 03:19] **California's Rose Parade postponed for first time ever over relentless storm** — It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
 - [31.12., 02:52] **Australian supermarket giant Woolworths says cyber-attack cost it $647m** — The retailer shut down its website earlier this month after hackers gained access to its systems.
@@ -179,7 +180,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 25 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [30.12., 11:47] **Google says cutting-edge AI code stolen in Christmas hack** — The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 - [30.12., 11:28] **Co-pilot who survived Nigeria plane crash dies in hospital** — All five crew members are now dead - investigators are trying to determine the cause of the crash.
 - [30.12., 09:25] **South Korea set to end year with no foreign adoptions, for first time in 70 years** — Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
-- [30.12., 07:10] **Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC** — Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
 
 ## Guardian World
 
