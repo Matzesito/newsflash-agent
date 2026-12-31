@@ -3,6 +3,20 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2026-12-31
+
+- **Kuba (Update):** Havanna bestreitet, einen formellen Dialog mit Washington zu führen, obwohl Trump von "äußerst guten Gesprächen" sprach. Präsident Díaz-Canel erklärt, sein Land werde nicht "vor dem Imperium knien". Die Bundesregierung hat sich deutlich vom US-Angriff distanziert, der Verbleib des Regierungskritikers Manuel Cuesta Morúa ist unklar, und der Papst mahnt zum Dialog. Washington begründet den Schlag mit einer Drohnenbedrohung für Tanker, was Fachleute laut NZZ bezweifeln. (Spiegel, Tagesschau, Deutschlandfunk, NZZ, BBC)
+- **Ukraine-Krieg (Update):** Die zweite 48-stündige Waffenruhe gilt seit Mittwochabend, 22 Uhr, und soll bis Freitagabend halten. Zudem wurden erneut Gefangene ausgetauscht. Unmittelbar zuvor hatte Russland massiv angegriffen, große Teile Kiews waren ohne Strom. Trump telefonierte mit Putin, laut Kreml sind im Januar neue Beratungen in Abu Dhabi möglich. (Deutschlandfunk, FAZ, Spiegel, BBC)
+- **Iran (neu):** Trump erwägt laut US-Medienberichten neue Angriffe, seine Sicherheitsberater haben über das weitere Vorgehen beraten. Hintergrund sind wiederholte iranische Attacken auf Schiffe in der Straße von Hormus und stockende Gespräche mit Teheran. (Spiegel, FAZ, Deutschlandfunk, NZZ, Zeit)
+- **Neujahrsansprache (neu):** Kanzler Merz wirbt für Zuversicht, Geduld und Kompromissbereitschaft und warnt vor dem Einfluss radikaler Kräfte. Er kündigt an, den Reformkurs fortzusetzen, da der Sozialstaat sonst für die nächste Generation nicht bezahlbar sei. Die SPD drängt derweil erneut auf eine Reform der Erbschaftsteuer. (Tagesschau, Deutschlandfunk, FAZ, Spiegel)
+- **Spritpreise (Update):** Heute läuft der Tankrabatt aus, der Tankstellenverband erwartet einen Preissprung bei Diesel und Benzin. Der "Spritpreisdeckel" folgt erst in einer Woche. Am Mittwoch bildeten sich lange Schlangen vor den Tankstellen. (Deutschlandfunk, Tagesschau)
+- **Leverkusen (Update):** Nach dem Hauseinsturz wurden insgesamt acht Tote geborgen, die Rettungsarbeiten sind beendet. Gegen den 56-jährigen Hausbewohner wurde Haftbefehl erlassen, unter anderem wegen dringenden Verdachts des achtfachen Mordes. Bis zu einem Urteil gilt die Unschuldsvermutung. (Tagesschau, Deutschlandfunk, BBC)
+- **Kurz notiert:** Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt (BBC, Einzelquelle). Nach der Explosionsserie in einem serbischen Sprengstoffwerk ist die Zahl der Toten auf 21 gestiegen (FAZ, Spiegel). Laut UN sind 2026 auf den sechs größten Meeresfluchtrouten mindestens 4.400 Menschen gestorben oder werden vermisst (Tagesschau, Spiegel). In Deutschland wurden 2026 mehr als 800.000 neue Elektroautos zugelassen, gut jeder vierte Neuwagen (Deutschlandfunk, FAZ, Spiegel).
+
+Was noch in Bewegung ist: ob die Waffenruhe in der Ukraine über den Jahreswechsel hält und wie es in den Fällen Kuba und Iran weitergeht.
+
+*Hinweis zur Methodik: Grundlage ist der Feed-Schnappschuss vom 31.12., 06:40 Uhr, ohne ergänzende Websuche. Guardian World fiel aus (HTTP 403), 7 von 8 Quellen waren verfügbar.*
+
 ## 2026-12-30
 
 - **Kuba (Update):** Im UN-Sicherheitsrat stieß der US-Angriff auf Kritik, auch von Verbündeten. Die USA verteidigten ihn mit der angeblichen Bedrohung durch ein kubanisches Waffenarsenal. Trump bestätigt nun Gespräche von Außenminister Rubio mit Havanna, und Rubio erklärt, man wolle Kuba nicht übernehmen. Kuba hat offenbar mehrere Oppositionelle festgenommen, 18 US-Senatoren fordern, weitere Angriffe nur mit Zustimmung des Kongresses zu führen, und Nordkorea verurteilt den Schlag und kündigt weitere nukleare Aufrüstung an. (Tagesschau, Deutschlandfunk, Spiegel, Zeit, BBC)
