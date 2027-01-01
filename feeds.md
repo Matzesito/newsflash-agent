@@ -1,14 +1,14 @@
 # Feed-Schnappschuss
 
-Erstellt: 01.01., 05:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
+Erstellt: 01.01., 06:40 (Europe/Berlin) · Meldungen der letzten 36 Stunden, je Quelle max. 25, neueste zuerst.
 Automatisch erzeugt von .github/workflows/feeds.yml — nicht von Hand bearbeiten.
-Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
+Status: Tagesschau: 25 · Deutschlandfunk: 24 · FAZ: 25 · Spiegel: 25 · Zeit: 15 · NZZ: 16 · BBC World: 25 · Guardian World: FEHLER (HTTP 403)
 
 ## Tagesschau
 
+- [01.01., 06:30] **Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027** — Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport in ungewöhnlicher Montur gemacht. Die Bilder von Feiern rund um den …
 - [01.01., 05:13] **tagesschau in 100 Sekunden**
 - [01.01., 04:17] **Neujahrsfeiern: Deutschland begrüßt das neue Jahr** — Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.
-- [01.01., 01:55] **Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027** — Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport in ungewöhnlicher Montur gemacht. Die Bilder von Feiern rund um den …
 - [31.12., 20:30] **tagesschau 20:00 Uhr** — Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine während erneuter Waffenruhe, Podestplatz …
 - [31.12., 20:27] **tagesschau mit Gebärdensprache**
 - [31.12., 20:18] **Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir** — Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.
@@ -28,38 +28,40 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [31.12., 17:26] **Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe** — Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. …
 - [31.12., 16:47] **Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck** — Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.
 - [31.12., 16:29] **Diese positiven Trends brachte 2026** — Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura …
+- [31.12., 16:20] **Weitere Länder boykottieren Neujahrskonzert**
 - [31.12., 16:10] **Anna-Fay Scharfenberg springt in Garmisch aufs Podest** — Beim zweiten Springen der Vierschanzentournee hat Anna-Fay Scharfenberg für eine Überraschung gesorgt: Die 20-jährige DSV-Athletin landete trotz widriger Verhältnisse auf Platz drei. Den Tagessieg holte sich die Norwegerin Anna Odine Ström.
 - [31.12., 14:59] **Klassische Musik mit neuen Beats - Experiment im Gewandhaus Leipzig** — Techno trifft 280 Jahre Orchestertradition: Das Gewandhaus zu Leipzig verbindet Sinfonik mit elektronischer Musik. Das Experiment soll jüngeres Publikum anlocken. Schon Bach hat Altes mit Neuem vermischt. Von P. Lakomy und B. Hänchen.
-- [31.12., 14:55] **CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff** — Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.
 
 ## Deutschlandfunk
 
-- [01.01., 05:07] **Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027** — Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.
-- [01.01., 05:07] **Silvester-Demos - Gen Z-Proteste in mehreren Städten** — Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.
-- [01.01., 05:07] **Ende des Tankrabatts - Spritpreise dürften deutlich steigen** — Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.
-- [01.01., 05:07] **Rente, Gesundheit, Pflege - Sozialverband mahnt Tempo bei Reformen an** — Der Sozialverband Deutschland hat die Bundesregierung aufgefordert, die angekündigten Reformen im neuen Jahr zügig umzusetzen.
-- [01.01., 05:07] **USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen** — US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.
-- [01.01., 05:07] **Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an** — Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.
-- [01.01., 05:07] **EU-Ratspräsidentschaft - Litauen übernimmt Vorsitz** — Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.
-- [01.01., 05:07] **Libanon - UNO-Mandat abgelaufen** — Nach fast 50 Jahren ist das Mandat der UNO-Mission Unifil im Libanon abgelaufen.
-- [01.01., 05:07] **Jahrestag - Gedenken an Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana** — Ein Jahr nach der Brandkatastrophe in Crans-Montana gedenken Angehörige, Freunde und Bewohner des Schweizer Ortes der Opfer. Zum Zeitpunkt des Ausbruchs des Feuers um 1 Uhr 26 versammelten sich rund 50 Angehörige und Betroffene unter …
-- [01.01., 05:07] **Vatikan - Papst ruft zum Jahresende zu Perspektivwechsel auf** — Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.
-- [01.01., 05:07] **Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet** — Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.
-- [01.01., 05:07] **USA - Washington: Krypto-Vermögen mit Verbindung zu Iran beschlagnahmt** — Die USA haben nach eigenen Angaben erneut Krypto-Vermögen im Millionenwert mit Verbindungen zum Iran beschlagnahmt.
-- [01.01., 05:07] **Nach US-Angriff - Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht** — Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.
-- [01.01., 05:07] **Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31** — Hagelschauer und Glätte haben auf der Autobahn 31 in Niedersachsen zu mehreren schweren Unfällen geführt.
-- [01.01., 05:07] **Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine** — In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.
-- [01.01., 05:07] **Vierschanzentournee - Anna-Fay Scharfenberg springt in Garmisch aufs Podest** — Beim zweiten Springen der Vierschanzentournee der Frauen hat Anna-Fay Scharfenberg den dritten Platz belegt.
-- [01.01., 05:07] **Westafrika - Vertreibung arabischer Minderheit der Mahamid aus Niger: Ultimatum läuft heute ab** — Im westafrikanischen Niger läuft heute ein Ultimatum der Militärregierung zur Ausweisung der arabischen Minderheit der Mahamid ab.
-- [01.01., 05:07] **Ostafrika - UNO warnt nach Drohnenangriff vor neuer Fluchtwelle im Sudan - mehrere Tote - darunter ein Al-Dschasira-Journalist** — Nach einem tödlichen Drohnenangriff im Sudan warnt UNO-Menschenrechtskommissar Türk vor einer weiteren Eskalation.
-- [01.01., 05:07] **Ozeanien - Hexereivorwürfe in Papua-Neuguinea: Nach Mord an fünf Frauen wächst Ruf nach Aufklärung** — Nach dem gewaltsamen Tod von fünf Frauen wächst in Papua-Neuguinea der Ruf nach mehr medizinischer Aufklärung, um Gewalttaten infolge von Hexereivorwürfen zu verhindern.
-- [01.01., 05:07] **El Niño - Schwere Dürre in der Südsee - Tonga schränkt Silvesterfeuerwerk ein** — In der Südsee sorgt eine der schwersten Dürreperioden seit Jahrzehnten für enorme Einschränkungen – auch zu Silvester.
-- [01.01., 05:07] **Südamerika - Paraguays Müllsammler durch schwere Überschwemmungen in Existenz bedroht** — In Paraguay bedrohen schwere Überschwemmungen die Lebensgrundlagen vieler Arbeiter.
-- [01.01., 05:07] **Medienberichte - "Jerks"- und "Oh Hell"-Autor Johannes Boss im Alter von 43 Jahren gestorben** — Der deutsche Drehbuchautor und Fernsehproduzent Johannes Boss ist tot. Medienberichten zufolge starb er bereits vor Weihnachten im Alter von 43 Jahren.
-- [01.01., 05:07] **Wetter - Regen, Schneeregen oder Schnee, 3 bis 9 Grad** — Das Wetter: Zunächst nur einzelne Schnee- oder Regenschauer. Ab dem Nachmittag von Westen aufkommende Niederschläge, teils Schnee, teils Regen, im Bergland mitunter kräftige Schneefälle. Im Süden verbreitet Sturm-, auf den Bergen …
+- [01.01., 06:03] **Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027** — Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.
+- [01.01., 06:03] **Silvester-Demos - Gen Z-Proteste in mehreren Städten** — Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.
+- [01.01., 06:03] **Ende des Tankrabatts - Spritpreise dürften deutlich steigen** — Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.
+- [01.01., 06:03] **Rente, Gesundheit, Pflege - Sozialverband mahnt Tempo bei Reformen an** — Der Sozialverband Deutschland hat die Bundesregierung aufgefordert, die angekündigten Reformen im neuen Jahr zügig umzusetzen.
+- [01.01., 06:03] **Skispringen - Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen** — In Garmisch-Partenkirchen findet heute das Neujahrsspringen der Vierschanzentournee der Männer statt.
+- [01.01., 06:03] **USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen** — US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.
+- [01.01., 06:03] **Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an** — Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.
+- [01.01., 06:03] **EU-Ratspräsidentschaft - Litauen übernimmt Vorsitz** — Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.
+- [01.01., 06:03] **Libanon - UNO-Mandat abgelaufen** — Nach fast 50 Jahren ist das Mandat der UNO-Mission Unifil im Libanon abgelaufen.
+- [01.01., 06:03] **Jahrestag - Gedenken an Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana** — Ein Jahr nach der Brandkatastrophe in Crans-Montana gedenken Angehörige, Freunde und Bewohner des Schweizer Ortes der Opfer. Zum Zeitpunkt des Ausbruchs des Feuers um 1 Uhr 26 versammelten sich rund 50 Angehörige und Betroffene unter …
+- [01.01., 06:03] **Vatikan - Papst ruft zum Jahresende zu Perspektivwechsel auf** — Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.
+- [01.01., 06:03] **Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet** — Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.
+- [01.01., 06:03] **USA - Washington: Krypto-Vermögen mit Verbindung zu Iran beschlagnahmt** — Die USA haben nach eigenen Angaben erneut Krypto-Vermögen im Millionenwert mit Verbindungen zum Iran beschlagnahmt.
+- [01.01., 06:03] **Nach US-Angriff - Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht** — Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.
+- [01.01., 06:03] **Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31** — Hagelschauer und Glätte haben auf der Autobahn 31 in Niedersachsen zu mehreren schweren Unfällen geführt.
+- [01.01., 06:03] **Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine** — In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.
+- [01.01., 06:03] **Vierschanzentournee - Anna-Fay Scharfenberg springt in Garmisch aufs Podest** — Beim zweiten Springen der Vierschanzentournee der Frauen hat Anna-Fay Scharfenberg den dritten Platz belegt.
+- [01.01., 06:03] **Westafrika - Vertreibung arabischer Minderheit der Mahamid aus Niger: Ultimatum läuft heute ab** — Im westafrikanischen Niger läuft heute ein Ultimatum der Militärregierung zur Ausweisung der arabischen Minderheit der Mahamid ab.
+- [01.01., 06:03] **Ostafrika - UNO warnt nach Drohnenangriff vor neuer Fluchtwelle im Sudan - mehrere Tote - darunter ein Al-Dschasira-Journalist** — Nach einem tödlichen Drohnenangriff im Sudan warnt UNO-Menschenrechtskommissar Türk vor einer weiteren Eskalation.
+- [01.01., 06:03] **Ozeanien - Hexereivorwürfe in Papua-Neuguinea: Nach Mord an fünf Frauen wächst Ruf nach Aufklärung** — Nach dem gewaltsamen Tod von fünf Frauen wächst in Papua-Neuguinea der Ruf nach mehr medizinischer Aufklärung, um Gewalttaten infolge von Hexereivorwürfen zu verhindern.
+- [01.01., 06:03] **El Niño - Schwere Dürre in der Südsee - Tonga schränkt Silvesterfeuerwerk ein** — In der Südsee sorgt eine der schwersten Dürreperioden seit Jahrzehnten für enorme Einschränkungen – auch zu Silvester.
+- [01.01., 06:03] **Südamerika - Paraguays Müllsammler durch schwere Überschwemmungen in Existenz bedroht** — In Paraguay bedrohen schwere Überschwemmungen die Lebensgrundlagen vieler Arbeiter.
+- [01.01., 06:03] **Medienberichte - "Jerks"- und "Oh Hell"-Autor Johannes Boss im Alter von 43 Jahren gestorben** — Der deutsche Drehbuchautor und Fernsehproduzent Johannes Boss ist tot. Medienberichten zufolge starb er bereits vor Weihnachten im Alter von 43 Jahren.
+- [01.01., 06:03] **Wetter - Regen, Schneeregen oder Schnee, 3 bis 9 Grad** — Das Wetter: Zunächst nur einzelne Schnee- oder Regenschauer. Ab dem Nachmittag von Westen aufkommende Niederschläge, teils Schnee, teils Regen, im Bergland mitunter kräftige Schneefälle. Im Süden verbreitet Sturm-, auf den Bergen …
 
 ## FAZ
 
+- [01.01., 06:08] **Liveblog Ukrainekrieg: Selenskyj vergleicht Ukraine mit verwundeter Löwin: „Sie beißt zurück und sie wird siegen“** — Russland und Ukraine tauschen 350 Gefangene aus +++ Russischer Drohnenangriff auf Charkiw inmitten von Waffenruhe +++ Trump spricht mit Putin +++ alle Neuigkeiten im Liveblog
 - [01.01., 04:27] **Liveblog Nahost: Zusammenstöße in Libanon – mehrere verletzte Soldaten** — Trump: Keine neuen Angriffe auf Iran unmittelbar geplant +++ Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ alle Entwicklungen im Liveblog
 - [01.01., 03:40] **Jahrestag: Die Schweiz gedenkt der Brandkatastrophe von Crans-Montana** — In Crans-Montana wird es nachts still: Dutzende Menschen versammeln sich vor der Bar, in der vergangenes Jahr mehr als 40 Menschen starben. Der Bundespräsident findet tröstende Worte.
 - [01.01., 03:08] **Silvesternacht: Deutschland feiert weitgehend friedlich ins neue Jahr – Dutzende Festnahmen in Berlin** — Millionen Menschen begrüßen in Deutschland feierlich und friedlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.
@@ -84,7 +86,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [31.12., 17:36] **Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter** — Binnen Minuten kommt es auf einer Autobahn in Niedersachsen inmitten heftiger Hagelschauer zu mehreren Unfällen. Die Polizei spricht von einer chaotischen Lage.
 - [31.12., 17:30] **Das Börsenjahr: Überraschender Gewinn mit Amerika** — Vieles sprach im abgelaufenen Jahr gegen amerikanische Aktien. Trotzdem haben sie sich für deutsche Anleger ausgezahlt. Was sich daraus lernen lässt.
 - [31.12., 17:12] **Der große Überblick: Das ändert sich alles 2027** — Frühstartrente, höhere Beiträge, Spritpreisdeckel: Im kommenden Jahr ändern sich zahlreiche Gesetze und Vorschriften. Hier kommt Ihr Überblick.
-- [31.12., 17:04] **Eklat nach WM-Finale: Paredes schlägt zu und wird dennoch Fußballer des Jahres** — Weltweite Berühmtheit erlangt der Argentinier Leandro Paredes, als er nach dem WM-Finale auf spanische Gegner einschlägt und dann lange gesperrt wird. Dennoch wird er in Südamerika nun ausgezeichnet.
 
 ## Spiegel
 
@@ -92,7 +93,7 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [01.01., 05:30] **Essen: Sieben Kochbücher, die uns 2026 überzeugt haben – und Sie im neuen Jahr begeistern könnten** — Sie möchten im neuen Jahr kulinarisch die Welt erkunden und sich neue Rezepte erkochen? Dann haben wir die passende Lektüre für Sie: Auf nach Taiwan, nach Südafrika und Brasilien!
 - [01.01., 05:24] **Iran-Krieg: Donald Trump wettert gegen Teheran und vertagt Angriff** — Zum Jahreswechsel bleibt US-Präsident Trump bei möglichen Angriffen auf Iran vage. Irans Außenminister schlägt kämpferische Töne an, hält sich jedoch einen diplomatischen Weg offen.
 - [01.01., 05:04] **Crans-Montana: Angehörige gedenken der Brandopfer ein Jahr nach der Katastrophe** — Weinend, schweigend, Arm in Arm: Angehörige stehen im Schnee vor der Bar in Crans-Montana, in der ihre Kinder starben. Ein Jahr ist seit der Brandkatastrophe vergangen, nun sind sie an Silvester zurück.
-- [01.01., 03:26] **Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027** — Neujahrsfeiern von Hamburg bis Stuttgart: Volksfest und Ausnahmezustand zugleich. Die erste Bilanz fällt je nach Stadt unterschiedlich aus. In Berlin flogen Kugelbomben vom Dach, in Hamburg blieb es ruhig, im Saterland starb ein Mann.
+- [01.01., 03:26] **Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027** — Neujahrsfeiern von Sylt bis Stuttgart: Volksfest und Ausnahmezustand zugleich. Die erste Bilanz fällt je nach Stadt unterschiedlich aus. In Berlin flogen Kugelbomben vom Dach, in Hamburg blieb es ruhig, in Niedersachsen starb ein Mann.
 - [01.01., 03:25] **Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter** — Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.
 - [01.01., 00:02] **7 Fragen, die 2027 über unsere Welt entscheiden** — Die EU bangt vor der Wahl in Frankreich, dem Kreml fällt der Krieg immer schwerer, und die Republikaner suchen einen Weg aus Trumps Schatten: Wo sich 2027 die Weltlage entscheidet – und was sich schon jetzt abzeichnet.
 - [31.12., 23:49] **Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben** — Ein Mann ist an einem Bahnhof im Schweizer Kanton Zürich erst geschlagen und getreten und schließlich auf die Schienen geworfen worden. Unter Verdacht stehen zwei deutsche Brüder.
@@ -116,24 +117,26 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 
 ## Zeit
 
-- [01.01., 05:25] **Jahreswechsel: Deutschland feiert ins neue Jahr - Festnahmen und Verletzte**
-- [01.01., 05:22] **Verkehrsunfall: 15-Jähriger am Steuer: Auto prallt gegen Baum**
-- [01.01., 05:21] **Silvesterbilanz: Angriffe auf Einsatzkräfte in Kölner Silvesternacht**
-- [01.01., 05:20] **Gebäude unbewohnbar: Feuerwerkskörper löst Keller-Brand in Asylunterkunft aus**
-- [01.01., 05:15] **Große Prozessvorschau: Spektakuläre Prozesse - Was 2027 die Justiz beschäftigt**
-- [01.01., 05:15] **Landgastronomie unter Druck: Wenn der letzte Gasthof schließt**
-- [01.01., 05:03] **Jahreswechsel mit Tier: Flughafen Nürnberg bietet Hunden Schutz vor Feuerwerk**
-- [01.01., 05:00] **Entwicklung von Kommunen: Grote: Kommunaler Strom wird zum Standortvorteil**
-- [01.01., 04:58] **Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester** — In Niedersachsen ist ein Mann durch Feuerwerkskörper tödlich verletzt worden. Die Berliner Polizei zählt 200 Festnahmen. In Frankfurt wurden Einsatzkräfte angegriffen.
+- [01.01., 06:30] **Stärkung der Bundeswehr: Ein Jahr neuer Wehrdienst: Die Bilanz nährt einige Zweifel**
+- [01.01., 06:23] **Zerstörung in Silvesternacht: Duisburg beklagt Angriffe auf Einsatzkräfte**
+- [01.01., 06:22] **Fotografie: Bilder des Tages**
+- [01.01., 06:13] **USA und Kuba: Trump dringt auf Ermittlungen gegen mutmaßliche Unterstützer Kubas** — Donald Trump will ein Gesetz aus der Zeit des Kalten Kriegs nutzen, um Kubas Sympathisanten in den USA zu verfolgen. Kritiker fürchten um die Meinungsfreiheit.
+- [01.01., 06:12] **Labnehbällchen: So beginnt das Jahr mit anständig Pfeffer** — Es gibt so viele Pfeffersorten, da ist es manchmal schwer, den Überblick zu behalten. Gut, dass diese leichten Labnehbällchen mit nur drei Zutaten rundum gepfeffert sind.
+- [01.01., 06:08] **Wetterbericht: Sturm und Schnee zum Jahresbeginn im Südwesten**
+- [01.01., 06:05] **Astrid Lindgren: Kämpferin gegen Gewalt und Spießertum** — Sie wollte die Menschen befreien. Und fing bei den Kindern an. Die Schriftstellerin Astrid Lindgren schuf Figuren aus Chaos und Originalität, aus Trauer und Humor.
+- [01.01., 06:03] **Altersvorsorgedepot: Altersvorsorgedepot? In welcher Lebensphase Sie was beachten müssen** — Ab heute fördert der Staat das Sparen an der Börse. Der Nutzen ist nicht für alle gleich, je nach Alter, Zahl der Kinder und dem Einkommen. Worauf es für wen ankommt.
+- [01.01., 06:02] **Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester** — In Niedersachsen ist ein Mann durch Feuerwerkskörper getötet worden. Die Berliner Polizei zählt 200 Festnahmen, Einsatzkräfte wurden angegriffen. Das war die Nacht.
+- [01.01., 06:00] **Feuerkatastrophe im Dschungel: Schicksalsjahr für Orang-Utans: Wenn der Wald zur Falle wird**
+- [01.01., 05:56] **Wettervorhersage: Neujahr in Bayern bringt Schnee, Regen und Sturm**
+- [01.01., 05:55] **Vierschanzentournee: Im TV statt Klopp: Skisprung-Talent verzückt und weint**
+- [01.01., 05:53] **Silvester im EU-Ausland: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden** — In den Niederlanden gilt erstmals ein Böllerverbot. Zahlreiche Menschen haben trotzdem Feuerwerk gezündet. In Frankreich gab es bei einer Explosion mehrere Verletzte.
+- [01.01., 05:51] **Handelsstreit: China will «zu gegebener Zeit» auf US-Autoverbot reagieren**
 - [01.01., 04:19] **Tankrabatt: Spritpreise steigen nach Ende des Tankrabatts** — An den Tankstellen steigen die Preise, denn der Tankrabatt ist weggefallen. Bisher liegen sie aber noch innerhalb der Preisspanne des Rabatts.
-- [01.01., 03:07] **Silvester im EU-Ausland: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden** — In den Niederlanden gilt erstmals ein Böllerverbot. Zahlreiche Menschen haben trotzdem Feuerwerk gezündet. In Frankreich gab es bei einer Explosion mehrere Verletzte.
-- [01.01., 01:59] **USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an** — Der US-Präsident erhebt im schwelenden Handelsstreit mit Kanada neue Zölle. Die Einfuhrabgaben für Autos fallen jedoch niedriger aus als zunächst angedroht.
-- [01.01., 01:51] **Vereinte Nationen: Trump ernennt Lee Zeldin zum UN-Botschafter** — Lee Zeldin wird die USA bei den Vereinten Nationen vertreten. Er kündigte an, die UN »für JEDEN letzten Cent an US-Steuergeldern zur Rechenschaft« zu ziehen.
-- [01.01., 00:51] **Unheilbare Krebserkrankung: »Ich will, dass er weiß, wer seine Mama war«** — Vanessa ist 31 und unheilbar an Krebs erkrankt. Ihr kleiner Sohn soll sie nicht vergessen. In drei Tagen nimmt sie ihr Leben auf – und entdeckt ihre Vergangenheit neu.
-- [01.01., 00:50] **Sterbende Eltern: »Hallo, meine lieben Mäuse«** — Judith Grümmers Verein nimmt die Stimmen von sterbenden Eltern auf. Auch die von Dennis, der seinen Töchtern etwas mitgeben will: die wichtigste Lektion seines Lebens.
 
 ## NZZ
 
+- [01.01., 06:00] **Russland und die Ukraine stoppen den Luftkrieg über Neujahr, aber ein Frieden rückt damit nicht näher** — Nach einer heftigen Angriffswelle gibt eine kurze Waffenruhe den Einwohnern Kiews und anderer Städte eine Verschnaufpause. Der Kreml pocht aber kompromisslos auf seine Kriegsziele, sogar von einem «Ende des Staats Ukraine» ist in Moskau …
+- [01.01., 05:53] **LIVE-TICKER - US-Militärschlag in Havanna: China will Hilfe für Kuba ausbauen +++ Kuba verstärkt die Militärpräsenz in Havanna** — Das amerikanische Militär hat am Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Die neuesten Entwicklungen im Liveticker.
 - [01.01., 05:30] **Europas Reisebranche warnt vor langen Wartezeiten wegen des neuen EU-Einreisesystems** — Die digitalen Grenzkontrollen führen auf vielen Flughäfen zu stundenlangen Verzögerungen. Die Schweiz will deshalb eine neue Ausnahmeregelung für Zeiten mit grossem Andrang.
 - [01.01., 05:30] **Zwischen Neubeginn und Übergang: was Juden und Christen unter Neujahr verstehen** — So unterschiedlich die Rituale sind, in beiden Weltreligionen geht es doch vor allem um eines: Hoffnung.
 - [01.01., 05:30] **KOMMENTAR - Die Märchenstunde aus dem Silicon Valley – oder warum Geoffrey Hinton Geschichte lesen sollte** — Die jüngste Aufregung über vermeintlich hinterhältige KI-Agenten zeigt ein Muster: Big Tech füttert die Welt mit Schauergeschichten und profitiert gleich doppelt davon.
@@ -148,8 +151,6 @@ Status: Tagesschau: 25 · Deutschlandfunk: 23 · FAZ: 25 · Spiegel: 25 · Zeit:
 - [01.01., 05:30] **«Meine siebenjährige Tochter und ich lachen stets beim Lesen»: Die GLP-Politikerin Tiana Angelina Moser über die Buchreihe «Rotzhase und Schnarchnase»** — Prominente verraten, welche Bücher wichtig sind in ihrem Leben.
 - [01.01., 05:30] **Dieser Mann wurde tagelang in eine Kiste gepresst, in der er weder stehen noch liegen konnte** — Resit Arslan ist 60 Jahre alt und verbrachte die Hälfte seines Lebens in Haft. Er wurde gedemütigt und gefoltert. Wie überlebt man Unrecht?
 - [01.01., 05:30] **«Rache ist nicht so süss, wie man denkt»** — Wer Unrecht tut, soll dafür büssen. Was versprechen wir uns davon? Der Sozialpsychologe Mario Gollwitzer erklärt, warum wir uns rächen und weshalb Vergeltung selten glücklich macht.
-- [01.01., 05:30] **Dieser Mann hat über tausend Skigebiete weltweit besucht. Welche sind die besten?** — Oliver Kern, Gründer eines Wintersportportals, über perfekten Schnee, schöne Pisten und Skischuhe, die abends nicht schmerzen.
-- [01.01., 05:30] **Arbeitslose als Seilbahnmotor** — Der Ingenieur Josef Schnyder plante eine Standseilbahn auf die Rigi, die Männer mit ihrem Körpergewicht angetrieben hätten – verwirklicht wurde sie nie.
 
 ## BBC World
 
