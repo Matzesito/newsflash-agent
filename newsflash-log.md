@@ -3,6 +3,20 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2027-01-01
+
+- **Iran (Update):** Trump plant nach eigenen Angaben vorerst keine unmittelbaren neuen Angriffe, lässt die Option aber offen. Der iranische Außenminister schlägt kämpferische Töne an und vermisst in den Gesprächen mit Washington Ernsthaftigkeit, hält jedoch einen diplomatischen Weg offen; aus Iran werden zudem sieben brennende Tanker in der Straße von Hormus gemeldet. Die Sorge vor einer Eskalation hatte am Donnerstag den Ölpreis deutlich nach oben getrieben, laut BBC um mehr als 6 Prozent. (FAZ, Spiegel, BBC)
+- **Kuba (Update):** Laut Medienberichten stellt die CIA die Begründung für den US-Angriff infrage, weil Kubas Drohnen die USA nicht erreicht hätten. Trump will mit einem Gesetz aus dem Kalten Krieg gegen mutmaßliche Unterstützer Kubas in den USA vorgehen, wobei Kritiker um die Meinungsfreiheit fürchten. China will seine Hilfe für Kuba ausbauen, und Havanna verstärkt die Militärpräsenz in der Hauptstadt. (Deutschlandfunk, Zeit, NZZ)
+- **Ukraine-Krieg (Update):** Die 48-stündige Waffenruhe hält laut BBC weitgehend, Kiew meldet jedoch viele russische Verstöße mit drei Toten; in Charkiw wurde bei einem Drohnenangriff ein Kind getötet. Beide Seiten tauschten erneut Gefangene aus. Ein Frieden rückt nach Einschätzung der NZZ dennoch nicht näher, da der Kreml kompromisslos auf seinen Kriegszielen beharrt. (BBC, Deutschlandfunk, Spiegel, FAZ, NZZ)
+- **Handelskonflikt USA–Kanada (neu):** Die US-Regierung verhängt wie angedroht 35 Prozent Zoll auf Autos aus Kanada, auch Autoteile sind betroffen. Ottawa spricht von einem Bruch des Handelsabkommens, Fachleute warnen vor Störungen der nordamerikanischen Autoindustrie. China will derweil "zu gegebener Zeit" auf das US-Verbot chinesischer Autos reagieren. (BBC, FAZ, Deutschlandfunk, Zeit)
+- **Jahreswechsel in Deutschland (neu):** Millionen Menschen begrüßten 2027, doch es gab auch Gewalt: In Niedersachsen wurde ein Mann durch Feuerwerk getötet, in Berlin zählte die Polizei rund 200 Festnahmen, und Einsatzkräfte wurden angegriffen. In mehreren Städten gab es zudem Jugendproteste unter dem Motto "Gen Z", in Frankfurt friedlich und mit weit weniger Teilnehmern als erwartet. (Tagesschau, Zeit, FAZ, Deutschlandfunk)
+- **Neues ab 1. Januar (Update):** Der Tankrabatt ist ausgelaufen; die Spritpreise steigen, lagen in der Nacht laut Zeit aber noch innerhalb der Preisspanne der Rabattzeit. Außerdem startet die staatliche Förderung für das Altersvorsorgedepot, und es gelten höhere Beiträge. (Zeit, Deutschlandfunk, FAZ)
+- **Kurz notiert:** Nach einem Lawinenabgang im indisch kontrollierten Kaschmir werden mindestens 60 Tote befürchtet (Tagesschau, BBC). Litauen übernimmt die EU-Ratspräsidentschaft (Deutschlandfunk). Das Mandat der UN-Mission Unifil im Libanon ist nach fast 50 Jahren ausgelaufen (Deutschlandfunk). Der Brandenburger Landtag ist mutmaßlich Ziel eines Cyberangriffs (FAZ).
+
+Was noch in Bewegung ist: Die Waffenruhe in der Ukraine läuft voraussichtlich heute Abend aus, und auch bei Iran und Kuba kann sich die Lage im Tagesverlauf schnell ändern.
+
+*Hinweis zur Methodik: Grundlage ist der Feed-Schnappschuss vom 01.01., 06:40 Uhr; Guardian World fiel aus (HTTP 403), sieben von acht Quellen waren verfügbar. Eine ergänzende Websuche wurde nicht genutzt.*
+
 ## 2026-12-31
 
 - **Kuba (Update):** Havanna bestreitet, einen formellen Dialog mit Washington zu führen, obwohl Trump von "äußerst guten Gesprächen" sprach. Präsident Díaz-Canel erklärt, sein Land werde nicht "vor dem Imperium knien". Die Bundesregierung hat sich deutlich vom US-Angriff distanziert, der Verbleib des Regierungskritikers Manuel Cuesta Morúa ist unklar, und der Papst mahnt zum Dialog. Washington begründet den Schlag mit einer Drohnenbedrohung für Tanker, was Fachleute laut NZZ bezweifeln. (Spiegel, Tagesschau, Deutschlandfunk, NZZ, BBC)
