@@ -3,6 +3,21 @@
 Automatisch generierte Tages-News-Abrisse, neueste zuerst. Wird von der
 täglichen Routine (`RemoteTrigger`, siehe Vault-Notiz) befüllt.
 
+## 2027-01-02
+
+- **Iran-Krieg (Update):** Die USA und Israel haben seit Freitagabend erneut massive Luftangriffe auf Iran geflogen, laut Spiegel und NZZ auch mit der größten konventionellen US-Bombe. Ziel war auch der Oberste Führer Modschtaba Chamenei, dessen Schicksal ungeklärt ist (Trump hält seinen Tod für möglich), und iranischen Berichten zufolge wurde der Hardliner Dschalili getötet. Iran schießt Raketen und Drohnen auf Israel und arabische Golfstaaten; Trump nennt den Einsatz "noch lange nicht vorbei". (Tagesschau, DLF, NZZ, Spiegel, FAZ, Zeit)
+- **Reaktionen auf die Angriffe (neu):** US-Demokraten wollen den Krieg per Gesetz beenden, zwei Abgeordnete planen ein Amtsenthebungsverfahren gegen Trump. Der britische Premier Burnham hat Trump laut Downing Street zu einer Alternative zu den Angriffen gedrängt; britische Stützpunkte wurden nicht genutzt. Zum Zeitpunkt der Offensive verweist ein ARD-Korrespondent auf die am Sonntag wechselnden Machtverhältnisse im US-Kongress. (Zeit, BBC, Tagesschau)
+- **Ukraine-Krieg (Update):** Die zweitägige Neujahrs-Waffenruhe ist in der Nacht ausgelaufen, in der Ukraine wurde umgehend Luftalarm ausgelöst. Schon während der Feuerpause hatte es Verstöße gegeben; laut Spiegel wurden trotz Waffenruhe mindestens sechs Menschen getötet. (Tagesschau, DLF, Spiegel)
+- **Kuba (Update):** Laut Wall Street Journal bringen die USA offensive Militärausrüstung für einen möglichen zweiten Schlag in Stellung. US-Geheimdienste sehen chinesische Hilfe beim Drohnenbau, Havanna betont, die Drohnen dienten ausschließlich der Verteidigung. (Spiegel, DLF, BBC, FAZ)
+- **Gaza (neu):** Bei israelischen Angriffen wurden nach palästinensischen Angaben zahlreiche Menschen getötet, die Zahlen reichen je nach Quelle und Stand von 14 bis etwa 20. Israel erklärt, die Luftschläge hätten Terroristen gegolten. (Tagesschau, DLF, Spiegel, BBC)
+- **Unwetter (neu):** Sturmtief "Eric" hat in Frankreich mehr als eine halbe Million Haushalte vom Strom abgeschnitten und sorgt auch in der Schweiz und Baden-Württemberg für Probleme. In Kalifornien führen Winterstürme zu Überschwemmungen und Schlammlawinen. (Tagesschau, DLF, NZZ, FAZ, Spiegel)
+- **Silvester-Bilanz (Update):** In Berlin gab es laut Tagesschau mehr als 400 Festnahmen. Nach Angriffen auf Einsatzkräfte wird erneut über ein Böllerverbot debattiert; NRW-Innenminister Reul spricht von "Silvester-Heckenschützen". (Tagesschau, DLF)
+- **Kurz notiert:** Der Verfassungsschutz warnt laut einem Bericht vor KI-gestützten Cyberangriffen "in ungekanntem Ausmaß" (DLF). Der Mindestlohn ist seit dem 1. Januar auf 14,60 Euro gestiegen (Tagesschau). Koalitionspolitiker räumen ein, dass der Spritpreisdeckel nur begrenzt wirkt (Zeit). In Kolumbien starben mindestens 29 Menschen bei einem Armeeangriff auf eine bewaffnete Gruppe (Spiegel).
+
+Was noch in Bewegung ist: Die Angriffe auf Iran und die Vergeltung laufen noch, Angaben zu Opfern und zum Schicksal Chameneis können sich rasch ändern; auch die Lage in der Ukraine nach Ende der Waffenruhe und um Kuba ist offen.
+
+*Hinweis zur Methodik: Grundlage ist der Feed-Schnappschuss vom 02.01., 06:40 Uhr; Guardian World fiel aus (HTTP 403), sieben von acht Quellen waren verfügbar. Eine ergänzende Websuche wurde nicht genutzt.*
+
 ## 2027-01-01
 
 - **Iran (Update):** Trump plant nach eigenen Angaben vorerst keine unmittelbaren neuen Angriffe, lässt die Option aber offen. Der iranische Außenminister schlägt kämpferische Töne an und vermisst in den Gesprächen mit Washington Ernsthaftigkeit, hält jedoch einen diplomatischen Weg offen; aus Iran werden zudem sieben brennende Tanker in der Straße von Hormus gemeldet. Die Sorge vor einer Eskalation hatte am Donnerstag den Ölpreis deutlich nach oben getrieben, laut BBC um mehr als 6 Prozent. (FAZ, Spiegel, BBC)
